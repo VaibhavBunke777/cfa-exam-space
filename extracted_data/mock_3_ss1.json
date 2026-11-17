@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "MOCK3-S1-Q001",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "According to the Standards, which of the following information requires \ndisclosure? \n\u25cb   Information 1: A member's brother inherits a significant ownership of a stock \nthat is part of the member's research coverage universe. The member has no \nbeneficial ownership in her brother's investments. \n\u25cb   Information 2: A member, a portfolio manager at an investment firm, does \nunpaid volunteer work during holiday weekends at a charity. \n\u25cb   Information 3: Firm enters into an agreement with a mutual fund to receive \ncommissions for recommending the fund to the firm's clients.",
+    "questionType": "standard",
+    "choices": {
+      "A": "Information 1",
+      "B": "Information 2",
+      "C": "Information 3"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because according to Standard VI(A), Avoid or Disclose Conflicts, members and candidates must\ndisclose any materially beneficial ownership interest in a security or other investment that the member or candidate\nis recommending. The member has no beneficial ownership in her brother's investments. Therefore, Information 1\nis not required to be disclosed.\nB. Incorrect because according to Standard VI(A), Avoid or Disclose Conflicts, situations that must be reported to\nemployers include conflicts that would interfere with rendering unbiased investment advice and conflicts that would\ncause a member or candidate to act not in the employer's best interest. In this case, the member does unpaid\nvolunteer work at a charity during holiday weekends which is her personal time. It does not have conflicts of\ninterest to her employers. Therefore, Information 2 is not required to be disclosed.\nC. Correct because according to Standard VI(A), Avoid or Disclose Conflicts, disclosures must be made to clients\nregarding conflicts that may arise in fee arrangements, subadvisory agreements, or other situations involving\nnonstandard fee structures. Equally important is the disclosure of arrangements in which the firm benefits directly\nfrom investment recommendations. Therefore, Information 3 is required to be disclosed, because the firm benefits\ndirectly from its recommendation to invest in a certain mutual fund.",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q002",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Easy",
+    "questionText": "According to the Standard relating to suitability, a member should update a \nclient's Investment Policy Statement at least:",
+    "questionType": "standard",
+    "choices": {
+      "A": "quarterly.",
+      "B": "semiannually.",
+      "C": "annually."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because according to Standard III (C), Suitability, updating the IPS should be repeated at least annually\n(not quarterly).\nB. Incorrect because according to Standard I (C), Suitability, updating the IPS should be repeated at least annually\n(not semiannually)\nC. Correct because according to Standard III (C), Suitability, updating the IPS should be repeated at least annually\nand also prior to material changes to any specific investment recommendations or decisions on behalf of the client.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q003",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Question 3 of 90\nand",
+    "difficulty": "Medium",
+    "questionText": "Michael Pak has recently retired from the investment business. A CFA Institute \nmember for 20 years, Pak has decided not to pay his CFA Institute dues or file the \nannual Professional Conduct Statement. Applying to join the investment committee of \na charitable organization, Pak writes: \"I was a CFA Institute member for 20 years.\" \nHas Pak most likely violated the Standards?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, the Standard relating to conduct as participants in CFA Institute programs",
+      "C": "Yes, the Standard relating to reference to CFA Institute, the CFA designation, and the CFA Program"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because once accepted as a CFA Institute member, the member must satisfy the following requirements to\nmaintain his or her status:\n\u2022 remit annually to CFA Institute a completed Professional Conduct Statement, which renews the commitment to\nabide by the requirements of the Code and Standards and the CFA Institute Professional Conduct Program,\nand\n\u2022 pay applicable CFA Institute membership dues on an annual basis. If a CFA Institute member fails to meet any\nof these requirements, the individual is no longer considered an active member.\nUntil membership is reactivated, individuals must not present themselves to others as active members. They may\nstate, however, that they were CFA Institute members in the past or refer to the years when their membership was\nactive. Therefore, Pak has not violated Standard VII (B), Reference to CFA Institute, the CFA Designation, and the\nCFA Program, by stating: \"I was a CFA Institute member for 20 years.'\nPak has also not violated Standard VII(A), Conduct as Participants in CFA Institute Programs, which prohibits any\nconduct that undermines the public's confidence that the CFA charter represents a level of achievement based on\nmerit and ethical conduct. Pak has not engaged in any conduct that undermines the public's confidence about the\nCFA charter.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_003_0.png ===\n\u2022\nQuestion 3 of 90\nand\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Question 3 of 90\nand",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q004",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is consistent with the recommended procedures for \ncompliance with the Standard relating to referral fees? \n\u25cb   Statement 1: \"Investment professionals should provide to their clients \nnotification of approved referral fee programs.\" \n\u25cb   Statement 2: \"Members should provide their employer at least annual updates \non the amount and nature of compensation received.\"",
+    "questionType": "standard",
+    "choices": {
+      "A": "Statement 1 only",
+      "B": "Statement 2 only",
+      "C": "Both Statement 1 and Statement 2"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because according to the recommended procedures for compliance with Standard VI (C), Referral Fees,\nemployers should have investment professionals provide to the clients notification of approved referral fee\nprograms.\nB. Incorrect because according to the recommended procedures for compliance with Standard VI (C), Referral Fees,\nemployers should have investment professionals provide the employer regular (at least quarterly) updates on the\namount and nature of compensation received. So, the frequency of the updates should be at least quarterly, not at\nleast annually.\nC. Incorrect because only Statement 1 is correct.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q005",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "Ritu Jain, CFA, is preparing to leave her firm and join a new employer. Prior to \nleaving the firm, Jain calls all her clients informing them of her decision to leave. \nWhen asked by the clients, Jain states lack of confidence in the firm's leadership as the \nreason for her departure and also mentions that more employees are likely to leave \nsoon. Jain has violated the Standard(s) relating:",
+    "questionType": "standard",
+    "choices": {
+      "A": "only to loyalty.",
+      "B": "only to preservation of confidentiality.",
+      "C": "both to loyalty and to preservation of confidentiality."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard IV(A), Loyalty states that CFA Institute members and candidates must act for the\nbenefit of their employer and not otherwise cause harm to their employer and Jain violates her duty of loyalty to her\nemployer by making disparaging and harmful statements about the firm to its clients. Jain can call her clients to\ninform of her decision but cannot make disparaging statements about her employer. Also according to Standard\nI|(E), Preservation of Confidentiality, members and candidates preserve the confidentiality of information\ncommunicated to them by their clients, prospective clients, and former clients. No client related information is being\ndisclosed and information pertaining to an employer is not covered by this Standard. Hence only the Standard\nrelating to preservation of confidentiality has been violated.\nB. Incorrect because according to Standard II|(E), Preservation of Confidentiality, members and candidates preserve\nthe confidentiality of information communicated to them by their clients, prospective clients, and former clients. No\nclient related information is being disclosed and information pertaining to an employer is not covered by this\nStandard. This Standard is not violated.\nC. Incorrect because according to Standard II|(E), Preservation of Confidentiality, members and candidates preserve\nthe confidentiality of information communicated to them by their clients, prospective clients, and former clients. No\nclient related information is being disclosed and information pertaining to an employer is not covered by this\nStandard. This Standard is not violated.",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q006",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Code of Ethics and Standards of Professional Conduct",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is not a requirement of Standard I, Integrity of Capital \nMarkets? Members and candidates:",
+    "questionType": "standard",
+    "choices": {
+      "A": "must promote the integrity and viability of the global capital markets for the ultimate benefit of society.",
+      "B": "must not engage in practices that distort prices or artificially inflate trading volume with the intent to mislead market\nparticipants.",
+      "C": "who possess material nonpublic information that could affect the value of an investment must not act or cause\nothers to act on the information."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the Code of Ethics of CFA Institute states that members and candidates for the CFA designation\nmust promote the integrity and viability of global capital markets for the ultimate benefit of society. This is not a\nrequirement under Standard I!, Integrity of Capital Markets, and so is the correct answer.\nB. Incorrect because Standard I|(B), Market Manipulation, states that members and candidates must not engage in\npractices that distort prices or artificially inflate trading volume with the intent to mislead market participants.\nC. Incorrect because Standard I|(A), Material Nonpublic Information, states that members and candidates who\npossess material nonpublic information that could affect the value of an investment must not act or cause others to\nact on the information.\nCode of Ethics and Standards of Professional Conduct\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Code of Ethics and Standards of Professional Conduct",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q007",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Introduction to the Global Investment Performance Standards (GIPS)",
+    "difficulty": "Easy",
+    "questionText": "Benefits of compliance with the GIPS standards least likely include:",
+    "questionType": "standard",
+    "choices": {
+      "A": "strengthening internal controls.",
+      "B": "participating in competitive bidding.",
+      "C": "eliminating in-depth due diligence for investors."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because compliance with GIPS standards may strengthen internal controls.\nB. Incorrect because compliance with GIPS standards enables a firm to participate in competitive bids against other\ncompliant firms around the world.\nC. Correct compliance with the GIPS standards does not eliminate the need for in-depth due diligence on the part of\nthe investor.\nIntroduction to the Global Investment Performance Standards (GIPS)\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Introduction to the Global Investment Performance Standards (GIPS)",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q008",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Hard",
+    "questionText": "Abe Seneca, CFA, supervises a team of analysts who create index funds for institutional investors. When Seneca\nmakes sales demonstrations without his colleagues to potential clients simulating the fund's performance, the\nscenarios he prepares show outcomes based on assumptions reflecting upside bias and positive risk assessments.\nGail Tremblay, CFA, an analyst in Seneca's group, observes that the actual performance of these index funds is less\nthan indicated in the scenario outcomes shown in the sales meetings. Seneca least likely violated which of the\nfollowing Standards.",
+    "questionType": "standard",
+    "choices": {
+      "A": "Loyalty",
+      "B": "Performance Presentation",
+      "C": "Responsibilities of Supervisors"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Seneca understates risks and only includes positive assumptions in his sales presentations in\norder to achieve higher simulated performance. This is a violation of Standard IV(A), Loyalty, because he is\ncausing reputational risk to his employer by misleading potential investors on the performance they might achieve\nwith the index funds. Standard IV(A) requires members and candidates to protect the interests of their firm by\nrefraining from any conduct that would injure the firm.\nB. Incorrect because Seneca understates risks and only includes positive assumptions in his sales presentations in\norder to achieve higher simulated performance. This is a violation of Standard II|(D), Performance Presentation,\nbecause the sales demonstrations he conducts do not provide a fair and accurate representation of performance\nthat the clients are likely to experience.\nC. Correct because Standard IV(C), Responsibilities of Supervisors, has not been violated as Seneca is not\nresponsible for the supervision of any employees when he makes sales demonstrations to clients because he\nprepared the material himself.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q009",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Hard",
+    "questionText": "Maria Bendez, CFA, is a well-known analyst. She sends her recommendations to \nall of her firm clients. However, Bendez does not disseminate her recommendations to \nthe public even though she believes that her recommendations could affect security \nprices. A client calls her and says: \"Maria, thank you! Every time you send me your \nrecommendations, I think you provide me with an advantage over other market \nparticipants.\" Has Bendez most likely violated the Standards?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, the Standard relating to material nonpublic information",
+      "C": "Yes, the Standard relating to material nonpublic information and the Standard relating to fair dealing"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because according to Standard II (A), Material Nonpublic Information, when a particularly well-known or\nrespected analyst issues a report or makes changes to his or her recommendation, that information alone may\nhave an effect on the market and thus may be considered material. However, the analyst is not a company insider\nand thus does not have access to inside information. Simply because the public in general would find the\nconclusions material does not require that the analyst make his or her work public. Investors who are not clients of\nthe analyst can either do the work themselves or become clients of the analyst to gain access to the analyst's\nexpertise. In this case, Maria simply shares her recommendation with all of her firm clients, and there is no\nevidence that she uses inside information in her reports. Thus, she did not violate Standard II (A). Bendez also did\nnot violate Standard I (B), Fair Dealing, which states that Members and Candidates must deal fairly and\nobjectively with all clients when (among other things) making investment recommendations. Each member or\ncandidate is obligated to ensure that information is disseminated in such a manner that all clients have a fair\nopportunity to act on every recommendation. In this case, Bendez did not violatee Standard I (B) because she\nsends her recommendation to all of her clients.\nB. Incorrect because Bendez has not violated Standard II (A), Material Nonpublic Information, as described in the\nrationale for the correct answer.\nCncorrect hecause Rendez has not violated Standard || (A) Material Nonnuhlic Information or Standard ||| (R) Fair\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_010_0.png ===\nQuestion 9 of 90\nrecommendauons, nink you provide me wi an aavantage over omer market parc\u0131pan\u0131s. nas bendez most l\u0131kery\nviolated the Standards?\nA. No\nB. Yes, the Standard relating to material nonpublic information\nC. Yes, the Standard relating to material nonpublic information and the Standard relating to fair dealing\nSolution\nA. Correct because according to Standard II (A), Material Nonpublic Information, when a particularly well-known or\nrespected analyst issues a report or makes changes to his or her recommendation, that information alone may\nhave an effect on the market and thus may be considered material. However, the analyst is not a company insider\nand thus does not have access to inside information. Simply because the public in general would find the\nconclusions material does not require that the analyst make his or her work public. Investors who are not clients of\nthe analyst can either do the work themselves or become clients of the analyst to gain access to the analyst's\nexpertise. In this case, Maria simply shares her recommendation with all of her firm clients, and there is no\nevidence that she uses inside information in her reports. Thus, she did not violate Standard II (A). Bendez also did\nnot violate Standard I!I (B), Fair Dealing, which states that Members and Candidates must deal fairly and\nobjectively with all clients when (among other things) making investment recommendations. Each member or\ncandidate is obligated to ensure that information is disseminated in such a manner that all clients have a fair\nopportunity to act on every recommendation. In this case, Bendez did not violatee Standard II (B) because she\nsends her recommendation to all of her clients.\nB. Incorrect because Bendez has not violated Standard II (A), Material Nonpublic Information, as described in the\nrationale for the correct answer.\nC. Incorrect because Bendez has not violated Standard II (A), Material Nonpublic Information, or Standard III (B), Fair\nDealing, as described in the rationale for the correct answer.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q010",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "According to the Standard relating to preservation of confidentiality, a member \nis required to maintain confidentiality of information communicated to her:",
+    "questionType": "standard",
+    "choices": {
+      "A": "by her former clients only.",
+      "B": "by her prospective clients only.",
+      "C": "both by her former clients and by her prospective clients."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Standard I|(E), Preservation of Confidentiality requires that members and candidates preserve\nthe confidentiality of information communicated to them by their clients, prospective clients, and former clients.\nB. Incorrect because Standard II|(E), Preservation of Confidentiality requires that members and candidates preserve\nthe confidentiality of information communicated to them by their clients, prospective clients, and former clients.\nC. Correct because Standard I(E), Preservation of Confidentiality requires that members and candidates preserve\nthe confidentiality of information communicated to them by their clients, prospective clients, and former clients.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q011",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Hard",
+    "questionText": "A firm manages $500 million in large-cap equity portfolios. Of this, \nnon-fee-paying portfolios amount to $50 million, and fee-paying non-discretionary \nportfolios total $75 million. To be compliant with the GIPS standards, the firm must \npresent the value of its large-cap composite as:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "$375 million.",
+      "B": "$425 million.",
+      "C": "$450 million."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because according to the GIPS standards, a composite must include all actual, fee-paying, discretionary\nportfolios managed in accordance with the same investment mandate, objective, or strategy. Therefore, to be\ncompliant with the GIPS standards, the firm must present its large-cap composite value as US$375 million, as the\nfirm should exclude US$50 million of non-fee-paying portfolios and US$75 million of fee-paying non-discretionary\nportfolios.\nB. Incorrect because the GIPS standards requires firms to include all actual, fee-paying, discretionary portfolios\nmanaged in accordance with the same investment mandate. Therefore, large-cap composite value of US$425\nmillion is incorrect because it excludes only fee-paying non-discretionary portfolios from the total portfolio value of\nUS$500 million. As described in the response rationale for the correct answer, the firm must present its large-cap\ncomposite value as US$375 million, not as US$425 million.\nC. Incorrect because the GIPS standards requires firms to include all actual, fee-paying, discretionary portfolios\nmanaged in accordance with the same investment mandate. Therefore, the large-cap composite value of US$450\nmillion is incorrect because it excludes only non-fee-paying portfolios from the total portfolio value of US$500\nmillion. As described in the response rationale for the correct answer, the firm must present its large-cap\ncomposite value as US$375 million, not as US$ 450 million.\nIntroduction to the Global Investment Performance Standards (GIPS)",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q012",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "Toni Lynn, CFA, is a research analyst. Lynn relies on her colleagues to \ndetermine whether the third-party research she uses is sound. Lynn also uses content \nfrom personal blogs and social media websites for her research after concluding it is \nsound. Has Lynn most likely violated the Standard relating to diligence and reasonable \nbasis?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, by using content from personal blogs and social media websites for her research",
+      "C": "Yes, by relying on her colleagues to determine whether the third-party research is sound"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because according to Standard V(A), Diligence and Reasonable Basis, a member or candidate may rely\non others in his or her firm to determine whether secondary or third-party research is sound and use the\ninformation in good faith unless the member or candidate has reason to question its validity or the processes and\nprocedures used by those responsible for the research.\nAlso, according to Standard V(A), Diligence and Reasonable basis, the sources of the information and data will\ninfluence the level of the review a member or candidate must undertake. Information and data taken from internet\nsources, such as personal blogs, independent research aggregation websites, or social media websites, likely\nrequire a greater level of review than information from more established research organizations. Because relying\non her colleagues to check third-party research is permitted; and Standard V(A) does not prohibit using personal\nblogs and social media websites for her research, Lynn has not violated Standard V(A).\nB. Incorrect because Lynn most likely has not violated Standard V(A), Diligence and Reasonable Basis, as described\nin the response rationale of the correct answer.\nC. Incorrect because Lynn most likely has not violated Standard V(A), Diligence and Reasonable Basis, as described\nin the response rationale of the correct answer.\nGuidance for Standards I-VII",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q013",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Hard",
+    "questionText": "Jolene Campbell, CFA, a well-known analyst, is working on a report about XLK Autos (XLK). XLK is developing a\nfuel-efficient car about which no public information is yet available. Campbell uses financial data and information\ngathered from automobile experts not connected to XLK about the commercial viability of XLK's project. She then\nissues a \"buy\" recommendation on the stock. Campbell sends her report exclusively to her firm's clients even though\nshe expects her report to impact XLK's stock price. Has Campbell most likely violated the Standard relating to material\nnonpublic information?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, because she uses information that is not yet public",
+      "C": "Yes, because she fails to make her recommendation public"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because according to Standard I (A), Material Nonpublic Information, when a particularly well-known or\nrespected analyst issues a report or makes changes to his or her recommendation, that information alone may\nhave an effect on the market and thus may be considered material. However, simply because the public in general\nwould find the conclusions material does not require that Campbell make her work public. Campbell is not a\ncompany insider and does not have access to inside information. Further, according to Standard I (A), the source\nor relative reliability of the information also determines materiality. The less reliable a source, the less likely the\ninformation provided would be considered material. For example, information about trials of a new drug, product,\nor service under development from qualified personnel involved in the trials is likely to be material, whereas\neducated conjecture by subject experts not connected to the trials is unlikely to be material. In this case,\ninformation gathered from automobile experts not connected to XLK about the commercial viability of XLK's project\nis not material. Therefore, Campbell has not violated Standard II (A) either by using information that is not yet\npublic or by failing to make her recommendation public.\nB. Incorrect because Campbell has not violated Standard II (A), Material Nonpublic Information, by using information\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_015_0.png ===\n\u2022\nQuestion 13 of 90\nSolution\nA. Correct because according to Standard I (A), Material Nonpublic Information, when a particularly well-known or\nrespected analyst issues a report or makes changes to his or her recommendation, that information alone may\nhave an effect on the market and thus may be considered material. However, simply because the public in general\nwould find the conclusions material does not require that Campbell make her work public. Campbell is not a\ncompany insider and does not have access to inside information. Further, according to Standard I (A), the source\nor relative reliability of the information also determines materiality. The less reliable a source, the less likely the\ninformation provided would be considered material. For example, information about trials of a new drug, product, or\nservice under development from qualified personnel involved in the trials is likely to be material, whereas educated\nconjecture by subject experts not connected to the trials is unlikely to be material. In this case, information\ngathered from automobile experts not connected to XLK about the commercial viability of XLK's project is not\nmaterial. Therefore, Campbell has not violated Standard I (A) either by using information that is not yet public or by\nfailing to make her recommendation public.\nB. Incorrect because Campbell has not violated Standard II (A), Material Nonpublic Information, by using information\nthat is not yet public, as described in the response rationale for the correct answer.\nC. Incorrect because Campbell has not violated Standard II (A), Material Nonpublic Information, by failing to make her\nrecommendation public, as described in the response rationale for the correct answer.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q014",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "According to the recommended procedures for compliance with the Standard \nrelating to additional compensation arrangements, a member should make an \nimmediate written report specifying the proposed compensation arrangements:",
+    "questionType": "standard",
+    "choices": {
+      "A": "only to her supervisor.",
+      "B": "only to her supervisor and to her firm's compliance officer.",
+      "C": "to her supervisor, to her firm's compliance officer, and to her clients."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because according to the recommended procedures for compliance with Standard IV(B), Additional\nCompensation Arrangements, members should make an immediate written report to their supervisor and\ncompliance officer specifying any compensation they propose to receive for services.\nB. Correct because according to the recommended procedures for compliance with Standard IV(B), Additional\nCompensation Arrangements, members and candidates should make an immediate written report to their\nsupervisor and compliance officer specifying any compensation they propose to receive for services.\nC. Incorrect because according to the recommended procedures for compliance with Standard IV(B), Additional\nCompensation Arrangements, members and candidates should make an immediate written report to their\nsupervisor and compliance officer - and not their clients - specifying any compensation they propose to receive\nfor services.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q015",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Ethics Application",
+    "difficulty": "Medium",
+    "questionText": "Megan Chandra, CFA, allocates an oversubscribed IPO suitable for all the \naccounts she manages. Chandra does not allocate the IPO her mother's standard \nfee-paying account or her husband's non-fee-paying account. Has Chandra violated \nthe Standards?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, by not allocating the IPO allocation to her mother's account",
+      "C": "Yes, by not allocating the IPO allocation to both her husband's and her mother's accounts"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because Chandra violated the Standards by failing to allocate the IPO to her mother's account, as\ndescribed in the response rationale of the correct answer.\nB. Correct because according to Standard VI(B), priority of transactions, family accounts that are client accounts\nshould be treated like any other firm account and should neither be given special treatment nor be disadvantaged\nbecause of the family relationship. Therefore, by forgoing allocation to her mother's fee-paying account, her\nmother, a client, has been disadvantaged. Chandra acted in accordance with the Standards by forgoing allocations\nto her husband's non-fee-paying account because according to Standard VI(B), priority of transactions, members\nor candidates may undertake transactions in accounts for which they are a beneficial owner only after their clients\nand employers have had adequate opportunity to act on a recommendation. Personal transactions include those\nmade for the member's or candidate's own account, for family (including spouse, children, and other immediate\nfamily members) accounts.\nC. Incorrect because Chandra complied with the Standards by not allocating the IPO to her husband's account, as\ndescribed in the response rationale of the correct answer.\nEthics Application\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Ethics Application",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q016",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is not a recommended procedure for compliance with the \nStandard relating to misrepresentation? Firms should:",
+    "questionType": "standard",
+    "choices": {
+      "A": "avoid verifying information from third-party firms for timely trade executions.",
+      "B": "specifically designate which employees are authorized to speak on behalf of the firm.",
+      "C": "periodically review employee correspondence that contains representations of individual qualifications."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because when providing information to clients from a third party, members and candidates share a\nresponsibility for the accuracy of the marketing and distribution materials that pertain to the third party's\ncapabilities, services, and products. Misrepresentation by third parties can damage the member's or candidate's\nreputation, the reputation of the firm, and the integrity of the capital markets. Members and candidates should\nencourage their employers to develop procedures for verifying information of third-party firms. So, the\nrecommendation is to verify information, but not to avoid verifying it.\nB. Incorrect because firms can also help prevent misrepresentation by specifically designating which employees are\nauthorized to speak on behalf of the firm.\nC. Incorrect because firms can assist member and candidate compliance by periodically reviewing employee\ncorrespondence and documents that contain representations of individual or firm qualifications.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q017",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "A portfolio manager is hired by an executive manager of a trust. The duty of \nloyalty is owed to the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "trustee.",
+      "B": "executive manager.",
+      "C": "beneficiaries of the trust."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because according to Standard III (A), Loyalty, Prudence, and Care, when the manager is responsible for\nthe portfolios of pension plans or trusts, however, the client is not the person or entity who hires the manager but,\nrather, the beneficiaries of the plan or trust. The duty of loyalty is owed to the ultimate beneficiaries.\nB. Incorrect because according to Standard III (A), Loyalty, Prudence, and Care, when the manager is responsible for\nthe portfolios of pension plans or trusts, however, the client is not the person or entity who hires the manager but,\nrather, the beneficiaries of the plan or trust. The duty of loyalty is owed to the ultimate beneficiaries.\nC. Correct because according to Standard III (A), Loyalty, Prudence, and Care, when the manager is responsible for\nthe portfolios of pension plans or trusts, however, the client is not the person or entity who hires the manager but,\nrather, the beneficiaries of the plan or trust. The duty of loyalty is owed to the ultimate beneficiaries.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q018",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "According to the recommended procedures for compliance with the Standard \nrelating to record retention, who is most likely responsible for maintaining the records \nthat support investment actions?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The firm",
+      "B": "Research analysts",
+      "C": "The chief compliance officer"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct, because according to the recommended procedures for compliance with CFA Institute Standard V(C),\nRecord Retention, the responsibility to maintain records that support investment action generally lies with the firm,\nrather than individuals.\nB. Incorrect because according to the recommended procedures for compliance with Standard V(C), Record\nRetention, neither research analysts nor the chief compliance officer is responsible for maintaining records that\nsupport investment actions. Members and candidates must, however, archive research notes and documents that\nsupport their investment-related communications, all of which belong to the firm. Archiving will assist firms in\ncomplying with this requirement for preservation of internal or external records.\nC. Incorrect because according to the recommended procedures for compliance with Standard V(C), Record\nRetention, neither research analysts nor the chief compliance officer is responsible for maintaining records that\nsupport investment actions. Members and candidates must, however, archive research notes and documents that\nsupport their investment-related communications, all of which belong to the firm. Archiving will assist firms in\ncomplying with this requirement for preservation of internal or external records.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q019",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Introduction to the Global Investment Performance Standards (GIPS)",
+    "difficulty": "Medium",
+    "questionText": "To be compliant with the GIPS standards, after a firm presents five years of \nperformance history, it must build up to a minimum of:",
+    "questionType": "standard",
+    "choices": {
+      "A": "7 years of compliant performance presentation.",
+      "B": "10 years of compliant performance presentation.",
+      "C": "15 years of compliant performance presentation."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because, as described in the response rationale for the correct answer, after a firm presents a minimum\nof five years of GIPS-compliant performances, the firm must present an additional year of performance each year,\nbuilding up to a minimum of 10 years of GIPS-compliant performance, not 7 years of compliant performance.\nB. Correct because the GIPS standards state: A firm is required to initially present, at a minimum, five years of annual\ninvestment performance that is compliant with the GIPS standards. If the composite or pooled fund has been in\nexistence less than five years, the firm must present performance since the composite or pooled fund inception\ndate. Prospectively, the firm must present an additional year of performance each year, building up to a minimum of\n10 years of GIPS-compliant performance.\nC. Incorrect because, as described in the response rationale for the correct answer, after a firm presents a minimum\nof five years of GIPS-compliant performances, the firm must present an additional year of performance each year,\nbuilding up to a minimum of 10 years of GIPS-compliant performance, not 15 years of compliant performance.\nIntroduction to the Global Investment Performance Standards (GIPS)\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Introduction to the Global Investment Performance Standards (GIPS)",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q020",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Hard",
+    "questionText": "Meghna Shah, CFA, manages a small-cap fund. Applying mosaic theory, Shah \nconcludes that AK Tech (AKT) is overpriced and sells the fund's significant holding in \nAKT for a profit. Shah is aware that her transaction could impact AKT's price because \nthe position is large enough to require disclosure to stock exchanges. A blog tracking \nstock exchange news reports Shah's transaction, which leads to 8% decline in AKT's \nprice, causing losses to other investors. \nHas Shah violated the Standards?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, the Standard relating to market manipulation",
+      "C": "Yes, the Standard relating to material nonpublic information"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard I|(B), Market Manipulation, is not intended to preclude transactions undertaken on\nlegitimate trading strategies based on perceived market inefficiencies. The intent of the action is critical to\ndetermining whether it is a violation of this standard. Shah sold her fund's stake in AKT. She is not required to sell\nsmall quantities of AKT as long as her transaction does not disadvantage investors in her fund. That AKT declined\n8% after a blog reported her transaction cannot be held against her. Therefore, Shah has not violated Standard\nI|(B).\nAlso, according to Standard I|(A), Material Nonpublic Information, the analyst may use significant conclusions\nderived from the analysis of public and nonmaterial nonpublic information as the basis for investment\nrecommendations and decisions even if those conclusions would have been material inside information had they\nbeen communicated directly to the analyst by a company. Under the \"mosaic theory,\" financial analysts are free to\nact on this collection, or mosaic, of information without risking violation. Therefore, Shah has also not violated\nStandard I|(A) by applying mosaic theory to sell AKT.\nB. Incorrect because Shah did not violate Standard |(B), Market Manipulation, as described in the response rationale\nfor the correct answer.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_023_0.png ===\nQuestion 20 of 90\nexchange news repors onan s transacuon, wnicneaus to o% decine in Ants price, causing losses to ouner investors.\nHas Shah violated the Standards?\nA. No\nB. Yes, the Standard relating to market manipulation\nC. Yes, the Standard relating to material nonpublic information\nSolution\nA. Correct because Standard (B), Market Manipulation, is not intended to preclude transactions undertaken on\nlegitimate trading strategies based on perceived market inefficiencies. The intent of the action is critical to\ndetermining whether it is a violation of this standard. Shah sold her fund's stake in AKT. She is not required to sell\nsmall quantities of AKT as long as her transaction does not disadvantage investors in her fund. That AKT declined\n8% after a blog reported her transaction cannot be held against her. Therefore, Shah has not violated Standard\nAlso, according to Standard I|(A), Material Nonpublic Information, the analyst may use significant conclusions\nderived from the analysis of public and nonmaterial nonpublic information as the basis for investment\nrecommendations and decisions even if those conclusions would have been material inside information had they\nbeen communicated directly to the analyst by a company. Under the \"mosaic theory,\" financial analysts are free to\nact on this collection, or mosaic, of information without risking violation. Therefore, Shah has also not violated\nStandard II(A) by applying mosaic theory to sell AKT.\nB. Incorrect because Shah did not violate Standard I(B), Market Manipulation, as described in the response rationale\nfor the correct answer.\nC. Incorrect because Shah did not violate Standard lI(A), Material Nonpublic Information, as described in the\nresponse rationale for the correct answer.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q021",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "Praful Chandarana, CFA, is starting a new business to offer investment \nconsulting services to pension fund trustees in response to a new regulation that \nrequires all pension fund Investment Policy Statements (IPS) to be reviewed and \napproved by an independent CFA charterholder. Prior to starting the new business, he \nmeets with the pension fund regulator to clarify if the CFA charterholder undertaking \nthe IPS review should be a licensed financial advisor by the capital markets regulator. \nThe capital markets regulator requires and grants licenses to those giving investment \nadvice to clients. The pension regulator states that they do not require the CFA \ncharterholder to hold a financial advisor's license, despite financial-related advice \nbeing given to the pension funds during any IPS review. Chandarana therefore starts \nhis new business to undertake IPS reviews without obtaining a financial advisor's \nlicense from the capital markets regulator. Subsequently, when clients of his former \nemployer contact him he informs them of his new company and the services he offers. \nDoes Chandarana most likely violate the Code and Standards?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No",
+      "B": "Yes, the Standard relating to loyalty",
+      "C": "Yes, the Standard relating to knowledge of the law"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Chandarana failed to obtain a financial advisor's license. The CFA Code of Ethics requires\nChandarana to uphold the rules governing capital markets. Standard |(A), Knowledge of the Law, states that when\nrules or regulations are in conflict, members must comply with the more strict law, in this case the requirement for\nfinancial advisors to be licensed.\nB. Incorrect because Chandarana is not restricted from speaking with clients of his old employer by Standard IV(A),\nLoyalty. Chandarana did not contact the old employer's clients; they contacted him. He did not use the old\nemployer's contact list. In addition, he is able to inform the clients of his new business after he has left the service\nof his old employer.\nC. Correct because the CFA Code of Ethics requires Chandarana to uphold the rules governing financial advisors.\nHowever, he failed to do so in the absence of obtaining a financial advisor's license. Standard I(A), Knowledge of\nthe Law, states that when rules or regulations are in conflict, members must complv with the more strict law. in this\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_025_0.png ===\n\u2022\nQuestion 21 of 90\nregulator to clarify if the CFA charterholder undertaking the IPS review should be a licensed financial advisor by the\ncapital markets regulator. The capital markets regulator requires and grants licenses to those giving investment advice\nto clients. The pension regulator states that they do not require the CFA charterholder to hold a financial advisor's\nlicense, despite financial-related advice being given to the pension funds during any IPS review. Chandarana therefore\nstarts his new business to undertake IPS reviews without obtaining a financial advisor's license from the capital\nmarkets regulator. Subsequently, when clients of his former employer contact him he informs them of his new company\nand the services he offers. Does Chandarana most likely violate the Code and Standards?\nA. No\nB. Yes, the Standard relating to loyalty\nC. Yes, the Standard relating to knowledge of the law\nSolution\nA. Incorrect because Chandarana failed to obtain a financial advisor's license. The CFA Code of Ethics requires\nChandarana to uphold the rules governing capital markets. Standard |(A), Knowledge of the Law, states that when\nrules or regulations are in conflict, members must comply with the more strict law, in this case the requirement for\nfinancial advisors to be licensed.\nB. Incorrect because Chandarana is not restricted from speaking with clients of his old employer by Standard IV(A),\nLoyalty. Chandarana did not contact the old employer's clients; they contacted him. He did not use the old\nemployer's contact list. In addition, he is able to inform the clients of his new business after he has left the service\nof his old employer.\nC. Correct because the CFA Code of Ethics requires Chandarana to uphold the rules governing financial advisors.\nHowever, he failed to do so in the absence of obtaining a financial advisor's license. Standard I(A), Knowledge of\nthe Law, states that when rules or regulations are in conflict, members must comply with the more strict law, in this\ncase the requirement for financial advisors to be licensed.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q022",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "Arshani Madan, CFA, develops a product that selects mutual funds based on \nhistorical data. Madan tests her methodology and produces simulated performance \nresults. The promotional material for the product does not indicate that the results are \nsimulated. Madan has violated the Standards relating:",
+    "questionType": "standard",
+    "choices": {
+      "A": "only to performance presentation.",
+      "B": "only to communication with clients and prospective clients.",
+      "C": "both to performance presentation and communication with clients and prospective clients."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Madan as viled both Standard IlD, Performance Presentation, and Standard (B),\nCommunication with Clients and Prospective Clients, as described in the response rationale to the correct answer.\nB. Incorrect because Madan has violated both Standard I (D), Performance Presentation, and Standard V(B),\nCommunication with Clients and Prospective Clients, as described in the response rationale to the correct answer.\nC. Correct because Standard II|(D), Performance Presentation, requires members and candidates to provide credible\nperformance information to clients and prospective clients and to avoid misstating performance or misleading\nclients and prospective clients about the investment performance of members or candidates or their firms. This\nstandard encourages full disclosure of investment performance data to clients and prospective clients. By not\ndisclosing that the results related to the product were simulated Madan has violated Standard I||(D). Also,\naccording to Standard V(B), Communication with Clients and Prospective Clients, members must disclose to\nclients and prospective clients the basic format and general principles of the investment processes they use to\nanalyze investments, select securities, and construct portfolios and must promptly disclose any changes that might\nmaterially affect those processes. By not disclosing the use of simulated results, Madan has also violated Standard\nV(B).\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q023",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "With respect to issuer-paid research, members are not required to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "strictly limit the type of compensation they accept from the covered company.",
+      "B": "fully disclose the nature of compensation received from the covered company.",
+      "C": "accept compensation related only to investment performance of the covered company."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because according to Standard I (B), independent analysts must also strictly limit the type of\ncompensation that they accept for conducting issuer-paid research. Otherwise, the content and conclusions of the\nreports could reasonably be expected to be determined or affected by compensation from the sponsoring\ncompanies. Compensation that might influence the research report could be direct, such as payment based on the\nconclusions of the report, or indirect, such as stock warrants or other equity instruments that could increase in\nvalue on the basis of positive coverage in the report. In such instances, the independent analyst has an incentive to\navoid including negative information or making negative conclusions.\nB. Incorrect because analysts must engage in thorough, independent, and unbiased analysis and must fully disclose\npotential conflicts of interest, including the nature of their compensation. Otherwise, analysts risk misleading\ninvestors. Thus, members must disclose the general nature of compensation (for example flat fee, performance-\nbased, issuance of equity, etc.) but are not required to disclose the amount of compensation.\nC. Correct because according to Standard I (B), Independence and Objectivity, independent analysts must also\nstrictly limit the type of compensation that they accept for conducting issuer-paid research. Otherwise, the content\nand conclusions of the reports could reasonably be expected to be determined or affected by compensation from\nthe sponsoring companies. Compensation that might influence the research report could be direct, such as\npayment based on the conclusions of the report, or indirect, such as stock warrants or other equity instruments that\ncould increase in value on the basis of positive coverage in the report. In such instances, the independent analyst\nhas an incentive to avoid including negative information or making negative conclusions.\nGuidance for Standards I-VII",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q024",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "Kush Shah, CFA, is the chief investment officer of an investment firm. Shah \ndiscovers during a routine review of the firm's trading system that the firm \nerroneously bought shares of lY Steel (IYS) for several clients. Shah immediately \nsells lY shares and realises significant profits for the clients. Later, Shah outsources a \nportion of the clients' portfolios to an external manager. Shah does not notify the firm's \nclients about the external manager because the fund's stock selection process remains \nunchanged. Shah has violated the Standards because he failed to notify the clients:",
+    "questionType": "standard",
+    "choices": {
+      "A": "only about the erroneous purchase of IY shares.",
+      "B": "only about outsourcing a portion of the clients' portfolios to an external manager.",
+      "C": "about the erroneous purchase of lY shares and about outsourcing a portion of the clients' portfolios to an external\nmanager."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Shah violated the Standard by failing to notify clients both about the erroneous purchase of lY\nshares and about outsourcing a portion of the clients' portfolios to an external manager, as described in the\nresponse rationale to the correct answer.\nB. Incorrect because Shah violated the Standard by failing to notify clients both about the erroneous purchase of lY\nshares and about outsourcing a portion of the clients' portfolios to an external manager, as described in the\nresponse rationale to the correct answer.\nC. Correct because according to Standard V(B) relating to Communication with Clients and Prospective Clients, the\nmember or candidate must keep clients and other interested parties informed on an ongoing basis about changes\nto the investment processes, specially newly identified significant risks and limitations. Thus, the outsourcing to the\nexternal manager should be notified to clients. Also Shah, violated V(B) by not disclosing the error in the trading\nsystem. Clients should have been informed about the error and the corrective actions the firm was undertaking on\ntheir behalf. Hence, both actions constitute a violation of the Standards.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q025",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Easy",
+    "questionText": "According to the Standard relating to conduct as participants in CFA Institute \nprograms, CFA candidates are permitted to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "disclose broad topical areas not tested on the exam.",
+      "B": "discuss curriculum material in study groups in preparation for the exam.",
+      "C": "disclose information on formulas tested in the exam after taking the exam."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because according to Standard VI(A), Conduct as Participants in CFA Institute Programs, examples of\ninformation that cannot be disclosed by candidates sitting for an exam include broad topical areas and formulas\ntested or not tested on the exam.\nB. Correct because Standard VI(A), Conduct as Participants in CFA Institute Programs, does not prohibit candidates\nfrom discussing nonconfidential information or curriculum material with others or in study groups in preparation for\nthe exam.\nC. Incorrect because according to Standard VII(A), Conduct as Participants in CFA Institute Programs, all aspects of\nthe exam, including questions, broad topical areas, and formulas, tested or not tested, are considered confidential\nuntil such time as CFA Institute elects to release them publicly.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q026",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Guidance for Standards I-VII",
+    "difficulty": "Medium",
+    "questionText": "The Standard relating to misconduct addresses:",
+    "questionType": "standard",
+    "choices": {
+      "A": "only all conduct that reflects poorly on members' professional integrity.",
+      "B": "only all actions violating trust in members' professional and private lives.",
+      "C": "both all conduct that reflects poorly on members' professional integrity and all actions violating trust in members'\nprofessional and private lives."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard I (D), Misconduct, addresses all conduct that reflects poorly on the professional\nintegrity, good reputation, or competence of members and candidates.\nB. Incorrect because Standard I (D), Misconduct, is primarily aimed at conduct and actions related to a member's or\ncandidate's professional life.\nC. Incorrect because Standard I (D), Misconduct, addresses all conduct that reflects poorly on the professional\nintegrity, good reputation, or competence of members and candidates; the Standard doesn't address all actions in\nmembers' private lives.\nGuidance for Standards I-VII\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Guidance for Standards I-VII",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q027",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Introduction to the Global Investment Performance Standards (GIPS)",
+    "difficulty": "Medium",
+    "questionText": "A firm claiming compliance with the GIPS standards:",
+    "questionType": "standard",
+    "choices": {
+      "A": "can claim compliance on specific composites.",
+      "B": "is responsible for maintaining that compliance.",
+      "C": "must be verified by an independent third party."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because according to GIPS standards, compliance is a firm-wide process that cannot be achieved on a\nsingle product or composite. Further, verification is performed with respect to an entire firm, not on specific\ncomposites. Therefore, a firm that claims compliance with the GIPS standards cannot select those composites it is\ncompliant with but must comply on a firm-wide basis.\nB. Correct because according to GIPS standards, firms that claim compliance with the GIPS standards are\nresponsible for their claim of compliance and for maintaining that compliance.\nC. Incorrect because according to GIPS standards, once a firm claims compliance with the Standards, they may\nvoluntarily hire an independent third party to perform a verification in order to increase confidence in the firm's\nclaim of compliance. Therefore, a firm that claims compliance with the GIPS standards is not required to perform a\nverification of its claim of compliance by using an independent third party, but may do so voluntarily.\nIntroduction to the Global Investment Performance Standards (GIPS)\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Introduction to the Global Investment Performance Standards (GIPS)",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q028",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "The combination of projects that provides the best choice is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1 and Z.",
+      "B": "1, 3, and 4.",
+      "C": "2, 3, and 4."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. $1,100 investment for an NPV = $200 versus a $1,000 investment for an NPV = $200.\nB. Incorrect. $1,100 investment for an NPV = $200 versus a $1,000 investment for an NPV = $200.\nC. Correct. The company should choose the combination of projects that maximizes net present value (NPV) subject\nto the budget constraint of $1,100.\nProjects\n1 + 2\n1 + 3 + 4\n2 + 3 + 4\nInvestment Required\n600 + 500 = 1,100\n600 + 300 + 200 = 1,100\n500 + 300 + 200 = 1,000\nNPV\n100 + 100 = 200\n100 + 50 + 50 = 200\n100 + 50 + 50 = 200\nDecision\nNPV = $200 with the least\ninvestment",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q029",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "The interest coverage ratio is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "14.",
+      "B": "15.",
+      "C": "16."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the interest coverage ratio is EBIT \u00f7 interest payments. EBIT is earnings before interest and\ntaxes. Thus, EBIT = 20 + 2 + 6 = 28. Interest coverage = 28 \u00f7 2 = 14.\nB. Incorrect because the interest coverage ratio is miscalculated as (net income + depreciation + taxes) \u00f7 interest\npayments = (20 + 4 + 6) \u00f7 2 = 15.\nC. Incorrect because the interest coverage ratio is miscalculated as EBITDA \u00f7 interest payments = (20 + 2 + 4 + 6) \u00f7\n2 = 16.\nFinancial Analysis Techniques\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Financial Analysis Techniques",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q030",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "International Trade",
+    "difficulty": "Medium",
+    "questionText": "If trading partners are to benefit from allowing the free movement of factors of \nproduction among their members, the trading partners most likely need to form a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "customs union.",
+      "B": "free trade area.",
+      "C": "common market."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. A customs union allows for the flow of goods and services among members and has a common trade\npolicy against non-members. A customs union does not allow the free movement of factors of production among its\nmembers.\nB. Incorrect. A free trade area eliminates barriers against the flow of goods and services among its members, but\neach country has its own policies with respect to non-members. A free trade area does not allow the free\nmovement of factors of production among its members.\nC. Correct. A common market allows the free movement of all factors of production among its members. It is a higher\nlevel of economic integration than what is available from either a free trade area or a customs union.\nInternational Trade\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "International Trade",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q031",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Balance Sheets",
+    "difficulty": "Medium",
+    "questionText": "With respect to debt securities measured at fair value through other \ncomprehensive income:",
+    "questionType": "standard",
+    "choices": {
+      "A": "both interest income and unrealized gains and losses are recognized in other comprehensive income.",
+      "B": "interest income is recognized in other comprehensive income while unrealized gains and losses are not\nrecognized.",
+      "C": "interest income is recognized in profit and loss while unrealized gains and losses are recognized in other\ncomprehensive income."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because, in the case of securities classified as Measured at Fair Value through Other Comprehensive\nIncome (IFRS), or equivalently as Available-for-Sale debt securities (US GAAP), interest income is recognized in\nprofit and loss while unrealized gains and losses are recognized in other comprehensive income.\nB. Incorrect because, in the case of securities classified as Measured at Fair Value through Other Comprehensive\nIncome (IFRS), or equivalently as Available-for-Sale debt securities (US GAAP), interest income is recognized in\nprofit and loss while unrealized gains and losses are recognized in other comprehensive income.\nC. Correct because, in the case of securities classified as Measured at Fair Value through Other Comprehensive\nIncome (IFRS), or equivalently as Available-for-Sale debt securities (US GAAP), the income statement shows only\nthe interest income (which is then reflected in retained earnings on the ending balance sheet). The unrealized gain\ndoes not appear on the income statement; instead, it would appear on a Statement of Comprehensive Income as\nOther Comprehensive Income.\nAnalyzing Balance Sheets\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Balance Sheets",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q032",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "The Firm and Market Structures",
+    "difficulty": "Medium",
+    "questionText": "For a non-colluding oligopoly with a price leader, the optimal market price is determined by the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "dominant firm's demand schedule.",
+      "B": "market's aggregate demand curve.",
+      "C": "market's marginal revenue and marginal cost."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because in the case of the dominant firm, with the other firms following the price leader, the optimal price\nis determined at the output level (of the dominate firm) where MR = MC. The profit-maximizing price is then\ndetermined by the output position of the segment of the demand function faced by the dominant firm. Therefore,\nthe optimal price is determined by the dominant firm's portion of the total demand curve (rather than the aggregate\nor total market demand curve).\nB. Incorrect because in the case of the dominant firm, with the other firms following the price leader, the optimal price\nis determined at the output level (of the dominate firm) where MR = MC. The profit-maximizing price is then\ndetermined by the output position of the segment of the demand function faced by the dominant firm. Therefore,\nthe optimal price is determined by the dominant firm's portion of the total demand curve (rather than the aggregate\nor total market demand curve).\nC. Incorrect because, in an oligopolistic market, the equilibrium price comes from the demand curve, whereas the\noutput level comes from the relationship between marginal revenue and marginal cost.\nFurther, in the case of the dominant firm, with the other firms following the price leader, the optimal price is\ndetermined at the output level where MR = MC. The profit-maximizing price is then determined by the output\nposition of the segment of the demand function faced by the dominant firm.\nThe Firm and Market Structures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "The Firm and Market Structures",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q033",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "Changes to the allowance for inventory obsolescence have already been reflected \nin cost of sales. The days of inventory on hand (based on average inventory and \n365-day year) for Year 2 is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "45.",
+      "B": "49.",
+      "C": "52."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because IFRS state that inventories shall be measured (and carried on the balance sheet) at the lower of\ncost and net realizable value; Inventory turnover ratio = Cost of sales \u00f7 Average inventory and Days of inventory on\nhand = Number of days in period / Inventory turnover ratio. Accordingly, Inventory turnover ratio = 1,000/ [125 +\n120) / 2] = 8.163; and Days of inventory on hand = Number of days in period / Inventory turnover ratio = 365 /\n8.163 = 44.7 = 45.\nB. Incorrect because inventories in both years were measured at cost instead of the lower of cost and net realizable\nvalue. Hence, Inventory turnover ratio = 1,000 / [(150 + 120) / 2] = 1,000 / 135 ~ 7.407; and Days of inventory on\nhand = 365 / 7.407 = 49.3 ~ 49.\nC. Incorrect because inventories in both years were measured at net realizable value instead of the lower of cost and\nnet realizable value. Hence, Inventory turnover ratio = 1,000 / [(125 + 160) / 2] = 1,000 / 142.5 = 7.018; and Days\nof inventory on hand = 365 / 7.018 = 52.0 = 52.\nAnalycie nf inventoriac",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q034",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Portfolio Mathematics",
+    "difficulty": "Medium",
+    "questionText": "The standard deviation of the company's earnings is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$115 million.",
+      "B": "$134 million.",
+      "C": "$375 million."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the expected value is calculated as E(X) = P(X,)X, + P(X2)X2+... + P(X)X, = 0.25x100 +\n0.70\u00d7300 + 0.05\u00d7600 = 25 + 210 + 30 = 265 and the variance is calculated as 2(X) = E{IX - E(X)]} = 0.25\u00d7(100\n- 265)2 + 0.70\u00d7(300 - 265)2 + 0.05\u00d7(600 - 265)2 = 6,806.25 + 857.50 + 5,611.25 = 13,275 and the standard\ndeviation is the positive square root of variance, i.e. 13,27512 = $115.22 = $115 million.\nB. Incorrect because the candidate incorrectly calculates the expected value as the unweighted mean, i.e. E(X) # (100\n+ 300 + 600)/3 = 333.33. Then the variance is calculated as o2(X) = E{IX - E(X)]2 } = 0.25x(100 - 333.33)2 +\n0.70\u00d7(300 - 333.33)2 + 0.05\u00d7(600 - 333.33)2 = 13,610.72 + 777.62 + 3,555.64 = 17,943.98 and the standard\ndeviation is the positive square root of variance, i.e. 17,943.9812 = $133.96 = $134 million.\nC. Incorrect because the candidate omits the probabilities in the calculation of variance.\nThe candidate calculates the expected value correctly as E(X) = P(X)X, + P(X2)X2+... + P(X)Xn = 0.25\u00d7100 +\n0.70\u00d7300 + 0.05\u00d7600 = 25 + 210 + 30 = 265. The candidate then incorrectly calculates the variance as o (X) =\nHe 2 - 0\u042ae\u0427\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_039_0.png ===\n\u2022\nQuestion 34 of 90\nv.Lu\n0.70\n0.05\n300\n600\nQ. The standard deviation of the company's earnings is closest to:\nA. $115 million.\nB. $134 million.\nC. $375 million.\nSolution\nA. Correct because the expected value is calculated as E(X) = P(X,)X, + P(X2)X2+... + P(X)Xn =0.25x100 +\n0.70\u00d7300 + 0.05\u00d7600 = 25 + 210 + 30 = 265 and the variance is calculated as o2(X) = E{[X - E(X)]2 = 0.25x(100\n- 265)2 + 0.70\u00d7(300 - 265)2 + 0.05\u00d7(600 - 265)2 = 6,806.25 + 857.50 + 5,611.25 = 13,275 and the standard\ndeviation is the positive square root of variance, i.e. 13,2751/2 = $115.22 = $115 million.\nB. Incorrect because the candidate incorrectly calculates the expected value as the unweighted mean, i.e. E(X) # (100\n+ 300 + 600)/3 = 333.33. Then the variance is calculated as 04(X) = E{[X - E(X)]2 = 0.25\u00d7(100 - 333.33)2+\n0.70\u00d7(300 - 333.33)2 + 0.05\u00d7(600 - 333.33)2 = 13,610.72 + 777.62 + 3,555.64 = 17,943.98 and the standard\ndeviation is the positive square root of variance, i.e. 17,943.9812 = $133.96 = $134 million.\nC. Incorrect because the candidate omits the probabilities in the calculation of variance.\nThe candidate calculates the expected value correctly as E(X) = P(X)X, + P(X2)X2+... + P(X)Xn =0.25\u00d7100 +\n0.70\u00d7300 + 0.05\u00d7600 = 25 + 210 + 30 = 265. The candidate then incorrectly calculates the variance as o(X) =\nE{IX - E(X)]< } # (100 - 265)2 + (300 - 265)2 + (600 - 265)2 = 27,225 + 1,225 + 112,225 = 140,675 and the\nstandard deviation is the positive square root of variance, i.e. 140,67512 = $375.07 = $375 million.\nPortfolio Mathematics\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Portfolio Mathematics",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q035",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Fiscal Policy",
+    "difficulty": "Easy",
+    "questionText": "Both monetary and fiscal policies can most likely be used by a government to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "redistribute income and wealth.",
+      "B": "affect the level of interest rates.",
+      "C": "influence the level of economic activity."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. Only fiscal policy can be used to redistribute income and wealth.\nB. Incorrect. Only monetary policy can be used to affect the level of interest rates.\nC. Correct. Both monetary and fiscal policies are used to regulate economic activity over time.\nFiscal Policy\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Fiscal Policy",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q036",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Introduction to Big Data Techniques",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements is most accurate? Fintech applications:",
+    "questionType": "standard",
+    "choices": {
+      "A": "can perform tasks at levels surpassing human capabilities.",
+      "B": "eliminate the need for humans in providing investment advice to retail investors.",
+      "C": "use models that outperform traditional statistical models in revealing linear relationships."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because fintech has since advanced into decision-making applications based on complex machine-\nlearning logic, where computer programs are able to 'learn' how to complete tasks over time. In some applications,\nadvanced computer systems are performing tasks at levels far surpassing human capabilities.\nB. Incorrect because robo-advisers or automated personal wealth management services provide investment\nservices to a larger number of retail investors at lower cost than traditional adviser models can provide. However,\nas the complexity and size of an investor's portfolio grows, robo-advisers may not be able to sufficiently address\nthe particular preferences and needs of the investor. In the case of extremely affluent investors who may own a\ngreater number of asset types\u2014including alternative investments (e.g., venture capital, private equity, hedge\nfunds, and real estate) \u2014in addition to global stocks and bonds and have greater demands for customization, the\nneed for a team of human advisers, each with particular areas of investment or wealth-management expertise, is\nlikely to endure.\nC. Incorrect because for extremely large datasets, techniques involving artificial intelligence (Al)-computer\nsystems capable of performing tasks that previously required human intelligence\u2014may be better suited to identify\ncomplex, non-linear relationships than traditional quantitative methods and statistical analysis. Therefore, fintech\n(Al) models are not necessarily better than traditional models in identifying linear relationships.\nIntroduction to Big Data Techniques\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "Introduction to Big Data Techniques",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q037",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "When estimating a target capital structure, the equity weight associated with a \ndebt-to-equity ratio of 0.6 is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "37.5%",
+      "B": "40.0%.",
+      "C": "62.5%."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because this number represents the debt weight, not equity weight. A simple way of transforming a debt-\nto-equity ratio (D/E) into a weight\u2014 that is, D/(D + E) \u2014is to divide D/E by 1 + D/E. In this case the debt weight is\n0.6/1.6 = 37.5%\nB. Incorrect because this number (incorrectly)assumes that a debt-to-equity ratio of 0.6 corresponds to 60% debt.\nC. Correct because a simple way of transforming a debt-to-equity ratio (D/E) into a weight that is, D/(D + E)is to\ndivide D/E by 1 + D/E. In this case, Debt weight = 0.6/1.6 = 37.5%. If the weight of debt is 37.5%, the weight of\nequity will be (1-37.5%) = 62.5%.\nCapital Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Capital Structure",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q038",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Introduction to Financial Statement Modeling",
+    "difficulty": "Medium",
+    "questionText": "A company is forecasting 10% organic growth in revenues. The company \nbelieves sales volume will grow by 6.4%. \nThe forecasted price/mix impact for the company is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "3.4%.",
+      "B": "17.0%.",
+      "C": "56.3%"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because organic revenue growth is a combination of volume growth and price/mix impact;\n1 + organic growth % = (1 + volume growth %) \u00d7 (1 + price/mix %);\n1 + 10% = (1 + 6.4%) \u00d7 (1 + price/mix %)\n1.0338 = 1 + price/mix %\nprice/mix % = 0.0338 ~ 3.4%.\nB. Incorrect because it computes price/mix % as (1 + organic growth %) \u00d7 (1 + volume growth %) - 1; = (1 +10%) x\n(1 + 6.4%) - 1; = 1.1704 - 1 = 0.1704 = 17.0%.\nC. Incorrect because it computes price/mix % as organic growth / volume growth - 1; 10% / 6.4% - 1 = 1.5625 - 1 =\n0.5625 = 56.3%.\nIntroduction to Financial Statement Modeling\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Introduction to Financial Statement Modeling",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q039",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Rates and Return",
+    "difficulty": "Medium",
+    "questionText": "An account has a stated annual interest rate of 3.6% with monthly compounding. \nThe number of years it will take for an initial investment in the account to double is \nclosest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "19.3.",
+      "B": "19.6.",
+      "C": "20.0."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because with more than one compounding period per year, the future value formula can be expressed as\nFVN= PV[1 + (rJm))mN where r, is the stated annual interest rate, mis the number of compounding periods per\nyear, and N stands for the number of years. Moreover, we can identify 's = 0.036 and m = 12, and for the initial\ninvestment to double we must have FVN/PV = 2. Hence, the number of years, N, must satisfy 2 = [1 +\n(0.036/12)]12N\n, which can be solved as N = In(2)/[12 x In (1.003)] = 19.2830 = 19.3 years.\nB. Incorrect because it neglects the monthly compounding and assumes that 3.6% compounds annually. In this case\nN must satisfy 2 = 1.036~\n, or N = In(2)/In(1.036) = 19.5986 = 19.6 years.\nC. Incorrect because it ignores the monthly compounding and uses the rule of 72. To quickly approximate the number\nof periods, practitioners sometimes use an ad hoc rule called the Rule of 72: Divide 72 by the stated interest rate\nto get the approximate number of years it would take to double an investment at the interest rate. With an interest\nrate of 3.6% the rule of thumb gives: 72/3.6 = 20 years. However, the Rule of 72 is only an approximation.\nRates and Return\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "Rates and Return",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q040",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "When a company's payables turnover ratio is lower compared to its peers, the \ncompany is most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "utilizing early payment discounts.",
+      "B": "taking advantage of lenient supplier terms.",
+      "C": "receiving payments from customers faster than its peers."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because a payables turnover ratio that is high (low days payable) relative to the industry could indicate\nthat the company is not making full use of available credit facilities; alternatively, it could result from a company\ntaking advantage of early payment discounts. Thus, a lower payable turnover ratio could mean the company has\nhigher days payable and most likely is not taking advantage of early payment discounts.\nB. Correct because an excessively low turnover ratio (high days payable) could indicate trouble making payments on\ntime, or alternatively, exploitation of lenient supplier terms.\nC. Incorrect because receiving payments from customers faster than the industry norm impacts the receivables\nturnover rather than the payables turnover. The number of DSO represents the elapsed time between a sale and\ncash collection, reflecting how fast the company collects cash from customers to whom it offers credit.\nFinancial Analysis Techniques\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Financial Analysis Techniques",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q041",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "In hypothesis testing, which of the following is stated in terms of population parameters?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The null hypothesis only",
+      "B": "The alternative hypothesis only",
+      "C": "Both the null hypothesis and the alternative hypothesis"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the null and alternative hypotheses are stated in terms of population parameters, and we use\nsample statistics to test these hypotheses.\nB. Incorrect because the null and alternative hypotheses are stated in terms of population parameters, and we use\nsample statistics to test these hypotheses.\nC. Correct because the null and alternative hypotheses are stated in terms of population parameters, and we use\nsample statistics to test these hypotheses.\nHypothesis Testing\npower of a test.\n\u2022 explain hypothesis testing and its components, including statistical significance, Type I and Type II errors, and the\n",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q042",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "The median value of the items is closest to:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "3.",
+      "B": "4.",
+      "C": "5."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect. It is the value of the 10th item and also the value of the mode, which is the value that appears the most.\nB. Correct. The median is the value of the middle item of a set of items that has been sorted into ascending or\ndescending order. In an even-numbered sample, we define the median as the mean of the values of items\noccupying the n/2 and (n + 2)/2 positions (the two middle items). The n/2 item is the 10th item and the (n + 2)/2\nitem is the 11th item. The value of the 10th item is 3; the value of the 11th item is 5. The mean of 3 and 5 is 4.\nC. Incorrect. It is the value of the 11th item.\nStatistical Measures of Asset Returns\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Statistical Measures of Asset Returns",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q043",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Investors and Other Stakeholders",
+    "difficulty": "Easy",
+    "questionText": "In ESG factor analysis, a company's ownership of stranded assets is most likely considered a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "environmental risk.",
+      "B": "social risk.",
+      "C": "governance risk."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because environmental factors that are generally considered material in investment analysis include the\nexistence of carbon assets. Stranded assets are carbon-intensive assets at risk of no longer being economically\nviable because of changes in regulation or investor sentiment.\nB. Incorrect because stranded assets are an environmental risk, not a social risk. Social factors considered in ESG\nimplementation generally pertain to the management of the human capital of a business.\nC. Incorrect because the existence of \"stranded assets\" is more likely related to environmental risk, not a governance\nrisk. Corporate governance can be defined as the system of internal controls and procedures by which individual\ncompanies are managed.\nInvestors and Other Stakeholders\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Investors and Other Stakeholders",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q044",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Introduction to Geopolitics",
+    "difficulty": "Medium",
+    "questionText": "Using market levels as signals to measure the likelihood of a geopolitical risk best describes:",
+    "questionType": "standard",
+    "choices": {
+      "A": "signposting.",
+      "B": "scenario analysis.",
+      "C": "geopolitical risk translation into investment action."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because a signpost is an indicator, market level, data piece, or event that signals a risk is becoming more\nor less likely.\nB. Incorrect because scenario analysis is the process of evaluating portfolio outcomes across potential circumstances\nor states of the world.\nC. Incorrect because a final step in incorporating geopolitical risk into portfolio management process thus requires\nthat geopolitical risk analysis be translated into investment action as appropriate for investor goals, risk tolerance,\nand time horizon. This is talking about asset allocation strategy and portfolio management, rather than selecting\nmarket levels as indicators.\nIntroduction to Geopolitics\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Introduction to Geopolitics",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q045",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Understanding Business Cycles",
+    "difficulty": "Medium",
+    "questionText": "A rising inventory-sales ratio most likely indicates the economy is undergoing a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "recovery.",
+      "B": "slowdown.",
+      "C": "contraction."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because in a recovery the ratio begins to fall as sales recovery outpaces production.\nB. Correct because in a slowdown the inventory-sales ratio increases, signaling a weakening economy.\nC. Incorrect because in a contraction the ratio begins to fall back to normal.\nUnderstanding Business Cycles\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Understanding Business Cycles",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q046",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Statements of Cash Flows II",
+    "difficulty": "Medium",
+    "questionText": "Compared with its net income, a mature company's operating cash flow is most \nlikely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "lower.",
+      "B": "the same.",
+      "C": "higher."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. For a mature company, net income includes non-cash expenses (depreciation and amortization), so it is\nexpected and desirable for operating cash flow exceeds net income. If operating cash flows were lower than net\nincome, this would be an indication of poor earnings quality.\nB. Incorrect. For a mature company, net income includes non-cash expenses (depreciation and amortization), so it is\nexpected and desirable for operating cash flow to exceed net income, not for them to be equal.\nC. Correct. For a mature company, because net income includes non-cash expenses (depreciation and\namortization), operating cash flow typically exceeds net income.\nAnalyzing Statements of Cash Flows II\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Statements of Cash Flows II",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q047",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Statements of Cash Flows I",
+    "difficulty": "Medium",
+    "questionText": "A firm reports sales of \u20ac50,000 for a year ended 31 December. Its accounts \nreceivable balances were \u20ac6,000 on 1 January of the year and \u20ac7,500 on 31 December. \nThe company's cash collections from sales for the year is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "\u20ac42,500.",
+      "B": "\u20ac48,500.",
+      "C": "\u20ac51,500."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect. It is sales less the end receivables: \u20ac50,000 - \u20ac7,500 = \u20ac42,000.\nB. Correct. Cash collections from sales equals beginning receivables plus sales less ending receivables:\n\u20ac6,000 + \u20ac50,000 - \u20ac7,500 = \u20ac48,500\nC. Incorrect. It is sales plus the change in receivables: \u20ac50,000 + (\u20ac7,500 - \u20ac6,000) = \u20ac51,500.\nAnalyzing Statements of Cash Flows I\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Statements of Cash Flows I",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q048",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Introduction to Financial Statement Analysis",
+    "difficulty": "Easy",
+    "questionText": "Which of the following most likely enforces financial reporting requirements?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Regulatory authorities only",
+      "B": "Standard-setting bodies only",
+      "C": "Both regulatory authorities and standard-setting bodies"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because regulatory authorities require publicly traded issuers to prepare financial reports in accordance\nwith specified accounting standards and other securities laws and regulations. Although technically not a\nregulatory authority, IOSCO regulates a significant portion of the world's financial capital markets. To ensure\nconsistent application of international financial standards (such as the Basel Committee on Banking Supervision's\nstandards and FRS), it is important to have uniform regulation and enforcement across national boundaries.\nB. Incorrect because regulatory authorities require publicly traded issuers to prepare financial reports in accordance\nwith specified accounting standards and other securities laws and regulations.\nC. Incorrect because regulatory authorities require publicly traded issuers to prepare financial reports in accordance\nwith specified accounting standards and other securities laws and regulations.\nIntroduction to Financial Statement Analysis\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Introduction to Financial Statement Analysis",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q049",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Long-Term Assets",
+    "difficulty": "Medium",
+    "questionText": "The percentage of intangible assets pledged as security against borrowings in \nYear 2 is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "9.9%.",
+      "B": "15.0%.",
+      "C": "15.3%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect. In incorrectly uses cost information instead of book value to calculate the percentage, giving\n\u20ac2,530/\u20ac25,459 = 9.9%.\nB. Correct. The percentage of intangible assets pledged as security against borrowings in Year 2 is closest to 15.0%\n(\u20ac2,530/\u20ac16,874 = 15.0%).\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_055_0.png ===\n\u2022\nQuestion 49 of 90\nNet book value, Year 2\n16,594\n280\n16,874\nNet book value, Year 1\n15,200\n480\n15,680\nAs of end of Year 2, licenses with a net book value of \u20ac2,530 million have been pledged as security against\nborrowings.\nQ. The percentage of intangible assets pledged as security against borrowings in Year 2 is closest to:\nA. 9.9%.\nB. 15.0%.\nC. 15.3%.\nSolution\nA. Incorrect. In incorrectly uses cost information instead of book value to calculate the percentage, giving\n\u20ac2,530/\u20ac25,459 = 9.9%.\nB. Correct. The percentage of intangible assets pledged as security against borrowings in Year 2 is closest to 15.0%\n(\u20ac2,530/\u20ac16,874 = 15.0%).\nC. Incorrect. It incorrectly uses the book value for only licenses when calculating the percentage, giving\n\u20ac2,530/\u20ac16,594 = 15.3%.\nAnalysis of Long-Term Assets\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analysis of Long-Term Assets",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q050",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Income Taxes",
+    "difficulty": "Medium",
+    "questionText": "If differences between accounting profit and taxable income are recoverable, \ndeferred tax assets are created when:",
+    "questionType": "standard",
+    "choices": {
+      "A": "accounting profit is less than taxable income.",
+      "B": "accounting profit is greater than taxable income.",
+      "C": "income taxes payable is less than income tax expense."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because deferred tax assets arise when an excess amount is paid for income taxes (taxable income\nhigher than accounting profit) and the company expects to recover the difference during the course of future\noperations.\nB. Incorrect because it has the relationship reversed. Deferred tax assets arise when an excess amount is paid for\nincome taxes (taxable income higher than accounting profit) and the company expects to recover the difference\nduring the course of future operations.\nC. Incorrect because it has the relationship reversed; when income taxes payable exceed income tax expense, that\ncreates a deferred tax asset. Deferred tax assets arise when an excess amount is paid for income taxes (taxable\nincome higher than accounting profit) and the company expects to recover the difference during the course of\nfuture operations.\nAnalysis of Income Taxes\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analysis of Income Taxes",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q051",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Inventories",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements regarding inventory valuation is most \naccurate?",
+    "questionType": "standard",
+    "choices": {
+      "A": "IFRS defines market value as net realizable value less a normal profit margin.",
+      "B": "Both IFRS and US GAAP allow the reversal of write-downs back to the original cost.",
+      "C": "Both IFRS and US GAAP allow agricultural inventories to be valued at net realizable value."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. IFRS defines net realizable value as selling price less costs to get it ready to sell and to make the sale.\nB. Incorrect. US GAAP does not allow reversal of a write-down generally.\nC. Correct. Both IFRS and US GAAP allow agricultural inventories to be valued at net realizable value.\nAnalysis of Inventories\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analysis of Inventories",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q052",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Capital Flows and the FX Market",
+    "difficulty": "Medium",
+    "questionText": "The predicted change in the nominal US spot exchange rate is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-0.5%.",
+      "B": "4.5%.",
+      "C": "5.5%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because the change in the real exchange rate is not included: [(1 + 1.5%)/(1 + 2%)] - 1 = -0.5%.\nB. Correct. Change in the nominal exchange rate:\n= (1+%AReal Exchange rate(USD/EUR)) \u00d7 [(1+%AUS price level)/(1+%AEurozone price level)] - 1\n= (1+5%) \u00d7 [(1+1.5%)/(1+2%)] - 1\n= 4.5%\nC. Incorrect because the change in the price levels are inverted: (1 + 5%) \u00d7 [(1 + 2%)|(1 + 1.5%)] - 1 = 5.5%.\nCapital Flows and the FX Market\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Capital Flows and the FX Market",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q053",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "Based on each company's debt-to-capital and financial leverage ratios, which \ncompany is the most solvent?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Company A",
+      "B": "Company B",
+      "C": "Company C"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct. Company A is the most solvent based on the calculation of the debt-to-capital and financial leverage\nratios because each of the two ratios has the lowest value relative to the ratios of Companies B and C.\nCompany A's debt-to-capital ratio = Total Debt/(Total Debt + Total Shareholders' Equity)\n= $12,796/($12,796 + $32,000)\n=$12,796/$44,796\n= 0.29\nCompany A's financial leverage ratio = Average Total Assets/Average Shareholders' Equity\n= $42,979/$30,295\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_060_0.png ===\n\u2022\nQuestion 53 of 90\nA. Correct. Company A is the most solvent based on the calculation of the debt-to-capital and financial leverage\nratios because each of the two ratios has the lowest value relative to the ratios of Companies B and C.\nCompany A's debt-to-capital ratio = Total Debt/(Total Debt + Total Shareholders' Equity)\n= $12,796/($12,796 + $32,000)\n= $12,796/$44,796\n= 0.29\nCompany A's financial leverage ratio = Average Total Assets/Average Shareholders' Equity\n= $42,979/$30,295\n= 1.42\nB. Incorrect because Company B has a higher debt-to-capital ratio relative to Company A and has the highest\nfinancial leverage ratio of the three companies. Both of Company B's ratios imply weaker solvency relative to\nCompany A, and to Company A and C in the case of the financial leverage ratio.\nCompany B's debt-to-capital ratio = Total Debt/(Total Debt + Total Shareholders' Equity)\n= $44,030/($44,030 + $82,000)\n= $44,030/$126,030\n= 0.35\nCompany B's financial leverage ratio = Average Total Assets/Average Shareholder's Equity\n= $201,536/$80,970\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_061_0.png ===\n\u2022\nQuestion 53 of 90\n=$44,030/($44,030 + $82,000)\n= $44,030/$126,030\n= 0.35\nCompany B's financial leverage ratio = Average Total Assets/Average Shareholder's Equity\n= $201,536/$80,970\n= 2.49\nC. Incorrect because Company C has the highest debt-to-capital ratio of the three companies, and a higher financial\nleverage ratio relative to Company A. Both of Company C's ratios imply weaker solvency relative to Company A\nand to Company A and B in the case of the debt-to-capital ratio.\nCompany C's debt-to-capital ratio = Total Debt/(Total Debt + Total Shareholders' Equity)\n= $8,115/($8,115 + $6,000)\n= $8,115/$14,115\n= 0.57\nCompany C's financial leverage ratio = Average Total Assets/Average Shareholder's Equity\n=$13,970/$5,741\n= 2.43\nFinancial Analysis Techniques\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Financial Analysis Techniques",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q054",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Question 54 of 90\nAn investor is considering three investments:",
+    "difficulty": "Medium",
+    "questionText": "An investor is considering three investments:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Investment 1",
+      "B": "Investment 2",
+      "C": "Investment 3"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because Investment 2 has the highest present value. Investment 1 is an ordinary annuity with a present\nvalue calculated as PV = AI(1 - 1/(1 + r) /r], where A is the annual payment, Nis the number of payments, and ris\nthe discount rate. Therefore, PV = $50,000 \u00d7 [1 - 1/(1.1)2)/O.1] = $425,678. Calculator solution (END mode): /Y =\n10%; PMT = 50,000; N = 20; solve for PV = 425,678. A candidate could choose this if Investment 2 is mistaken for\nan ordinary annuity such that PV of Investment 2 = 408,467. Calculator solution (END mode): I/Y = 10%; PMT =\n45,000; N = 25; solve for PV = 408,467.\nB. Correct because Investment 2 has the highest present value. Investment 2 is an annuity due with a present value\ncalculated as PV = A[(1 - 1/(1 + r) //r] \u00d7 (1 + r), where A is the annual payment, N is the number of payments, and\nr is the discount rate. Therefore, PV = $45,000 \u00d7 [(1 - 1/(1.1)25)/0.1] \u00d7 (1.1) = $449,313. Calculator solution (BGN\nmode): I/Y = 10%; PMT = 45,000; N = 25; solve for PV = 449,313.\nC. Incorrect because Investment 2 has the highest present value. Investment 3 is a perpetuity with a present value\ncalculated as PV = Alr, where A is the annual payment and r is the discount rate. Therefore, PV = $40,000/0.1 =\n$400,000.\nTime Value of Money in Finance",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Question 54 of 90\nAn investor is considering three investments:",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q055",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "Under US GAAP, which of the following should be reported separately from \ncontinuing operations on the income statement?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Restructuring charges",
+      "B": "Gain or loss from sale of an asset",
+      "C": "Results of discontinued operations"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because IFRS require that items of income or expense that are material and/or relevant to the\nunderstanding of the entity's financial performance should be disclosed separately. Unusual or infrequent items are\nlikely to meet these criteria. Under US GAAP, material items that are unusual or infrequent, and that are both as of\nreporting periods beginning after December 15, 2015, are shown as part of a company's continuing operations but\nare presented separately. For example, restructuring charges, such as costs to close plants and employee\ntermination costs, are considered part of a company's ordinary activities.\nB. Incorrect because IFRS require that items of income or expense that are material and/or relevant to the\nunderstanding of the entity's financial performance should be disclosed separately. Unusual or infrequent items are\nlikely to meet these criteria. Under US GAAP, material items that are unusual or infrequent, and that are both as of\nreporting periods beginning after December 15, 2015, are shown as part of a company's continuing operations but\nare presented separately. For example, gains and losses arising when a company sells an asset or part of a\nbusiness, for more or less than its carrying value, are also disclosed separately on the income statement. These\nsales are considered ordinary business activities.\nC. Correct because both IFRS and US GAAP specify that the results of discontinued operations should be reported\nseparately from continuing operations. When a company disposes of or establishes a plan to dispose of one of its\ncomponent operations and will have no further involvement in the operation, the income statement reports\nseparately the effect of this disposal as a \"discontinued\" operation under both IFRS and US GAAP.\nAnalyzing Income Statements",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q056",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Income Statements",
+    "difficulty": "Medium",
+    "questionText": "A company receives a subscription payment for a publication to be delivered \nnext fiscal year. Ignoring income taxes, the company would recognize in the current \nfiscal year an increase in:",
+    "questionType": "standard",
+    "choices": {
+      "A": "assets and revenue.",
+      "B": "assets and liabilities.",
+      "C": "liabilities and revenue."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because no revenue is recognized in the P&L as the publication is to be delivered in the next fiscal year.\nB. Correct because there are situations when a company receives cash in advance and actually delivers the product\nor service later, perhaps over a period of time. In this case, the company would record a liability for unearned\nrevenue when the cash is initially received, and revenue would be recognized as being earned over time as\nproducts and services are delivered. An example would be a subscription payment received for a publication that is\nto be delivered periodically over time.\nTherefore, the liability for unearned revenue would be recognized, but no revenue recognized in the P&L as the\npayment was for delivery in future accounting periods. The cash received would be recognized as the asset.\nC. Incorrect because no revenue is recognized in the P&L as the publication is to be delivered in the next fiscal year.\nAnalyzing Income Statements\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Income Statements",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q057",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "If the target return is 5% per quarter, the target downside deviation is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "4.50%.",
+      "B": "11.92%.",
+      "C": "20.29%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the target semideviation = Sum(for all X; <= B) [(X; - B)(n - 1)]12\n. The calculations are as\nfollows:\nQuarter\n1\n2\nReturn\n(%)\n8\n3\nDeviation from 5%\nTarget\n3\n-2\n_7\nDeviations Below the\nTarget\nSquared Deviations Below the\nTarget\n-2\n_7\n4\n10\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_066_0.png ===\n\u2022\nQuestion 57 of 90\nA. Correct because the target semideviation = Sum(for all X; <= B) [(X; - B)/(n - 1)112\n. The calculations are as\nfollows:\nQuarter\n1\nReturn\n(%)\n8\n2\n3\nDeviation from 5%\nTarget\n3\n-2\n-7\n4\n5\n3\n-2\n10\n8\n5\n6\n7\n3\n-5\n-8\n7\nDeviations Below the\nTarget\n-\n-2\n-7\n-\n-\n-5\n-8\nSquared Deviations Below the\nTarget\n-\n4\n49\n25\n64\n-3\n12\n8\nSum\n--\n-\n142\nTarget semideviation = [142/(8 - 1)1\\2 = 4.504% or 4.50%.\nB. Incorrect because the target semideviation is calculated using the wrong formula (not dividing by n - 1): Sum(for all\nX; <= B) [(X; B)2)112\n. The calculations are as follows:\nQuarter\n1\n2\n3\n4\nReturn\n(%)\n8\n3\n-2\n10\nDeviation from 5%\nTarget\n3\n-2\n-7\n5\nDeviations Below the\nTarget\n-\n-2\n-7\n-\nSquared Deviations Below the\nTarget\n4\n49\n5\n8\n3\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_067_0.png ===\n\u2022\nQuestion 57 of 90\nB. Incorrect because the target semideviation is calculated using the wrong formula (not dividing by n - 1): Sum(for all\nX; <=B) [(X; [(X;-B)?)]12\n. The calculations are as follows:\nQuarter\n1\nReturn\n(%)\n8\n2\n3\n4\n5\n3\n-2\n10\n8\n6\n7\n0\n-3\n12\nDeviation from 5%\nTarget\n3\n-2\n-7\n5\n3\n-5\n-8\n7\n8\nSum\n--\nDeviations Below the\nTarget\n-\n-2\n-7\n-\n-\n-5\n-8\n-\n-\nSquared Deviations Below the\nTarget\n4\n49\n25\n64\n142\nIncorrect target semideviation = (142)1|2 = 11.916% or 11.92%.\nC. Incorrect because the target semideviation is calculated using the wrong formula (not taking the square root):\nSum(for all X, <= B) (X; - B) /(n - 1). The calculations are as follows:\nQuarter\n1\nReturn\n(%)\n8\n2\n3\n4\n5\n3\n-2\n10\n8\nDeviation from 5%\nTarget\n3\n-2\n-7\n5\n3\nDeviations Below the\nTarget\n-\n-2\n-7\n-\nSquared Deviations Below the\nTarget\n-\n4\n49\n-\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_068_0.png ===\n\u2022\nQuestion 57 of 90\n4\n10\n5\n---\n5\n8\n6\n7\n8\n0\n-3\n12\n3\n-5\n-8\n-\n-5\n-8\n25\n64\n7\nSum\n-\n142\nIncorrect target semideviation = (142)12 = 11.916% or 11.92%.\nC. Incorrect because the target semideviation is calculated using the wrong formula (not taking the square root):\nSum (for all X; <= B) (X; - B) /(n - 1). The calculations are as follows:\nQuarter\n1\nReturn\n(%)\n8\n2\n3\n3\n-2\nDeviation from 5%\nTarget\n3\n-2\n-7\nDeviations Below the\nTarget\nSquared Deviations Below the\nTarget\n-2\n-7\n4\n49\n4\n10\n5\n---\n5\n8\n6\n7\n3\n-5\n-8\n-\n--\n-5\n8\n-3\n12\n-8\n25\n64\n7\n-\nSum\n-\n--\n142\nIncorrect target semideviation = 142/(8 - 1) = 20.286% or 20.29%.\nStatistical Measures of Asset Returns\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Statistical Measures of Asset Returns",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q058",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary Policy",
+    "difficulty": "Easy",
+    "questionText": "A central bank most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "will not lend money to banks facing shortages.",
+      "B": "is a monopoly supplier of a country's currency.",
+      "C": "does not manage a country's foreign currency reserves."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because most central banks act as a lender of last resort to banks. Because the central bank effectively\nhas the capacity to print money, it is in the position to be able to supply the funds to banks that are facing a\ndamaging shortage.\nB. Correct because generally, a central bank is the monopoly supplier of the currency.\nC. Incorrect because most central banks will also be responsible for managing their country's foreign currency\nreserves.\nMonetary Policy\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Monetary Policy",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q059",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Simple Linear Regression",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements about prediction intervals is most accurate? \nAll else being equal:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the width of the prediction interval does not depend on the standard error of the estimate.",
+      "B": "a smaller variation of the independent variable will result in a narrower prediction interval.",
+      "C": "a larger sample size in the regression estimation will result in a smaller standard error of the forecast."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the better the fit of the regression model, the smaller the standard error of the estimate (Se) and,\ntherefore, the smaller standard error of the forecast. Moreover, once we have this estimate of the standard error of\nthe forecast, determining a prediction interval around the predicted value of the dependent variable (Yf) is very\nsimilar to estimating a confidence interval around an estimated parameter. The prediction interval is Yf+ t critical for a/2\nSp Thus, a smaller standard error of the estimate will result in a narrower prediction interval.\nB. Incorrect because the standard error of the forecast is sf = se (1 + 1/n + (Xf-X)2/\u2264\u00a1=1 (X;-X)2)0.5\nThe standard error of the forecast depends on the variation of the independent variable [Z;=1 (X,-X)21\nFrom the equation of the standard error of the forecast, the smaller variation of the independent variable will\nincrease the standard error of the forecast, and thus will result in a wider prediction interval.\nC. Correct because the larger the sample size (n) in the regression estimation, the smaller the standard error of the\nforecast. This is evident from the equation for the standard error of the forecast, which is sf= Se (1 + 1/n+ (Xt-\nSimple Linear Regression\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "Simple Linear Regression",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q060",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Capital Investments and Capital Allocation",
+    "difficulty": "Easy",
+    "questionText": "In capital investment decisions, project sequencing is most likely a type of:",
+    "questionType": "standard",
+    "choices": {
+      "A": "timing option.",
+      "B": "flexibility option.",
+      "C": "fundamental option."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because project sequencing is a type of timing option. Delaying an investment and basing the decision on\nhopefully improved information that you might have in, say, a year could help improve the NPV of the projects\nselected. Project sequencing options allow the company to defer the decision to invest in a future investment until\nthe outcome of some or all of a current investment is known.\nB. Incorrect because project sequencing is a type of timing option, not a type of flexibility option. Once an investment\nis made, operational flexibilities besides abandonment or expansion may be available. Management may be able\nto exercise a price-setting option, which is a flexibility option to benefit from excess demand. There are also\nproduction flexibility options which offer the operational flexibility to alter production when demand varies from what\nis forecast.\nC. Incorrect because project sequencing is a type of timing option, not a type of fundamental option. A fundamental\noption exists in cases where the whole investment is essentially an option. The payoffs from the investment are\ncontingent on an underlying asset, just like most financial options.\nCapital Investments and Capital Allocation\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Capital Investments and Capital Allocation",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q061",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Rates and Return",
+    "difficulty": "Medium",
+    "questionText": "The arithmetic and geometric mean are calculated for the same data. If there is \nvariability in the data, compared with the arithmetic mean, the geometric mean will \nmost likely be:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "smaller.",
+      "B": "equal.",
+      "C": "greater."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct. The geometric mean is always less than or equal to the arithmetic mean. The only time the two means\nwill be equal is when there is no variability in the observations.\nB. Incorrect. The geometric mean is typically less than the arithmetic mean.\nC. Incorrect. The geometric mean is typically less than the arithmetic mean.\nRates and Return\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Rates and Return",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q062",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "As a result of the second revaluation, the company recognizes in Year 2:",
+    "questionType": "standard",
+    "choices": {
+      "A": "a \u20ac5 million loss on the income statement.",
+      "B": "a \u20ac5 million loss in other comprehensive income.",
+      "C": "neither a loss on the income statement nor a loss in other comprehensive income."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it assumes that the second revaluation impacts the income statement rather than the revaluation\nsurplus account. If a revaluation initially increases the carrying amount of the asset class, the increase in the\ncarrying amount of the asset class bypasses the income statement and goes directly to equity under the heading of\nrevaluation surplus. Any subsequent decrease in the asset's value first decreases the revaluation surplus and then\ngoes to income.\nB. Correct because if a revaluation initially increases the carrying amount of the asset class, the increase in the\ncarrying amount of the asset class bypasses the income statement and goes directly to equity under the heading of\nrevaluation surplus. Any subsequent decrease in the asset's value first decreases the revaluation surplus and then\ngoes to income. Under IFRS, other comprehensive income includes certain changes in the value of long-lived\nassets that are measured using the revaluation model rather than the cost model. After initial revaluation, the\nrevaluation surplus is thus 17 - 12 = 5. The second revaluation decreases the revaluation surplus by 5.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_074_0.png ===\n\u2022\nQuestion 62 of 90\nrair market value at secona revaluation on 31 Decemper\n12\nYear 2\nQ. As a result of the second revaluation, the company recognizes in Year 2:\nA. a \u20ac5 million loss on the income statement.\nB. a \u20ac5 million loss in other comprehensive income.\nC. neither a loss on the income statement nor a loss in other comprehensive income.\nSolution\nA. Incorrect because it assumes that the second revaluation impacts the income statement rather than the revaluation\nsurplus account. If a revaluation initially increases the carrying amount of the asset class, the increase in the\ncarrying amount of the asset class bypasses the income statement and goes directly to equity under the heading of\nrevaluation surplus. Any subsequent decrease in the asset's value first decreases the revaluation surplus and then\ngoes to income.\nB. Correct because if a revaluation initially increases the carrying amount of the asset class, the increase in the\ncarrying amount of the asset class bypasses the income statement and goes directly to equity under the heading of\nrevaluation surplus. Any subsequent decrease in the asset's value first decreases the revaluation surplus and then\ngoes to income. Under IFRS, other comprehensive income includes certain changes in the value of long-lived\nassets that are measured using the revaluation model rather than the cost model. After initial revaluation, the\nrevaluation surplus is thus 17 - 12 = 5. The second revaluation decreases the revaluation surplus by 5.\nC. Incorrect because it compares the result of the second revaluation to the initial cost, thus resulting in neither a loss\non the income statements nor a decrease in the revaluation surplus account. If a revaluation initially increases the\ncarrying amount of the asset class, the increase in the carrying amount of the asset class bypasses the income\nstatement and goes directly to equity under the heading of revaluation surplus. Any subsequent decrease in the\nasset's value first decreases the revaluation surplus and then goes to income.\nAnalysis of Long-Term Assets\ncfa-institute-program-level-i-for-february-2025#\nairment and derecoanition of propertv. blant and eauioment and intanaible assets",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q063",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements about kurtosis is most accurate?",
+    "questionType": "standard",
+    "choices": {
+      "A": "A fat-tailed distribution is referred to as platykurtic.",
+      "B": "All distributions with kurtosis above zero are fat-tailed.",
+      "C": "The calculation for kurtosis involves finding the average of deviations from the mean raised to the fourth power."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because a distribution that has fatter tails than the normal distribution is referred to as leptokurtic, not\nplatykurtic.\nB. Incorrect because a fat-tailed distribution has a kurtosis of above 3. So not all distributions with kurtosis above 0\nare fat-tailed.\nC. Correct because the calculation for kurtosis involves finding the average of deviations from the mean raised to the\nfourth power and then standardizing that average by dividing by the standard deviation raised to the fourth power.\nStatistical Measures of Asset Returns\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "Statistical Measures of Asset Returns",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q064",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Working Capital and Liquidity",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is a secondary source of liquidity?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Free cash flow",
+      "B": "Dividend suspension",
+      "C": "Short-term investment portfolio"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because primary sources of liquidity represent the most readily accessible resources available to the\ncompany. These can be cash held or near-cash securities and include free cash flow, which is the firm's after-tax\noperating cash flow less planned short- and long-term investments.\nB. Correct because the main difference between primary and secondary sources of liquidity is that using a primary\nsource is not likely to affect the normal operations of the company, whereas using a secondary source might result\nin a change in the company's financial and operating positions. Secondary sources used by companies include\nnegotiating debt contracts, such as relieving pressures from high interest payments or principal repayments,\nwaiving debt covenants or suspending dividends.\nC. Incorrect because primary sources of liquidity represent the most readily accessible resources available to the\ncompany. These can be cash held or near-cash securities and include short-term funds, which can include items\nsuch as trade credit, bank lines of credit, and short-term investment portfolios of the firm.\nWorking Capital and Liquidity\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Working Capital and Liquidity",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q065",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Simple Linear Regression",
+    "difficulty": "Medium",
+    "questionText": "Based on the sample, the slope coefficient of the simple linear regression of Y to \nX is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.80.",
+      "B": "1.03.",
+      "C": "1.33."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because it used the variance of Y, and not the variance of X, in the denominator, and calculates the slope\n= 12 / 1. It is also closest to the inverse of the correct answer, 9/12 = 0.75.\nB. Incorrect because it is the sample correlation between X and Y, and not the slope of the linear regression. The\nsample correlation, r, is the ratio of the covariance to the product of the standard deviations, and thus equals 12/\n((90.5)(150.5)) = 12 / 11.62 = 1.0328 = 1.03.\nC. Correct because the slope of a linear regression is the ratio of the covariance between Y and X to the variance of\nX, thus slope = 12/9 = 1.33.\nSimple Linear Regression\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Quantitative Methods",
+      "Simple Linear Regression",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q066",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Easy",
+    "questionText": "A company's ability to support debt most likely improves with a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "increase in liquidity.",
+      "B": "increase in leverage ratio.",
+      "C": "decrease in interest coverage."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because in general, companies with higher liquidity and profitability have a greater ability to support\ngreater use of debt in their capital structures. Increased liquidity and higher interest coverage strengthens the\nability to support debt.\nB. Incorrect because higher leverage weakens the ability to support debt. In general, companies with higher liquidity\nand profitability have a greater ability to support greater use of debt in their capital structures.\nC. Incorrect because lower interest coverage weakens the ability to support debt. The larger the interest coverage\nratio, the larger the financial cushion and the greater the company's ability to service its debt obligations.\nCapital Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Capital Structure",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q067",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is an assumption in Modigliani and Miller's capital \nstructure framework?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Investors can lend and borrow at the risk free rate",
+      "B": "Interest expense is deductible from income for tax purposes",
+      "C": "Investors have heterogeneous expectations about future corporate earnings"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because given their assumptions, Modigliani and Miller proved that changing the capital structure does not\naffect firm value, in part because individual investors can create any capital structure they prefer for the company\nby borrowing and lending in their own accounts in addition to holding shares in the company. This 'homemade'\nleverage argument relies on the MM assumption that investors can lend and borrow at the risk-free rate.\nB. Incorrect because the assumption is that investors can borrow and lend at the risk free rate. In their theoretical\nframework, MM assumed that all investors have homogeneous expectations about expected future corporate\nearnings and the riskiness of those earnings. Their assumptions, including a world of perfect capital markets-in\nwhich there are no taxes, no transaction costs, and no bankruptcy costs, and all investors have equal (\"symmetric\")\ninformation.\nC. Incorrect because the assumption is that investors have homogeneous and not heterogeneous expectations about\nfuture earnings. In their theoretical framework, MM assumed that all investors have homogeneous expectations\nabout expected future corporate earnings and the riskiness of those earnings. Their assumptions, including a world\nof perfect capital markets\u2014in which there are no taxes, no transaction costs, and no bankruptcy costs, and all\ninvestors have equal (\"symmetric) information.\nCapital Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Capital Structure",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q068",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Estimation and Inference",
+    "difficulty": "Medium",
+    "questionText": "Which of the following sampling methods involves selecting every kth member from a population until a desired\nsample size is obtained?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Cluster sampling",
+      "B": "Systematic sampling",
+      "C": "Convenience sampling"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because in this method, the population is divided into clusters, each of which is essentially a mini-\nrepresentation of the entire populations Then certain clusters are chosen as a whole using simple random\nsampling.\nB. Correct because with systematic sampling, we select every kth member until we have a sample of the desired\nsize. The sample that results from this procedure should be approximately random.\nC. Incorrect because in this method, an element is selected from the population based on whether or not it is\naccessible to a researcher or on how easy it is for a researcher to access the element. Because the samples are\nselected conveniently, they are not necessarily representative of the entire population, and hence the level of the\nsampling accuracy could be limited.\nEstimation and Inference\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Estimation and Inference",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q069",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "A company's interest payments are fully tax deductible. When tax rates increase, \nthe company's cost of debt:",
+    "questionType": "standard",
+    "choices": {
+      "A": "decreases.",
+      "B": "remains the same.",
+      "C": "increases."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the marginal cost of debt financing is the cost of debt after considering the allowable deduction\nfor interest on debt. Based on the country's tax law the marginal cost of debt is ra(1 - t). Therefore, if tax rates\nincrease the after-tax cost of debt will decrease.\nB. Incorrect because when interest is deductible, the marginal cost of debt is equal to ra (1 - t). If tax rates increase,\nthe cost of debt will decrease, not remain the same.\nC. Incorrect because the cost of debt would decrease, not increase. The marginal cost of debt financing is the cost of\ndebt after considering the allowable deduction for interest on debt based on the country's tax law. The marginal\ncost of debt is ra(1 - t).\nCapital Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Capital Structure",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q070",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "difficulty": "Medium",
+    "questionText": "A corporate takeover in which shareholders are persuaded to vote for a group \nseeking a controlling position on the board of directors best describes a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "tender offer.",
+      "B": "proxy contest.",
+      "C": "hostile takeover."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because managerial teams can also be displaced through a tender offer, which involves shareholders\nselling their interests directly to the group seeking to gain control. A tender offer does not involve a vote.\nB. Correct because in a proxy contest, shareholders are persuaded to vote for a group seeking a controlling position\non a company's board of directors.\nC. Incorrect because a hostile takeover is an attempt by one entity to acquire a company without the consent of the\ncompany's management. A hostile takeover does not involve a vote.\nCorporate Governance: Conflicts, Mechanisms, Risks, and Benefits\n\u2022 describe corporate governance and mechanisms to manage stakeholder relationships and mitigate associated risks\n",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q071",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Reporting Quality",
+    "difficulty": "Easy",
+    "questionText": "Which of the following most likely provides an opportunity for a company's \nmanagement to issue low-quality financial reports?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Ineffective board of directors",
+      "B": "Concern about future career opportunities",
+      "C": "Incentive compensation based on earnings"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because, typically, three conditions exist when low-quality financial reports are issued: opportunity,\nmotivation, and rationalization. Opportunity can be the result of internal conditions, such as poor internal controls or\nan ineffective board of directors.\nB. Incorrect because this represents a motivation, not an opportunity, for issuing low-quality financial reports. Career\nconcerns and incentive compensation may motivate accounting choices. For example, managers might be\nconcerned that working for a company that performs poorly will limit their future career opportunities or that they\nwill not receive a bonus based on exceeding a particular earnings target. In both cases, management might be\nmotivated to make accounting choices to increase earnings. Concern about future career opportunities is an\nexample of motivation for issuing low-quality financial reports rather than an opportunity for doing so.\nC. Incorrect because this represents a motivation, not an opportunity, for issuing low-quality financial reports. Career\nconcerns and incentive compensation may motivate accounting choices. For example, managers might be\nconcerned that working for a company that performs poorly will limit their future career opportunities or that they\nwill not receive a bonus based on exceeding a particular earnings target. In both cases, management might be\nmotivated to make accounting choices to increase earnings. Incentive compensation based on exceeding a\nparticular earnings target is an example of motivation for issuing low-quality financial reports rather than an\nopportunity for doing so.\nFinancial Reporting Quality\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Financial Reporting Quality",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q072",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary Policy",
+    "difficulty": "Easy",
+    "questionText": "Quantitative easing addresses the monetary policy challenges most likely caused \nby:",
+    "questionType": "standard",
+    "choices": {
+      "A": "expected periods of deflation.",
+      "B": "actions of bond market vigilantes.",
+      "C": "inflationary demand shocks or supply shocks."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct. In a deflationary environment, reducing rates below zero may become ineffective and result in a liquidity\ntrap. The next step to deter deflation is quantitative easing.\nB. Incorrect. Bond market vigilantes act on long-term rates when they determine that the central bank lacks credibility\nor is ineffective in its policy implementation.\nC. Incorrect. Demand shocks and supply shocks that cause increases in inflation would not be addressed by\nquantitative easing. Such an action would exacerbate inflation.\nMonetary Policy\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Monetary Policy",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q073",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Exchange Rate Calculations",
+    "difficulty": "Medium",
+    "questionText": "The NZD/EUR (amount of NZD per 1 EUR) spot rate is 1.5453. If the 3-month \nforward discount is 24 points, the 3-month forward rate is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.54290.",
+      "B": "1.54770.",
+      "C": "1.54901."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because if the forward rate is less than the spot rate, the points (forward rate minus spot rate) are negative\nand the base currency is said to be trading at a forward discount. To convert quoted forward points into a forward\nrate, one would divide the number of points by 10,000 (to scale down to the fourth decimal place, the last decimal\nplace in the spot quote) and then add the result to the spot exchange rate quote. Therefore, scaling down the\nforward points by dividing by 10,000 gives a forward discount of 24/10,000 = 0.0024. Since it is a discount,\nsubtracting it from the spot rate results in a three-month forward rate of 1.5453 - 0.0024 = 1.54290.\nB. Incorrect because it adds, rather than subtracts, the forward discount; 1.5453 + 0.0024 = 1.54770.\nC. Incorrect because it multiplies the spot rate by (1 + the forward discount) rather than adding it; 1.5453 x (1+\n0.0024) = 1.54901.\nExchange Rate Calculations\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Exchange Rate Calculations",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q074",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Long-Term Assets",
+    "difficulty": "Medium",
+    "questionText": "The equipment is considered impaired under:",
+    "questionType": "standard",
+    "choices": {
+      "A": "IFRS only.",
+      "B": "US GAAP only.",
+      "C": "both IFRS and US GAAP."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the equipment is impaired under IFRS. Under IAS 36, an impairment loss is measured as the\nexcess of carrying amount over the recoverable amount of the asset. The recoverable amount of an asset is\ndefined as 'the higher of its fair value less costs to sell and its value in use.' Value in use is a discounted measure\nof expected future cash flows. In this case, the carrying amount is \u00a336; and the recoverable amount is \u00a332, which\nis higher of fair value less costs to sell (34-4=30) and its value in use (32); Therefore, the impairment loss is \u00a34 (36\n- 32).\nB. Incorrect because the equipment is not impaired under US GAAP. Under US GAAP, assessing recoverability is\nseparate from measuring the impairment loss. An asset's carrying amount is considered not recoverable when it\nexceeds the undiscounted expected future cash flows. If the asset's carrying amount is considered not\nrecoverable, the impairment loss is measured as the difference between the asset's fair value and carrying amount.\nIn this case, the carrying amount 36) does NOT exceed the undiscounted expected future cash flows (38), so the\ncarrying amount is considered recoverable, so the equipment is not considered impaired.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_087_0.png ===\n\u2022\nQuestion 74 of 90\nA. IFRS only.\nB. US GAAP only.\nC. both IFRS and US GAAP.\nSolution\nA. Correct because the equipment is impaired under IFRS. Under IAS 36, an impairment loss is measured as the\nexcess of carrying amount over the recoverable amount of the asset. The recoverable amount of an asset is\ndefined as 'the higher of its fair value less costs to sell and its value in use.' Value in use is a discounted measure\nof expected future cash flows. In this case, the carrying amount is \u00a336; and the recoverable amount is \u00a332, which\nis higher of fair value less costs to sell (34-4=30) and its value in use (32); Therefore, the impairment loss is \u00a34 (36\n- 32).\nB. Incorrect because the equipment is not impaired under US GAAP. Under US GAAP, assessing recoverability is\nseparate from measuring the impairment loss. An asset's carrying amount is considered not recoverable when it\nexceeds the undiscounted expected future cash flows. If the asset's carrying amount is considered not\nrecoverable, the impairment loss is measured as the difference between the asset's fair value and carrying amount.\nIn this case, the carrying amount (36) does NOT exceed the undiscounted expected future cash flows (38), so the\ncarrying amount is considered recoverable, so the equipment is not considered impaired.\nC. Incorrect because the equipment is considered impaired under IFRS and not impaired under US GAAP, as\nexplained above.\nAnalysis of Long-Term Assets\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analysis of Long-Term Assets",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q075",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Income Statements",
+    "difficulty": "Medium",
+    "questionText": "For a company paying preferred dividends, the components needed to compute \nbasic EPS are net income:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "and the weighted average number of common shares outstanding.",
+      "B": "preferred dividends, and the weighted average number of common shares outstanding.",
+      "C": "preferred dividends, additional shares issued if preferred is converted, and the weighted average number of\ncommon shares outstanding."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because preferred dividends must be subtracted from net income before dividing by the weighted\naverage number of shares outstanding.\nB. Correct. Basic EPS is calculated by subtracting preferred dividends from net income and then dividing the result\nby the weighted average number of shares outstanding.\nC. Incorrect because basic EPS is not adjusted for additional ordinary shares issued, an adjustment which uses the if-\nconverted method for potentially dilutive securities. This method is applicable when determining diluted EPS.\nAnalyzing Income Statements\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Income Statements",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q076",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Topics in Long-Term Liabilities and Equity",
+    "difficulty": "Medium",
+    "questionText": "A company's cash contribution to its defined contribution pension plan is \nrecorded on the company's statement of cash flows as a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "operating cash outflow.",
+      "B": "investing cash outflow.",
+      "C": "financing cash outflow."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because under a defined-contribution plan, a company contributes an agreed-upon (defined) amount into\nthe plan. The agreed-upon amount is the pension expense. The amount the company contributes to the plan is\ntreated as an operating cash outflow.\nB. Incorrect because the amount the company contributes to the plan is treated as an operating cash outflow, not an\ninvesting cash outflow.\nC. Incorrect because the amount the company contributes to the plan is treated as an operating cash outflow, not a\nfinancing cash outflow.\nTopics in Long-Term Liabilities and Equity\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Topics in Long-Term Liabilities and Equity",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q077",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary Policy",
+    "difficulty": "Easy",
+    "questionText": "Assume that a central bank has decided to lower interest rates in the economy. \nTo carry out this policy, the central bank will most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "sell securities.",
+      "B": "buy securities.",
+      "C": "increase required reserve requirements."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect. If the central bank sells securities, reserves fall and interest rates are likely to increase.\nB. Correct. In implementing monetary policy, central banks have three primary tools available to them: open market\noperations (which including purchasing securities), setting the official policy rate, and reserve requirements. When\nthe central bank purchases securities, it increases the reserves held by private sector banks. These increased\nreserves lead to a reduction in interest rates on money market securities and, ultimately, to a reduction in other\ninterest rates in the economy.\nC. Incorrect. An increased reserve requirement reduces the money supply (as banks can lend out less) and leads to\nhigher interest rates.\nMonetary Policy\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Monetary Policy",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q078",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "difficulty": "Medium",
+    "questionText": "Part of the conflict between shareholders and debtholders is that shareholders \nprefer:",
+    "questionType": "standard",
+    "choices": {
+      "A": "less business risk than debtholders.",
+      "B": "more equity issuance than debtholders.",
+      "C": "greater financial leverage than debtholders."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because debtholders with a fixed claim tend to be risk averse and prefer that the corporation take actions\nto ensure sufficient cash flow to meet its debt obligations.\nB. Incorrect because debtholders tend to prefer that a company raise more equity and limit shareholder distributions.\nShareholders, however, tend to prefer greater leverage and shareholder distributions rather than dilutive equity\nissuance.\nC. Correct because shareholders, however, tend to prefer greater leverage and shareholder distributions rather than\ndilutive equity issuance.\nCorporate Governance: Conflicts, Mechanisms, Risks, and Benefits\n\u2022 describe the principal-agent relationship and conflicts that may arise between stakeholder groups\n",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q079",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "If the marginal tax rate is 20% and interest expense is tax deductible, the \ncompany's WACC is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "9.80%.",
+      "B": "10.00%.",
+      "C": "10.25%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because taking the sources of capital to be common stock, preferred stock, and debt and allowing for the\nfact that in some jurisdictions, interest expense may be tax deductible, the expression for WACC is:\nWACC = Wdra(1 - t) + Wpro+ Were,\nwhere\nWa = the target proportion of debt in the capital structure when the company raises new funds;\nra = the before-tax marginal cost of debt;\nt = the company's marginal tax rate;\nW, = the target proportion of preferred stock in the capital structure when the company raises new funds [which is\ncfa-institute-program-level-i-for-february-2025#\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_093_0.png ===\n\u2039 \u2022\nQuestion 79 of 90\nSolution\nA. Correct because taking the sources of capital to be common stock, preferred stock, and debt and allowing for the\nfact that in some jurisdictions, interest expense may be tax deductible, the expression for WACC is:\nWACC =Ward(1 - t) + Wpro+ Were,\nwhere\nWa = the target proportion of debt in the capital structure when the company raises new funds;\nra = the before-tax marginal cost of debt;\nt = the company's marginal tax rate;\nW, = the target proportion of preferred stock in the capital structure when the company raises new funds [which is\nequal to 0 in our case];\nrp = the marginal cost of preferred stock;\nWe = the target proportion of common stock in the capital structure when the company raises new funds;\nre = the marginal cost of common stock.\nThus, WACC = 0.25 \u00d7 4% \u00d7 (1 - 20%) + 0.75 \u00d7 12% = 9.80%.\nB. Incorrect because it ignores that interest expense is tax deductible and calculates the WACC as ward + Were =\n0.25 \u00d7 4% + 0.75 \u00d7 12% = 10.00%.\nC. Incorrect because, instead of multiplying, it divides the cost of debt by (1 - t), thus calculating the WACC as\nWard (1 - t) + Were = 0.25 \u00d7 4%/(1 - 20%) + 0.75 \u00d7 12% = 10.25%.\nCapital Structure\ncfa-institute-program-level-i-for-february-2025#",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q080",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "An analysis used to forecast earnings that shows the changes in key financial \nquantities that result from alternative sets of economic events best describes which of \nthe following techniques?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Simulation",
+      "B": "Sensitivity analysis",
+      "C": "Scenario analysis"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect. Simulation is a computer-generated sensitivity or scenario analysis based on probability models for the\nfactors that drive outcomes.\nB. Incorrect. Sensitivity analysis, also known as \"what if\" analysis, shows the range of possible outcomes as specific\nassumptions are changed.\nC. Correct. Scenario analysis shows the changes in key financial quantities that result from given economic events,\nsuch as the loss of customers or a catastrophic event.\nFinancial Analysis Techniques\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Financial Analysis Techniques",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q081",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Organizational Forms, Corporate Issuer Features, and Ownership",
+    "difficulty": "Easy",
+    "questionText": "Which of the following is most likely a feature of sole proprietorships?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Operational complexity",
+      "B": "Existence of a legal identity",
+      "C": "Taxation of business profits as personal income"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because key features of sole proprietorships include operational simplicity and flexibility.\nB. Incorrect because key features of sole proprietorships include no legal identity.\nC. Correct because key features of sole proprietorships include profits from business taxed as personal income.\nOrganizational Forms, Corporate Issuer Features, and Ownership\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Organizational Forms, Corporate Issuer Features, and Ownership",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q082",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analyzing Statements of Cash Flows I",
+    "difficulty": "Medium",
+    "questionText": "With respect to the cash flow statement, under US GAAP, interest paid is \nreported as a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "investing activity.",
+      "B": "financing activity.",
+      "C": "operating activity."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because under US GAAP, interest paid is not reported as an investing activity.\nB. Incorrect because under US GAAP, interest paid is not reported as a financing activity.\nC. Correct because under US GAAP, interest paid is reported as an operating activity.\nAnalyzing Statements of Cash Flows I\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analyzing Statements of Cash Flows I",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q083",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Fiscal Policy",
+    "difficulty": "Easy",
+    "questionText": "An expansionary fiscal policy is least likely to include an increase in:",
+    "questionType": "standard",
+    "choices": {
+      "A": "tax rates.",
+      "B": "budget deficit.",
+      "C": "government expenditures."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct. An expansionary fiscal policy means that the government increases its purchases of goods and services\nand/or cuts tax rates to increase aggregate demand. Furthermore, an increase in the budget deficit would be\nassociated with an expansionary fiscal policy.\nB. Incorrect. A rise in the budget deficit would be associated with an expansionary fiscal policy.\nC. Incorrect. An expansionary fiscal policy means that government increases its purchases of goods and services\nand/or cuts tax rates to increase aggregate demand.\nFiscal Policy\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Fiscal Policy",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q084",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Business Models",
+    "difficulty": "Medium",
+    "questionText": "Tiered pricing is best described as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "charging different prices at different times.",
+      "B": "charging different prices to different buyers.",
+      "C": "combining a low price on a piece of equipment with high-margin pricing on repeat-purchase consumables."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because dynamic pricing charges different prices at different times.\nB. Correct because tiered pricing charges different prices to different buyers, most commonly based on volume\npurchased.\nC. Incorrect because razors-and-blades pricing combines a low price on a piece of equipment and high-margin pricing\non repeat-purchase consumables.\nBusiness Models\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Corporate Finance",
+      "Business Models",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q085",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "CFA Level I - Session 1",
+    "difficulty": "Medium",
+    "questionText": "The Herfindahl-Hirschman index (HHI) is more responsive than the \nconcentration ratio to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the elasticity of demand.",
+      "B": "potential entrants to the market.",
+      "C": "mergers among the existing companies in the market."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the Herfindahl-Hirschman Index, HHI, is widely used by competition regulators; however, just\nlike the concentration ratio, the HHI does not take the possibility of entry into account, nor does it consider the\nelasticity of demand.\nB. Incorrect because the Herfindahl-Hirschman Index, HHI, is widely used by competition regulators; however, just\nlike the concentration ratio, the HHI does not take the possibility of entry into account, nor does it consider the\nelasticity of demand.\nC. Correct because a disadvantage of the concentration ratio is that it tends to be unaffected by mergers among the\ntop market incumbents. The HHI is able to measure the impact of a merger as illustrated in the following example:\nconsider a market of eight producers, where the largest producer has 35 percent of the market, the second largest\nhas 25 percent, the third has 20 percent, the fourth has 10 percent, and the remaining four have 2.5 percent each.\nIf we computed the concentration ratio of the top three producers, it would be 35 + 25 + 20= 80 percent, while the\nconcentration ratio of the top four producers would be 35 + 25 + 20 + 10 = 90 percent. If the two largest companies\nmerged, the new concentration ratio for the top three producers would be 60 (the sum of the market shares of the\nmerged companies) + 20+10 = 90 percent, and the concentration ratio for the four top producers would be 92.5\npercent. Therefore, this merger affects the concentration ratio very mildly, even though it creates a substantial\nentity that controls 60 percent of the market. By comparison, the HHI for the top three companies would be 0.352 +\n0.252 + 0.202 = 0.225 before the merger, while after the merger, it would be 0.602 + 0.202 + 0.102 = 0.410, which\nis substantially higher.\nThe Firm and Market Structurec",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "CFA Level I - Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q086",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Estimation and Inference",
+    "difficulty": "Medium",
+    "questionText": "In jackknife resampling:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the results are similar for every resample.",
+      "B": "the required number of repetitions is the same as in bootstrap resampling.",
+      "C": "each subsequent resample has one less observation than the previous resample."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because jackknife is another resampling technique for statistical inference of population parameters.\nUnlike bootstrap, which repeatedly draws samples with replacement, jackknife samples are selected by taking the\noriginal observed data sample and leaving out one observation at a time from the set (and not replacing it).\nAccording to its computation procedure, we can conclude that jackknife produces similar results for every run.\nB. Incorrect because for a sample of size n, jackknife usually requires n repetitions, whereas with bootstrap, we are\nleft to determine how many repetitions are appropriate, i.e., the number of repetitions required is not necessarily\nthe same as for bootstrapping.\nC. Incorrect because jackknife samples are selected by taking the original observed data sample and leaving out one\nobservation at a time from the set (and not replacing it), i.e., each resample size is one less than the original data\nsample, not the previous resample.\nEstimation and Inference\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Estimation and Inference",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q087",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Inventories",
+    "difficulty": "Easy",
+    "questionText": "Under US GAAP, which of the following is least likely a disclosure concerning \ninventory?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The amount of the reversal of any write-down of inventories",
+      "B": "The amount of inventories recognized as an expense during the period",
+      "C": "The carrying amounts of inventories carried at fair value less costs to sell"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct. US GAAP does not permit the reversal of prior year write-downs; therefore, there are no disclosures\nrelated to reversals.\nB. Incorrect. Under both US GAAP and FRS, disclosure is required about the amount of inventories expensed during\nthe period (cost of goods sold).\nC. Incorrect. Both US GAAP and IFRS require disclosures of any inventories carried at fair value less costs to sell\n(NRV).\nAnalysis of Inventories\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Financial Statement Analysis",
+      "Analysis of Inventories",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q088",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Introduction to Geopolitics",
+    "difficulty": "Medium",
+    "questionText": "A country seeking nationalism but willing to cooperate with other countries is \nbest classified as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "autarkic.",
+      "B": "bilateral.",
+      "C": "hegemonic."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because autarky describes countries seeking political self-sufficiency with little or no external trade or\nfinance. Autarky describes a country seeking both anti-globalization and non-cooperation.\nB. Correct because bilateralism describes a country seeking both nationalism and cooperation. Bilateralism is the\nconduct of political, economic, financial, or cultural cooperation between two countries.\nC. Incorrect because hegemony describes a country seeking both globalization and non-cooperation. A hegemonic\nsystem can provide valuable benefits both to hegemonic countries themselves and to the international system. For\nthe country itself, economic and political dominance may provide important influence on global affairs.\nIntroduction to Geopolitics\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Economics",
+      "Introduction to Geopolitics",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q089",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Rates and Return",
+    "difficulty": "Medium",
+    "questionText": "If the equity weighting is 70%, the fixed-income weighting is 30% and the \nportfolio is rebalanced annually, the portfolio's annual geometric mean return is \nclosest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.60%.",
+      "B": "0.83%.",
+      "C": "1.82%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the first step is to calculate the portfolio's annual returns as a weighted mean of the equity and\nfixed-income returns with 70% equity and 30% fixed-income weighting.\nYear 1: (0.7 ' 0.072) + (0.3 ' 0.021) = 0.0567 = 5.67%\nYear 2: (0.7 ' 0.096) + (0.3 ' -0.046) = 0.0534 = 5.34%\nYear 3: (0.7 \" -0.142) + (0.3 ' 0.047) = -0.0853 = -8.53%\nNext, the portfolio's geometric mean annual return is calculated as:\n[(1 + 0.0567) ' (1 + 0.0534) ' (1 - 0.0853)]^(1/3) - 1 = [1.01818]^(1/3) - 1 = 0.00602 \u00bb 0.60%.\ncta-institute-program-level-i-for-tebruary-2025# he incorrect decision to calculate the arithmetic mean return of the portfolio in the\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_104_0.png ===\n\u2022\nQuestion 89 of 90\nA. Correct because the first step is to calculate the portfolio's annual returns as a weighted mean of the equity and\nfixed-income returns with 70% equity and 30% fixed-income weighting.\nYear 1: (0.7 ' 0.072) + (0.3 ' 0.021) = 0.0567 = 5.67%\nYear 2: (0.7 ' 0.096) + (0.3 ' -0.046) = 0.0534 = 5.34%\nYear 3: (0.7 \" -0.142) + (0.3 ' 0.047) = -0.0853 = -8.53%\nNext, the portfolio's geometric mean annual return is calculated as:\n[(1 + 0.0567) ' (1 + 0.0534) ' (1 - 0.0853)]^(1/3) - 1 = [1.01818]^(1/3) - 1 = 0.00602 \u00bb 0.60%.\nB. Incorrect because it reflects the incorrect decision to calculate the arithmetic mean return of the portfolio in the\nsecond step.\nAnnual portiolio returns:\nYear 1: (0.7 ' 0.072) + (0.3 ' 0.021) = 0.0567 = 5.67%\nYear 2: (0.7 ' 0.096) + (0.3 ' -0.046) = 0.0534 = 5.34%\nYear 3: (0.7 \" -0.142) + (0.3 ' 0.047) = -0.0853 = -8.53%\nNext, the portfolio's arithmetic mean annual return is calculated as:\n(0.0567 + 0.0534 - 0.0853)/3 = 0.00827 \u00bb 0.83%.\nC. Incorrect because it reflects the error of not applying the cubed root when the three annual returns are linked\ngeometrically in the second step.\nAnnual portfolio returns:\ncfa-institute-program-level-i-for-february-2025#\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmppaklgztn/page_105_0.png ===\n\u2022\nQuestion 89 of 90\nsecond step.\nAnnual portfolio returns:\nYear 1: (0.7 ' 0.072) + (0.3 ' 0.021) = 0.0567 = 5.67%\nYear 2: (0.7 \" 0.096) + (0.3 ' -0.046) = 0.0534 = 5.34%\nYear 3: (0.7 \" -0.142) + (0.3 ' 0.047) = -0.0853 = -8.53%\nNext, the portfolio's arithmetic mean annual return is calculated as:\n(0.0567 + 0.0534 - 0.0853)/3 = 0.00827 \u00bb 0.83%.\nC. Incorrect because it reflects the error of not applying the cubed root when the three annual returns are linked\ngeometrically in the second step.\nAnnual portfolio returns:\nYear 1: (0.7 ' 0.072) + (0.3 ' 0.021) = 0.0567 = 5.67%\nYear 2: (0.7 ' 0.096) + (0.3 ' -0.046) = 0.0534 = 5.34%\nYear 3: (0.7 \" -0.142) + (0.3 ' 0.047) = -0.0853 = -8.53%\nNext, the portfolio's cumulative return is calculated as:\n[(1 + 0.0567) ' (1 + 0.0534) ' (1 - 0.0853)] - 1 = 1.01818 - 1 = 0.01818 \u00bb 1.82%.\nRates and Return\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Rates and Return",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK3-S1-Q090",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Mock Exam 3 Session 1",
+    "difficulty": "Easy",
+    "questionText": "Firms operating under a monopolistic competition market structure most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "have few competitors.",
+      "B": "benefit from high barriers to entry.",
+      "C": "sell products that are close substitutes for those offered by other firms."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because under monopolistic competition, there are a large number of potential buyers and sellers.\nB. Incorrect because under monopolistic competition, entry into and exit from the market are possible with fairly low\ncosts. Furthermore, barriers to entry in a monopolistic competition market structure are low.\nC. Correct because under monopolistic competition, the products offered by each seller are close substitutes for the\nproducts offered by other firms, and each firm tries to make its product look different.\nThe Firm and Market Structures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 3 (Session 1)",
+    "tags": [
+      "Ethical and Professional Standards",
+      "Mock Exam 3 Session 1",
+      "Mock 3",
+      "Session 1",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  }
+]

@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "MOCK2-S2-Q001",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "Based on the Gordon growth model, if the required rate of return increases from \n8% to 14%, the value of the stock decreases by:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "50%.",
+      "B": "60%.",
+      "C": "75%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because 50% is the result when using 9% as r rather than 8%:\n== 9%: Vo = 2 / (0.09 - 0.04) = 2/0.05 = $40;\nA decrease from $40 to $20 equals a 50% decrease.\nB. Correct because the estimated value (Vo) is expressed as: Vo= D/(r-g)\nWhere: D, = next year's expected dividend\nr = required return\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_001_0.png ===\n\u2022\n= vuru.\nC. 75%.\nQuestion 1 of 90\nSolution\nA. Incorrect because 50% is the result when using 9% as r rather than 8%:\nr= 9%: Vo = 2 / (0.09 - 0.04) = 2 / 0.05 = $40;\nA decrease from $40 to $20 equals a 50% decrease.\nB. Correct because the estimated value (Vo) is expressed as: Vo= D/(r-g)\nWhere: D, = next year's expected dividend\nr= required return\ng = dividend growth rate\nUnder the two required rate of return scenarios, the value is:\nr= 8%: Vo = 2 / (0.08 - 0.04) = 2 / 0.04 = $50\nF= 14%: Vo = 21 (0.14 - 0.04) = 2/0.10 = $20\nWhen the required rate of return increases to 14%, the value estimate decreases $30 from $50, or 60%.\nC. Incorrect because 75% is the increase from 8% to 14%. 14% / 8% - 1 = 0.75 = 75%.\nEquity Valuation: Concepts and Basic Tools\n\u2022 calculate and interpret the intrinsic value of an equity security based on the Gordon (constant) growth dividend\ndiscount model or a two-stage dividend discount model, as appropriate",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q002",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "Use of the asset-based valuation approach is most appropriate for a company with \na high proportion of value attributed to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "natural resources.",
+      "B": "business reputation.",
+      "C": "trademarks and patents."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because asset-based valuations work well for companies that do not have a high proportion of intangible\nor 'off the books' assets and that do have a high proportion of current assets and current liabilities. Asset-based\nvaluation has also been applied to financial companies, natural resource companies, and formerly going-concerns\nthat are being liquidated.\nB. Incorrect because asset-based valuations do not work well for companies that have a high proportion of\nintangibles. Other intangible assets, such as the value of a good business reputation, may not be shown on the\nbooks.\nC. Incorrect because asset-based valuations do not work well for companies that have a high proportion of\nintangibles. Intangible assets can include prime location, clever marketing, etc.\nEquity Valuation: Concepts and Basic Tools\n\u2022 describe asset-based valuation models and their use in estimating equity value\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Equity Valuation: Concepts and Basic Tools",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q003",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "Based on an assessment of leverage, Company X has:",
+    "questionType": "standard",
+    "choices": {
+      "A": "lower creditworthiness than Company Y.",
+      "B": "the same creditworthiness as Company Y.",
+      "C": "higher creditworthiness than Company Y."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because Company X has higher, not lower, creditworthiness than Company Y. The candidate in this case\nsubtracts instead of adding back depreciation and amortization to calculate EBITDA, and calculates EBITDA for\nCompany X as EBITDA = 10 - 2 = 8 and its leverage ratio as Debt/EBITDA = 50/8 = 6.25. For Company Y, the\ncandidate calculates EBITDA as EBITDA = 12 - 1 = 11 and its leverage ratio as Debt/EBITDA = 60/11 = 5.4545 =\n5.45, indicating incorrectly that Company X has a higher leverage ratio and thus lower creditworthiness than\nCompany Y.\nB. Incorrect because Company X has higher creditworthiness than Company Y. The candidate in this case omits to\nadd back depreciation and amortization to calculate EBITDA, and calculates the leverage ratio for Company X as\nDebt/EBIT = 50/10 = 5 and the leverage ratio for Company Y as Debt/EBIT = 60/12 = 5, indicating incorrectly that\nthe two companies have the same creditworthiness.\nC. Correct because Company X's EBITDA is calculated as EBITDA = operating income + depreciation + amortization\n= 10 + 2 = 12 and Debt/FRITDA = 50/12 ~ 4 1667 ~ 42 Camany Ve FRITDA is calculated as FRITDA = 12 \u00f7 1 =\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_004_0.png ===\n\u2022\nQuestion 3 of 90\nDepreciation and amortization\nInterest expense\nDebt\n2\n1\n50\n1\n3\n60\nQ. Based on an assessment of leverage, Company X has:\nA. lower creditworthiness than Company Y.\nB. the same creditworthiness as Company Y.\nC. higher creditworthiness than Company Y.\nSolution\nA. Incorrect because Company X has higher, not lower, creditworthiness than Company Y. The candidate in this case\nsubtracts instead of adding back depreciation and amortization to calculate EBITDA, and calculates EBITDA for\nCompany X as EBITDA = 10 - 2 = 8 and its leverage ratio as Debt/EBITDA = 50/8 = 6.25. For Company Y, the\ncandidate calculates EBITDA as EBITDA = 12 - 1 = 11 and its leverage ratio as Debt/EBITDA = 60/11 = 5.4545 =\n5.45, indicating incorrectly that Company X has a higher leverage ratio and thus lower creditworthiness than\nCompany Y.\nB. Incorrect because Company X has higher creditworthiness than Company Y. The candidate in this case omits to\nadd back depreciation and amortization to calculate EBITDA, and calculates the leverage ratio for Company X as\nDebt/EBIT = 50/10 = 5 and the leverage ratio for Company Y as Debt/EBIT = 60/12 = 5, indicating incorrectly that\nthe two companies have the same creditworthiness.\nC. Correct because Company X's EBITDA is calculated as EBITDA = operating income + depreciation + amortization\n= 10 + 2 = 12 and Debt/EBITDA = 50/12 = 4.1667 ~ 4.2. Company Y's EBITDA is calculated as EBITDA = 12 + 1 =\n13 and Debt/EBITDA = 60/13 = 4.6154 = 4.6. Company X has a lower leverage ratio, and thus higher\ncreditworthiness than Company Y.\nCredit Analysis for Corporate Issuers",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q004",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "With respect to the capital market line, the market portfolio is best described as the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "optimal risky portfolio.",
+      "B": "portfolio that maximizes an investor's utility.",
+      "C": "optimal combination of the risk-free asset and a portfolio of risky assets."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the specific capital allocation line that uses the market portfolio as the optimal risky portfolio is\nknown as the capital market line (CML). Further, theoretically, the market includes all risky assets. Because the\nCML assumes homogeneous expectations, only one optimal (risky) portfolio exists.\nB. Incorrect because an investor's optimal portfolio (the combination of the risk-free asset and the market portfolio that\nmaximizes an individual investor's utility) could be any point on the CML. The location of an optimal investor\nportfolio (not the optimal risky portfolio) depends on the investor's risk preferences. A highly risk-averse investor\nmay invest a large proportion, even 100 percent, of his/her assets in the risk-free asset. A less risk-averse investor,\nhowever, may invest a large portion of his/her wealth in the optimal risky asset.\nC. Incorrect because the market portfolio is the optimal risky portfolio rather than a combination of the risk-free asset\nand a portfolio of risky assets. All combinations of the risk-free asset and a risky asset lie on the capital allocation\nline. Superimposing an investor's indifference curves on the capital allocation line will lead to the optimal investor\nportfolio. An investor's optimal portfolio could be any point on the CML.\nPortfolio Risk and Return: Part I|\n\u2022 explain the capital allocation line (CAL) and the capital market line (CML)\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q005",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Security Market Indexes",
+    "difficulty": "Medium",
+    "questionText": "Compared with its market-value-weighted counterpart, a fundamental-weighted \nindex is least likely to have a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "value tilt.",
+      "B": "contrarian effect.",
+      "C": "momentum effect."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because fundamental weighting leads to a value tilt because the ratios of book value, earnings, dividends,\netc., to market value of the firms in a fundamental index tend to be larger than those of the firms in its market-\ncapitalization-weighted counterpart.\nB. Incorrect because the fundamental indexes generally have a contrarian effect in that the portfolio weights will shift\naway from securities that have increased in relative value whenever the portfolio is rebalanced.\nC. Correct because the momentum effect is a characteristic of a market-capitalization-weighted index, not a\nfundamental index.\nSecurity Market Indexes\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Security Market Indexes",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q006",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "Valuing private equity investments using estimated prices rather than market \nprices most likely causes an:",
+    "questionType": "standard",
+    "choices": {
+      "A": "overestimation of both return volatility and the correlation of returns with traditional asset classes.",
+      "B": "underestimation of both return volatility and the correlation of returns with traditional asset classes.",
+      "C": "underestimation of return volatility and overestimation of the correlation of returns with traditional asset classes."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because these measures will be understated not overstated. Measuring historical private equity\nperformance is challenging; as with hedge funds, which will be discussed later, private equity return indexes\ntypically rely on self-reporting and are subject to survivorship, backfill, and other biases. This typically leads to an\noverstatement of returns. Moreover, prior to the global financial crisis of 2008-2009, in the absence of a liquidity\nevent, private equity firms did not necessarily mark their investments to market. Failure to mark to market\ncombined with the lag to mark investments due to inherent illiquidity will understate measures of volatility and\ncorrelations with other investments.\nB. Correct because measuring historical private equity performance is challenging; as with hedge funds, which will be\ndiscussed later, private equity return indexes typically rely on self-reporting and are subject to survivorship, backfill,\nand other biases. This typically leads to an overstatement of returns. Moreover, prior to the global financial crisis of\n2008-2009, in the absence of a liquidity event, private equity firms did not necessarily mark their investments to\nmarket. Failure to mark to market combined with the lag to mark investments due to inherent illiquidity will\nunderstate measures of volatility and correlations with other investments.\nC. Incorrect because both of these measures will be understated. Measuring historical private equity performance is\nchallenging; as with hedge funds, which will be discussed later, private equity return indexes typically rely on self-\nreporting and are subject to survivorship, backfill, and other biases. This typically leads to an overstatement of\nreturns. Moreover, prior to the global financial crisis of 2008-2009, in the absence of a liquidity event, private equity\nfirms did not necessarily mark their investments to market. Failure to mark to market combined with the lag to mark\ninvestments due to inherent illiquidity will understate measures of volatility and correlations with other investments.",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q007",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "For an institutional investor, the investment committee's approach to appointing \nand reviewing investment managers for the portfolio is most likely set out during the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "portfolio construction process.",
+      "B": "strategic asset allocation decision.",
+      "C": "preparation of the investment policy statement."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because portfolio planning can be defined as a program developed in advance of constructing a portfolio\nthat is expected to satisfy the client's investment objectives. The written document governing this process is the\ninvestment policy statement (IPS). In the case of an institution, such as a pension plan or university endowment,\nthe IPS may set out the governance arrangements that apply to the investment funds. Next comes the portfolio\nconstruction process, including the first step of specifying a strategic asset allocation for the client.\nB. Incorrect because only once the IPS has been compiled, the investment manager can construct a suitable portfolio.\nStrategic asset allocation is a traditional focus of the first steps in portfolio construction. The strategic asset\nallocation is stated in terms of percent allocations to asset classes. The process of formulating a strategic asset\nallocation is based on the IPS and capital market expectations.\nC. Correct because in the case of an institution, such as a pension plan or university endowment, the IPS may set out\nthe governance arrangements that apply to the investment funds. For example, this information could cover the\ninvestment committee's approach to appointing and reviewing investment managers for the portfolio, and the\ndiscretion that those managers have.\nBasics of Portfolio Planning and Construction\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Basics of Portfolio Planning and Construction",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q008",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Company Analysis: Forecasting",
+    "difficulty": "Medium",
+    "questionText": "Financial forecasting using historical base rates and convergence is best suited for \ncompanies that are:",
+    "questionType": "standard",
+    "choices": {
+      "A": "in highly cyclical industries.",
+      "B": "in well-established industries.",
+      "C": "industry leaders by a wide margin."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because this approach is less appropriate for companies in changing or new industries for which\ncalculating a base rate is difficult or less relevant, for companies in highly cyclical industries for which a longer-term\nbase rate and smooth convergence to it would obscure year-to-year volatility, and for companies that are industry\nleaders by a wide margin and account for a substantial proportion of any industry base rate.\nB. Correct because historical base rates and convergence may be appropriate for forecasting companies in well-\nestablished industries with many publicly traded peers, such as banks, airlines, restaurants, automakers, and\nretailers, especially when the analyst's industry analysis does not call for material changes in industry structure or\nexternal industry influences.\nC. Incorrect because this approach is less appropriate for companies in changing or new industries for which\ncalculating a base rate is difficult or less relevant, for companies in highly cyclical industries for which a longer-term\nbase rate and smooth convergence to it would obscure year-to-year volatility, and for companies that are industry\nleaders by a wide margin and account for a substantial proportion of any industry base rate.\nCompany Analysis: Forecasting\n\u2022 explain principles and approaches to forecasting a company's financial results and position\nQuestion 8 of 90 f\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Company Analysis: Forecasting",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q009",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Efficiency",
+    "difficulty": "Easy",
+    "questionText": "An analyst will most likely put a \"sell\" recommendation on a stock when its:",
+    "questionType": "standard",
+    "choices": {
+      "A": "intrinsic value is positive.",
+      "B": "market value is higher than intrinsic value.",
+      "C": "market value is lower than fundamental value."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because positive intrinsic value would not warrant a \"sell\" recommendation on a stock. An analyst must\ncompare its market value to intrinsic value.\nB. Correct because intrinsic value is the true value so an analyst will put a \"sell\" recommendation on a stock when its\nmarket value, the price at which a stock is traded, is higher than intrinsic value.\nC. Incorrect because if a stock's market value is lower than its fundamental (intrinsic) value, a stock is undervalued,\nso an analyst will put a \"buy\" not a \"sell\" recommendation on it.\nMarket Efficiency\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Efficiency",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q010",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is most accurate regarding arbitrage in financial \nmarkets? Arbitrage traders:",
+    "questionType": "standard",
+    "choices": {
+      "A": "rely primarily on fundamental valuation to identify arbitrage opportunities.",
+      "B": "earn returns in excess of those that would be fair compensation for the risk assumed.",
+      "C": "actively take advantage of profit opportunities in spot commodity markets when both storage and selling short\nbecome difficult."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because arbitrage does not tell us the true fundamental value. Arbitrageurs are primarily concerned with\nrelative valuation of assets and not relying on fundamental valuation.\nB. Correct because efficient markets are those in which it is not possible to consistently earn returns in excess of\nthose that would be fair compensation for the risk assumed. Although abnormal returns can be earned in a variety\nof ways, arbitrage profits are definitely examples of abnormal returns. Arbitrageurs do not take any risk and only\nact when the expected return is greater than the risk-free rate thereby earning abnormal profits.\nC. Incorrect because for arbitrage to be feasible, the ability to purchase and sell short the asset is important.\nArbitrageurs cannot be active if purchase (and hence storage) and selling short is difficult.\nArbitrage, Replication, and the Cost of Carry in Pricing Derivatives\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q011",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "difficulty": "Medium",
+    "questionText": "The effective convexity of a bond is a measurement of the effect of a change in:",
+    "questionType": "standard",
+    "choices": {
+      "A": "horizon yield.",
+      "B": "the yield to maturity.",
+      "C": "a benchmark yield curve."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because effective convexity measures the effect of a change in a benchmark yield curve, not the effect of\na change in the horizon yield.\nB. Incorrect because approximate convexity measures the effect of a change in the yield to maturity, whereas\neffective convexity measures the effect of a change in a benchmark yield curve.\nC. Correct because the effective convexity of a bond is a curve convexity statistic that measures the secondary effect\nof a change in a benchmark yield curve.\nCurve-Based and Empirical Fixed-Income Risk Measures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q012",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Bond Valuation: Prices and Yields",
+    "difficulty": "Medium",
+    "questionText": "A 5% corporate bond makes annual coupon payments on 19 March of each year. \nIf the bond is priced for settlement on 25 March at a yield-to-maturity of 5%, its flat \nprice is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "below par.",
+      "B": "par.",
+      "C": "above par."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the flat price of the bond is below par value, even though the coupon rate and the yield-to-\nmaturity are equal, because the accrued interest does not take into account the time value of money (and the flat\nprice is the full price minus accrued interest). The accrued interest is the portion of the next coupon payment owed\nto the seller of a bond, because although the seller held the bond for a partial coupon period, the full coupon will be\nreceived by the buyer. Note that the accrued interest portion of the full price does not depend on the yield-to-\nmaturity. Therefore, it is only the flat price that is affected by a change in interest rates.\nB. Incorrect because the flat price of the bond is below par value, even though the coupon rate and the yield-to-\nmaturity are equal, because the accrued interest does not take into account the time value of money. Note that the\naccrued interest portion of the full price does not depend on the yield-to-maturity. Therefore, it is only the flat price\nthat is affected by a change in interest rates.\nC. Incorrect because the flat price of the bond is a little below par value, even though the coupon rate and the yield-to-\nmaturity are equal, because the accrued interest does not take into account the time value of money.\nFixed-Income Bond Valuation: Prices and Yields\n\u2022 calculate a bond's price given a yield-to-maturity on or between coupon dates",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Fixed-Income Bond Valuation: Prices and Yields",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q013",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Overview of Equity Securities",
+    "difficulty": "Medium",
+    "questionText": "Compared with public equity markets, which of the following statements is most \naccurate about private equity markets? Operating in the private market:",
+    "questionType": "standard",
+    "choices": {
+      "A": "allows more opportunities to raise capital.",
+      "B": "allows management to better adopt a long-term focus.",
+      "C": "offers stronger incentives to improve corporate governance."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because public equity markets are much larger than private ones.\nB. Correct because the management of a public firm is under pressures to meet shorter-term demands, such as\nmeeting quarterly sales and earnings projections from analysts. Private owners are thus better able to focus on\nlonger-term value creation opportunities.\nC. Incorrect because operating under public scrutiny, companies are incentivized to be more open in terms of\ncorporate governance and executive compensation to ensure that they are acting for the benefit of shareholders.\nOverview of Equity Securities\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Overview of Equity Securities",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q014",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Forward Commitment and Contingent Claim Features and Instruments",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is used by clearinghouses to determine the gain and loss \nto the parties of a futures contract?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Limit up and limit down",
+      "B": "Margin call",
+      "C": "Daily settlement"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because some futures contracts contain a provision limiting price changes. These rules, called price\nlimits, establish a band relative to the previous day's settlement price, within which all trades must occur. If market\nparticipants wish to trade at a price above the upper band, trading stops, which is called limit up, until two parties\nagree on a trade at a price lower than the upper limit. Likewise, if market participants wish to trade at a price below\nthe lower band, which is called limit down, no trade can take place until two parties agree to trade at a price above\nthe lower limit. Therefore, limit up and limit down refer to price limits but not to the practice that determines current\ngain and loss positions of futures contract parties.\nB. Incorrect because if the futures price decreases, the long loses money and is charged with that loss, and the\nmoney is transferred to the account of the short. The account is specifically referred to as a margin account. A\nmargin call is the practice for the contract party in a loss position to deposit more funds, after the loss position has\nbeen established through the daily settlement or mark to market practice.\nC. Correct because identical contracts trade on an ongoing basis at different prices, reflecting the passage of time\nand the arrival of new information to the market. Thus, as the futures price changes, the parties make and lose\nmoney. Rising (falling) prices, of course, benefit (hurt) the long and hurt (benefit) the short. At the end of each day,\nthe clearinghouse engages in a practice called mark to market, also known as the daily settlement.\nForward Commitment and Contingent Claim Features and Instruments\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Forward Commitment and Contingent Claim Features and Instruments",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q015",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Asset-Backed Security (ABS) Instrument and Market Features",
+    "difficulty": "Easy",
+    "questionText": "Which of the following asset-backed securities most likely utilizes credit \ntranching as a form of credit enhancement?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Covered bond",
+      "B": "Credit card backed security",
+      "C": "Agency mortgage pass-through security"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because covered bonds usually consist of one bond class per cover pool.\nB. Correct because credit card ABS typically combine various sources of credit enhancements to support the various\ntranches. ABS structures normally provide credit enhancements through subordination.\nC. Incorrect because a mortgage pass-through security is an agency RMBS, which is backed by the US government\nor a GSE and therefore does not need credit enhancement. Agency RMBS include securities issued by\ngovernment agencies. These RMBS carry the full faith and credit of the government, essentially a guarantee with\nrespect to timely payment of interest and repayment of principal. Agency RMBS also include RMBS issued by\nGSEs. RMBS issued by GSEs do not carry the full faith and credit of the government, but rather the GSEs'\nguarantee of the timely payment of interest and principal for the securities. The GSE's charge a fee for this\nguarantee.\nAsset-Backed Security (ABS) Instrument and Market Features\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Asset-Backed Security (ABS) Instrument and Market Features",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q016",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+    "difficulty": "Medium",
+    "questionText": "In an efficient market, it is more likely that fundamental value will be reflected \nin the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "underlying spot market before the derivative market.",
+      "B": "derivatives market before the underlying spot market.",
+      "C": "derivatives market and the underlying spot market at the same time."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because in an efficient market, the derivatives market (not the underlying spot market) is more likely to\nreflect fundamental value because derivatives contracts require less capital, have lower transaction costs, and are\neasier to sell short.\nB. Correct because in an efficient market, the derivatives market is more likely to reflect fundamental value, even if\nonly for a short period, before the underlying spot market because derivatives contracts require less capital, have\nlower transaction costs, and are easier to sell short\nC. Incorrect because in an efficient market, the derivatives market is more likely to reflect fundamental value before\nthe underlying spot market because derivatives contracts require less capital, have lower transaction costs, and\nare easier to sell short.\nDerivative Benefits, Risks, and Issuer and Investor Uses\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Derivative Benefits, Risks, and Issuer and Investor Uses",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q017",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Introduction to Risk Management",
+    "difficulty": "Medium",
+    "questionText": "A benefit of risk budgeting is that it:",
+    "questionType": "standard",
+    "choices": {
+      "A": "forces risk trade-offs.",
+      "B": "provides risk oversight.",
+      "C": "defines an organization's risk tolerance."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because one major benefit of even the most basic risk budgeting is that it forces risk trade-offs and\nsupports a culture in which risk is considered as a part of all key decisions.\nB. Incorrect because it refers to risk governance, not risk budgeting. Good risk governance should include defining an\norganization's risk tolerance and providing risk oversight. Risk budgeting picks up where risk tolerance leaves off.\nWhereas risk tolerance focuses on the appetite for risk and what is and is not acceptable, risk budgeting has a\nmore specific focus on how that risk is taken.\nC. Incorrect because it refers to risk governance, not risk budgeting. Good risk governance should include defining an\norganization's risk tolerance and providing risk oversight. Risk budgeting picks up where risk tolerance leaves off.\nWhereas risk tolerance focuses on the appetite for risk and what is and is not acceptable, risk budgeting has a\nmore specific focus on how that risk is taken.\nIntroduction to Risk Management\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Introduction to Risk Management",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q018",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "Compared with unregulated markets, regulated markets are best characterized \nby:",
+    "questionType": "standard",
+    "choices": {
+      "A": "higher transaction costs.",
+      "B": "lower trading volumes.",
+      "C": "reduced arbitrage opportunities."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because regulated markets tend to be more operationally efficient, which leads to lower transactions\ncosts.\nB. Incorrect because regulations help to level the playing field for market participants. When participants believe that\nmarkets are fair, they continue to trade in the market, thus increasing trading volumes.\nC. Correct because regulated markets are more informationally efficient, there are fewer arbitrage opportunities.\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Organization and Structure",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q019",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Easy",
+    "questionText": "All else being equal, a cash dividend most likely has the same effect on \nshareholders' wealth as a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "stock split.",
+      "B": "stock dividend.",
+      "C": "share repurchase."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because stock splits and reverse stock splits are similar to stock (not cash) dividends in that they have no\neconomic effect on the company or shareholders. A stock split involves an increase in the number of shares\noutstanding with a consequent decrease in share price.\nB. Incorrect because stock splits and reverse stock splits are similar to stock (not cash) dividends in that they have no\neconomic effect on the company or shareholders. A stock dividend involves an increase in the number of shares\noutstanding with a consequent decrease in share price.\nC. Correct because a share repurchase is viewed as equivalent to the payment of cash dividends of equal value in\nterms of the effect on shareholders' wealth, all other things being equal.\nEquity Valuation: Concepts and Basic Tools\n\u2022 describe regular cash dividends, extra dividends, stock dividends, stock splits, reverse stock splits, and share\nrepurchases\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Equity Valuation: Concepts and Basic Tools",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q020",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Pricing and Valuation of Interest Rates and Other Swaps",
+    "difficulty": "Medium",
+    "questionText": "The value of a swap contract at initiation is most likely equal to:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "zero.",
+      "B": "the present value of the fixed payments of the swap.",
+      "C": "average price of a series of forward contracts with each forward contract maturing at each swap payment date."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because forwards, futures, and swaps start off with values of zero and swap price is the fixed price or rate\nat which the underlying will be purchased at a later date. The value of a swap is zero at contract initiation.\nB. Incorrect because the forward, futures, or swap price is a concept that represents the fixed price or rate at which\nthe underlying will be purchased at a later date. The value of a swap includes all payments, fixed and floating - not\njust fixed payments.\nC. Incorrect because the value and price of a swap are not at all comparable with each other. The above number is a\nprice figure and hence not at all comparable with the value of a swap.\nPricing and Valuation of Interest Rates and Other Swaps\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Pricing and Valuation of Interest Rates and Other Swaps",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q021",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Natural Resources",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is best categorized as a hard commodity?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Cattle",
+      "B": "Lumber",
+      "C": "Crude oil"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because commodities are considered either 'hard' (those mined, such as copper, or extracted, such as\noil) or 'soft' (those grown over a period of time, such as livestock, grains, and cash crops, such as coffee.\nB. Incorrect because commodities are considered either 'hard' (those mined, such as copper, or extracted, such as\noil) or soft (those grown over a period of time, such as livestock, grains, and cash crops, such as coffee.\nC. Correct because commodities are considered either 'hard' (those mined, such as copper, or extracted, such as oil\nor 'soft' (those grown over a period of time, such as livestock, grains, and cash crops, such as coffee.\nNatural Resources\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Natural Resources",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q022",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Overview of Equity Securities",
+    "difficulty": "Medium",
+    "questionText": "Compared to the market value of a company's equity, the book value of a \ncompany's equity is most likely:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "measured by net income multiplied by ROE.",
+      "B": "influenced more directly by management decisions.",
+      "C": "reflective of investors' expectations about the company's future cash flows."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because net income multiplied by ROE is not a measure of company's book value of equity. ROE = Net\nincome / Average Book Value of Equity. Therefore Net Income multiplied by Net income / Average Book Value of\nEquity does not yield the book value of a company's equity, rather BV of Equity could be expressed as net income\ndivided by ROE.\nB. Correct because management's decisions directly influence a company's net income, they also directly influence\nits book value of equity.\nC. Incorrect because the book value of a company's equity reflects the historical operating and financing decisions of\nits management. The market value of the company's equity reflects these decisions as well as investors' collective\nassessment and expectations about the company's future cash flows generated by its positive net present value\ninvestment opportunities. Investors' expectations relate to a company's market value of equity, that is the market\nvalue of the company's equity, however, reflects the collective and differing expectations of investors concerning\nthe amount, timing, and uncertainty of the company's future cash flows.\nOverview of Equity Securities\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Overview of Equity Securities",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q023",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "difficulty": "Medium",
+    "questionText": "The three-year implied spot rate is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.51%.",
+      "B": "1.81%.",
+      "C": "2.21%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the spot curve can be calculated as the geometric average of the forward rates. In this question\nthe three-year implied rate is calculated as 1.006 \u00d7 1.0105 \u00d7 1.0290 = (1 zz)3. 1.04604 = (1 + Zz) . 1.01512 = 1 +zz.\nZz = 0.01512 or 1.51%.\nB. Incorrect because this a simple average of all four rates the three forward rates: (0.6 + 1.05 + 2.90 + 2.69) / 43 =\n12.8152%. The spot curve can be calculated as the geometric average of the forward rates. not the simple\naverage.\nC. Incorrect because this solution uses the incorrect forward rates. The spot curve can be calculated as the geometric\naverage of the forward rates. This answer incorrectly uses 10105 10290\u00d71.0269= (1+ z3) 1.06778 = (1+\nZz) . 1.0221 = 1 +Zz. Zz = 0.0221 or 21.21%.\nThe Term Structure of Interest Rates: Spot, Par, and Forward Curves\n\u2022 define par and forward rates, and calculate par rates, forward rates from spot rates, spot rates from forward rates,",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q024",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Industry and Competitive Analysis",
+    "difficulty": "Medium",
+    "questionText": "An equity portfolio manager is evaluating her sector allocation strategy for the \nupcoming year. She expects the global economy to experience a slowdown period for \nthe next two years. Furthermore, she believes that companies will be facing \ndiminishing growth rates with respect to revenues and profits. On the basis of these \nbeliefs, the portfolio manager will most likely overweight:",
+    "questionType": "standard",
+    "choices": {
+      "A": "autos.",
+      "B": "materials.",
+      "C": "consumer staples."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the telecommunication sector exhibits less economic sensitivity, so it should be overweighted,\nnot underweighted.\nB. Incorrect because the materials sector tends to exhibit a relatively high degree of economic sensitivity.\nC. Correct because in periods of economic slowdowns, the manager would tend to overweight in non-cyclical\ncompanies, such as consumer staples.\nIndustry and Competitive Analysis\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Industry and Competitive Analysis",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q025",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "If the expected return of a stock is 15%, the expected market return is 10%, and \nthe risk-free rate is 2%, the beta of the stock is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.30.",
+      "B": "1.50.",
+      "C": "1.63."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because it uses the market return as the market risk premium. Rearranging the CAPM equation, E(R;) =\nRy + B\u00a1LE(Rm) - R,], to B; = [E(R;) - RI[E(Rm) - R,] and assuming that the market risk premium is 10%, B\u00a1 = (15% -\n2%)/10% = 1.30.\nB. Incorrect because it fails to subtract the risk-free rate from the stock return and the market return. Rearranging the\nCAPM equation, E(R;) = R, + B\u00a1[E(Rm) - RAl, to B; = [E(R;) - R/E(Rm) - R, but failing to subtract the risk-free rate,\nB; = 15%/10% = 1.50.\nC. Correct because, as per the CAPM equation, E(R) = Ry + BiLE (Rm) - R,l. Rearranging to solve for beta: B; = [E(R)\n- RA[E(Rm) - RAl. B\u00a1 = (15% - 2%)/(10% - 2%) = 1.63.\nPortfolio Risk and Return: Part I|\n\u2022 calculate and interpret the expected return of an asset using the CAPM\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q026",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Investments in Private Capital: Equity and Debt",
+    "difficulty": "Medium",
+    "questionText": "Which of the following involves a private equity firm introducing leverage to its \nportfolio company and paying itself a dividend out of the new capital structure?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Venture debt",
+      "B": "Recapitalization",
+      "C": "Mezzanine loans"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it's one of the primary methods of private debt investing which can be organized into the\nfollowing four categories: direct lending, mezzanine loans, venture debt, and distressed debt.\nB. Correct because recapitalization via private equity describes the steps a firm takes to increase or introduce\nleverage to its portfolio company and pay itself a dividend out of the new capital structure.\nC. Incorrect because it's one of the primary methods of private debt investing which can be organized into the\nfollowing four categories: direct lending, mezzanine loans, venture debt, and distressed debt.\nInvestments in Private Capital: Equity and Debt\n\u2022 explain features of private debt and its investment characteristics\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Investments in Private Capital: Equity and Debt",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q027",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "According to put-call parity, the current price of a put option with the same \nmaturity and strike price is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$3.11.",
+      "B": "$4.20.",
+      "C": "$4.89."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the current value of the put option is $4.89, according to put-call parity formula: Po- Go= X/ (1 +\nr) - So, where po is the put price, co is the call price, X is the strike price, r is the risk free rate with T time to\nexpiration and So, is the current stock price. Po = $115 / (1 + 0.025)0.15 - $112 + $4 = $4.89. Switching Po with co in\nthe formula and solving for Go will result in the wrong answer $3.11 as Co=Po.-/ (1+r) +S, or co= $4-$115/ (1\n+ 0.025)0.75 + $112 = $3.11\nB. Incorrect because the current value of the put option is $4.89, according to put-call parity formula: Po- Go= X/ (1 +\nr) - So, where po is the put price, co is the call price, X is the strike price, r is the risk free rate with T time to\nexpiration and So, is the current stock price. Po = $115 / (1 + 0.025)0.75 - $112 + $4 = $4.89. Assuming T = 1 will\nresult in the wrong answer $4.20 as $115 / (1 + 0.025)' - $112 + $4 = $4.20.\nC. Correct because the current value of the put option is $4.89, according to put-call parity formula: Po- Go= x/1+\nr) - So, where po is the put price, co is the call price, X is the strike price, r is the risk free rate with T time to\nexpiration and So, is the current stock price. Po = $115 / (1 + 0.025)0.75 - $112 + $4 = $4.89.",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q028",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield-Based Bond Convexity and Portfolio Properties",
+    "difficulty": "Hard",
+    "questionText": "A bond has an annual modified duration of 5.359, an annual convexity of \n248.23, and is currently yielding 3.5%. If \nthe bond's yield-to-maturity increases to 3.7%, the expected percentage price change \nis closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-1.02%.",
+      "B": "-0.97%",
+      "C": "1.12%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the expected price change is: %APVFull = (-AnnModDur x chg.Yield) + [1/2 x AnnConvexity x\n(AYield) = (-5.359 x 0.002) + [1/2 x 248.230 x (0.002)]=-0.01022=-1.02%.\nB. Incorrect because the expected price change is: %APVFull = (-AnnModDur x chg. Yield) + [1/2 x AnnConvexity x\n(AYield) ]. This answer fails to multiply the second term by 1/2: (-5.359 \u00d7 0.002) + [248.230 x (0.002)] =-0.00973\n~ -0.97%.\nC. Incorrect because the expected price change is: %APVFull = (-AnnModDur x chg.Yield) + [1/2 x AnnConvexity x\n(AYield)]. This answer ignores the negative sign in front of the AnnModDur term: (5.359 x 0.002) + [1/2 x 248.230\n\u00d7 (0.002)2] = 0.01121 = 1.12%.\nYield-Based Bond Convexity and Portfolio Properties\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Yield-Based Bond Convexity and Portfolio Properties",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q029",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Real Estate Infrastructure",
+    "difficulty": "Easy",
+    "questionText": "Direct ownership of commercial real estate most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "provides greater liquidity than a real estate investment trust.",
+      "B": "requires a lower initial investment than a real estate investment trust.",
+      "C": "offers greater investor control over underlying properties than a real estate investment trust."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because it is typically difficult to quickly buy or sell direct investments in real estate, and transaction costs\nare typically high. REITs and other private real estate funds are structured as infinite-life, open-end funds and allow\ninvestors to contribute or redeem capital throughout the life of the fund in a fashion parallel to mutual fund\nstructures.\nB. Incorrect because investing directly in property requires significant capital. The owners need to have access to a\npotentially significant amount of debt and equity capital because of the large initial capital outlay needed for real\nestate investments. REITS are a form of indirect real estate investments which require lower capital outlay.\nC. Correct because only the owner can decide when to buy or sell, when and how much to spend on capital projects,\nwhom to select as tenants based on credit quality preference and tenant mix, and what types of lease terms to\noffer. Owners generate cash flow returns from the use and enjoyment of the property, the receipt of lease\npayments, and the potential for capital appreciation. REITS are a form of indirect real estate investments, in which\ninvestors have less control over underlying properties.\nReal Estate Infrastructure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Real Estate Infrastructure",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q030",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "The returns of Asset 1 and Asset 2 are perfectly positively correlated. If the assets have the same standard\ndeviation of returns, the covariance between the returns of the assets is equal to the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "variance of Asset 1's returns.",
+      "B": "standard deviation of Asset 1's returns.",
+      "C": "variance of Asset 1's returns times the variance of Asset 2's returns."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because covariance can be expanded as Cov (Ry,R2) = P120,02 where P12 is the correlation between\nreturns. As the returns of the assets are perfectly positively correlated, the correlation is 1, and the covariance\nbetween the returns of the assets is the product of the standard deviations; 120102 = 1 x 01x02 Since the\nstandard deviations are the same (0, = 0z), the covariance is 1 x o, \u00d7 01, which is the variance of Asset 1.\nB. Incorrect because covariance can be expanded as Cov(R1,R2) = P120,02 where P12 is the correlation between\nreturns. As the returns of the assets are perfectly positively correlated, the correlation is 1, and the covariance\nbetween the returns of the assets is the product of the standard deviations; 120102=1 \u00d7 01\u00d702 Since the\nstandard deviations are the same (0, = 02), the covariance is 1 xo, \u00d7 01, which is the variance of Asset 1, rather\nthan the standard deviation.\nC. Incorrect because covariance can be expanded as Cov (R1,R2) = P120,02 where P12 is the correlation between\nreturns. As the returns of the assets are perfectly positively correlated, the correlation is 1, and the covariance\nbetween the returns of the assets is the product of the standard deviations; 120102 = 1 \u00d7 01x02. Since the\nstandard deviations are the same (0, = 02), the covariance is 1x0, \u00d7 01, which is the variance of Asset 1, rather\nthan the product of the assets' variances.\nPortfolio Risk and Return: Part I\n\u2022 calculate and interpret the mean, variance, and covariance (or correlation) of asset returns based on historical data",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Risk and Return: Part I",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q031",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Management: An Overview",
+    "difficulty": "Easy",
+    "questionText": "During times of severe market turmoil, the risk reduction from portfolio \ndiversification most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "decreases.",
+      "B": "remains the same.",
+      "C": "increases."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because although portfolio diversification generally does reduce risk, it does not necessarily provide the\nsame level of risk reduction during times of severe market turmoil as it does when the economy and markets are\noperating 'normally.! In fact, if the economy or markets fail totally (which has happened numerous times around the\nworld), then diversification is a false promise.\nB. Incorrect because although portfolio diversification generally does reduce risk, it does not necessarily provide the\nsame level of risk reduction during times of severe market turmoil as it does when the economy and markets are\noperating 'normally.' In fact, if the economy or markets fail totally (which has happened numerous times around the\nworld), then diversification is a false promise.\nC. Incorrect because although portfolio diversification generally does reduce risk, it does not necessarily provide the\nsame level of risk reduction during times of severe market turmoil as it does when the economy and markets are\noperating 'normally.' In fact, if the economy or markets fail totally (which has happened numerous times around the\nworld), then diversification is a false promise.\nPortfolio Management: An Overview\n\u2022 describe the portfolio approach to investing\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Management: An Overview",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q032",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements regarding forward contracts is most accurate?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The value of a short forward contract is the spot price minus the forward price at expiration",
+      "B": "The value of a long forward contract increases as the spot price of the underlying increases",
+      "C": "The forward price is the spot price compounded at the risk premium over the life of the contract"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because, at expiration, the value to the short party is the forward price minus the spot price at expiration.\nB. Correct because the value of a forward contract is the spot price of the underlying asset minus the present value\nof the forward price. As the spot price of the underlying increases, so does the value of the long forward contract.\nC. Incorrect because the forward price is the spot price compounded at the risk-free rate over the life of the contract,\nnot the risk premium.\nPricing and valuation of forward contracts and for an underlying with varying maturities\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q033",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "An example of nonsystematic risk is a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "failure of a drug trial.",
+      "B": "increase in the overall rate of inflation.",
+      "C": "change in the central bank's interest rate policy."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because nonsystematic risk is risk that is local or limited to a particular asset or industry that need not\naffect assets outside of that asset class. Examples of nonsystematic risk could include the failure of a drug trial,\nmajor oil discoveries, or an airliner crash. All these events will directly affect their respective companies and\npossibly industries, but have no effect on assets that are far removed from these industries. A change in the\nprescription drug approval process is an example of nonsystematic risk that is limited to the pharmaceutical\nindustry.\nB. Incorrect because a change in the inflation rate is a systematic risk as it cannot be avoided. An increase in inflation\nwill affect the market as a whole and not just a particular industry.\nC. Incorrect because a change in interest rates by the central bank is a systematic risk. Interest rate risk is non-\ndiversifiable because it includes risk factors that are innate within the market and affect the market as a whole.\nPortfolio Risk and Return: Part I|\n\u2022 explain systematic and nonsystematic risk, including why an investor should not expect to receive additional return\nfor bearing nonsystematic risk\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q034",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Real Estate Infrastructure",
+    "difficulty": "Medium",
+    "questionText": "Which of the following alternative investment categories most likely provides \nexposure to capital-intensive, long-lived assets that provide essential public services?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Infrastructure",
+      "B": "Venture capital",
+      "C": "Commercial real estate"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because infrastructure is a special type of real asset that typically involves land, buildings and other long-\nlived fixed assets that are intended for public use and provide essential services. Also, infrastructure consists of\nassets that are capital intensive and long lived and that are intended to provide essential services for public use.\nB. Incorrect because venture capital is a specialized form of private equity whereby ownership capital is used for non-\npublic companies in the early life cycle or startup phase, where often an idea or business plan exists with a limited\noperation or customer base.\nC. Incorrect because commercial real estate includes land and buildings where private business activity is the primary\ncash flow source. Although commercial real estate assets are long-lived, real assets, they typically do not provide\nessential services.\nReal Estate Infrastructure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Real Estate Infrastructure",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q035",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Security Market Indexes",
+    "difficulty": "Medium",
+    "questionText": "Stock 1's weighting in the index is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "20.4%.",
+      "B": "25.0%.",
+      "C": "28.5%."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because it is the price-weighted weight:\nPrice weight = price / sum of all prices in index\n= 42 / (42 + 69 + 95) = 42 / 206 = = 0.204 = 20.4%.\nB. Incorrect because it fails to take into account the float-adjustment:\nMarket-cap weight = market cap / sum of all market caps in index\n= 42 \u00d7 8,500 / (42 \u00d7 8,500 + 69 \u00d7 10,000 + 95 \u00d7 4000)\n= 357,000 / (357,000 + 690,000 + 380,000) = 357,000 / 1,427,000 =0.25 = 25.0%.\nC. Correct because Stock 1's float-adjusted market-capitalization weighting is calculated:\nPrice\n$42\n$69\n$95\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_037_0.png ===\n\u2022\nQuestion 35 of 90\nQ. Stock 1's weighting in the index is closest to:\nA. 20.4%.\nB. 25.0%.\nC. 28.5%.\nSolution\nA. Incorrect because it is the price-weighted weight:\nPrice weight = price / sum of all prices in index\n= 42 / (42 + 69 + 95) = 42 / 206 = ~ 0.204 = 20.4%.\nB. Incorrect because it fails to take into account the float-adjustment:\nMarket-cap weight = market cap / sum of all market caps in index\n= 42 \u00d7 8,500 / (42 \u00d7 8,500 + 69 \u00d7 10,000 + 95 \u00d7 4000)\n= 357,000 / (357,000 + 690,000 + 380,000) = 357,000 / 1,427,000 =0.25 = 25.0%.\nC. Correct because Stock 1's float-adjusted market-capitalization weighting is calculated:\n= Float-adjusted market capitalization / sum of all float-adjusted market caps in index\n= 42 \u00d7 8,500 \u00d7 100% / (42 \u00d7 8,500 \u00d7 100% + 69 \u00d7 10,000 \u00d7 75% + 95 \u00d7 4000 \u00d7 100%)\n= 357,000 / (357,000 + 517,500+ 380,000) = 357,000 / 1,254,500 = 0.285 = 28.5%.\nSecurity Market Indexes\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Security Market Indexes",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q036",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Easy",
+    "questionText": "According to put-call-forward parity, a long put and a short call is equal to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "a long bond and a short forward.",
+      "B": "a short bond and a long forward.",
+      "C": "a short bond and a short forward."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the following is is referred to as putcall forward parity:\nFoT)(1+r) T + Po = co + X(1+r) T\n5, where Fo(T)(1+r)T is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Co is the price of a call option with an\nexercise price of X at t=T and X(1 + r) T is the value of a risk-free bond with a face value X, with X equal to the\nforward price FoT) that is discounted at the risk-free rate r. Rearranging the equation yields: Po Go= X (1+r) T Fo(T)\n(1+r) T. Therefore, a long put and a short call is equal to a long bond and a short forward.\nB. Incorrect because the following is is referred to as putcall forward parity:\nFo(T) (1+r) T + Po = Co + X(1+r) T, where Fo(T)(1+r) T is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Co is the price of a call option with an\nexercise price of X at t=T and X(1 + r) T is the value of a risk-free bond with a face value X, with X equal to the\nforward price Fo(T) that is discounted at the risk-free rate. Rearranging the equation yields: Po Go =X 1+r) T Fo(T)\n(1+r)'. Therefore, a long put and a short call is equal to a long bond and a short forward. It is not equal to a short\nbond and a long forward according to put-call-forward parity.\nC. Incorrect because the following is is referred to as putcall forward parity:\nFO(T)(1+r) T + Po = co + X(1+rT\nT, where Fo(T)(1+r) T is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Co is the price of a call option with an\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_039_0.png ===\n\u2022\nQuestion 36 of 90\nSolution\nA. Correct because the following is is referred to as putcall forward parity:\nFo(T)(1 +r) T + Po = Go + X(1+r) T\nT, where Fo(T)(1+r)T is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Go is the price of a call option with an\nexercise price of X at t=T and X1 + r) is the value of a risk-free bond with a face value X, with X equal to the\nforward price Fo(T) that is discounted at the risk-free rate r. Rearranging the equation yields: Po Go= X (1+r) T Fo(T)\n(1+\u0433) \"\n\u2022 Therefore, a long put and a short call is equal to a long bond and a short forward.\nB. Incorrect because the following is is referred to as putcall forward parity:\nFo(T)(1+r) T + Po = Co + X(1+r) T\nwhere FoT)(1+r) is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Co is the price of a call option with an\nexercise price of X at t=T and X(1 + r) T is the value of a risk-free bond with a face value X, with X equal to the\nforward price Fo(T) that is discounted at the risk-free rate. Rearranging the equation yields: Po Go= X (1+r) T F(T)\n(1+r) T. Therefore, a long put and a short call is equal to a long bond and a short forward. It is not equal to a short\nbond and a long forward according to put-call-forward parity.\nC. Incorrect because the following is is referred to as putcall forward parity:\nFo(T)(1+r)-T + Po = co + X (1+r) T,\n', where Fo(T)(1+r) T is the present value of the forward price discounted at the risk-\nfree rate r, Po is the price of a put option with an exercise price of X at t=T, Co is the price of a call option with an\nexercise price of X at t=T and X(1 + r) T is the value of a risk-free bond with a face value X, with X equal to the\nforward price Fo(T) that is discounted at the risk-free rate. Rearranging the equation yields: po Go =X(1+r) T Fo(T)\n(1+r) T. Therefore, a long put and a short call is equal to a long bond and a short forward. It is not equal to a short\nbond and a short forward according to put-call-forward parity.\nOption Replication Using Put-Call Parity",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q037",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2\n1",
+    "difficulty": "Medium",
+    "questionText": "Which of the following cognitive errors is best classified as a belief perseverance \nbias?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Availability bias",
+      "B": "Confirmation bias",
+      "C": "Mental accounting bias"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it is a processing error, not a belief perseverance bias. The processing errors discussed are\nanchoring and adjustment, mental accounting, framing, and availability.\nB. Correct because the belief perseverance biases discussed are conservatism, confirmation, representativeness,\nillusion of control, and hindsight. Confirmation bias refers to the tendency to look for and notice what confirms\nprior beliefs and to ignore or undervalue whatever contradicts them.\nC. Incorrect because it is a processing error, not a belief perseverance bias. The processing errors discussed are\nanchoring and adjustment, mental accounting, framing, and availability.\nThe Behavioral Biases of Individuals\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2\n1",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q038",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "A sell order is behind the market at a price of:",
+    "questionType": "standard",
+    "choices": {
+      "A": "\u20ac47.70.",
+      "B": "\u20ac48.00.",
+      "C": "\u20ac48.20."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because a sell order at 47.70 would not be described as behind the market. Instead it would be the best\noffer at the market. A buy order at 47.70 would be described as behind the market.\nB. Incorrect because the lowest ask in the market is the best offer. A sell order at 48.00 would be the best offer (ask)\nat the market, not behind the market.\nC. Correct because a buy order placed below the best bid is behind the market. Similarly, a sell order that is above\nthe best offer (ask) is said to be behind the market. So any sell order higher than 48.00 is behind the market.\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q039",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "Which of the following most likely accounts for most of the long-term changes \nin a portfolio's value?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Beta",
+      "B": "Alpha",
+      "C": "Security selection"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because one principle is that a portfolio's systematic risk accounts for most of its change in value over the\nlong term. Also, beta captures an asset's systematic risk, or the portion of an asset's risk that cannot be eliminated\nby diversification. Therefore, beta typically accounts for most of the changes in portfolio value.\nB. Incorrect because alpha indicates whether the portfolio has outperformed the market. If alpha is positive, then the\nportfolio has outperformed the market; if alpha is negative, the portfolio has underperformed the market.\nOutperformance does not account for most of the changes in a portfolio's value over the long term but measures\nits value relative to a market.\nC. Incorrect because security selection is an attempt to generate higher returns than the asset class benchmark by\nselecting securities with a higher expected return. In other words, security selection creates alpha. But it is beta,\nand not alpha that accounts for most of the changes in a portfolio's value over the long term.\nBasics of Portfolio Planning and Construction\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Basics of Portfolio Planning and Construction",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q040",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Hedge Funds",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements is most accurate? Hedge funds:",
+    "questionType": "standard",
+    "choices": {
+      "A": "may be invested entirely in traditional assets.",
+      "B": "typically invest in early-stage companies with high growth potential.",
+      "C": "typically pursue leveraged buyouts of established profitable and cash-generating companies."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because hedge funds are private investment vehicles that may invest in public equities or publicly traded\nfixed-income assets, private capital, and/or real assets, but they are distinguished by their investment approach\nrather than by the investments themselves. Hedge funds make frequent use of leverage, derivatives, short selling,\nand other investment strategies/ Alternative investments are investments other than ownership of public equity\nsecurities, fixed-income instruments, or cash that represent the more traditional asset classes. Even though the\ninvestments might be just in traditional assets, like public equities or publicly traded fixed-income assets, the\ninvestment approach distinguishes the hedge fund.\nB. Incorrect because venture capital is a specialized form of private equity whereby ownership capital is used for non-\npublic companies in the early life cycle or startup phase, where often an idea or business plan exists with a limited\noperation or customer base.\nC. Incorrect because private equity refers to investment in privately owned companies or in public companies with the\nintent to take them private. In general, private equity is used in the mature life cycle stage or for firms in decline,\nwith leveraged buyouts being a key approach.\nHedge Funds\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Hedge Funds",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q041",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "Which company has the lowest price-to-book value per share?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Company 1",
+      "B": "Company 2",
+      "C": "Company 3"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because price to book value per share (P/B) = Market price per share / (Book value of shareholders'\nequity / shares outstanding). In Company 1's case, P/B = $34 / ($452 | 45) = 34 / 10.044 = 3.385.\nB. Incorrect because Company 2's P/B = $12 / ($302 / 105) = 12 | 2.876 = 4.172, which is higher than Company 1's\nP/B of 3.385. However, a candidate might select this if they incorrectly select Company 2 based on fact it has the\nlowest book value / share (2.876).\nC. Incorrect because Company 3's P/B = $56 / ($98 / 12) = 56 / 8.1667 = 6.857, which is higher than Company 1's\nP/B of 3.385. However, a candidate might select this based on the fact that it has the lowest book value of\nshareholders' equity ($98 million).\nEquity Valuation: Concepts and Basic Tools\n\u2022 calculate and interpret the following multiples: price to earnings, price to an estimate of operating cash flow, price to",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Equity Valuation: Concepts and Basic Tools",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q042",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Management: An Overview",
+    "difficulty": "Easy",
+    "questionText": "In contrast to life insurers, property and casualty insurers most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "invest their general account assets in fixed-income securities.",
+      "B": "accept investments with lower returns in their general account.",
+      "C": "target a higher return in the surplus account than in the general account."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it is a similarity of both types of insurers, not a key difference. To pay claims to policyholders,\nregulatory guidelines maintain that an insurance company's general account is typically invested conservatively in\na diverse allocation of fixed-income securities.\nB. Correct because a property and casualty insurer has a shorter time horizon and higher liquidity needs than a life\ninsurer, and therefore invests in shorter-term securities. The unpredictable nature of property and casualty (PC)\nclaims forces PC insurers to allocate a substantial proportion of their investments into liquid, short maturity assets.\nThis need for liquidity also forces PC companies to accept investments with relatively low expected returns.\nLiquidity is of less concern to life insurance companies given the greater predictability of life insurance payouts.\nC. Incorrect because it is a similarity of both types of insurers, not a key difference. In contrast to the general account,\nan insurer's surplus account is the difference between its assets and liabilities. An insurer's surplus account\ntypically targets a higher return than the general account and thus often invests in less-conservative asset classes,\nsuch as public and private equities, real estate, infrastructure, and hedge funds.\nPortfolio Management: An Overview\n\u2022 describe types of investors and distinctive characteristics and needs of each",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Management: An Overview",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q043",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Cash Flows and Types",
+    "difficulty": "Medium",
+    "questionText": "A Eurodollar bond is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "denominated in USD.",
+      "B": "sold to US investors at issuance.",
+      "C": "underwritten by a syndicate of US-based banks."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Eurodollar bonds are denominated in US dollars.\nB. Incorrect because Eurobonds denominated in US dollars cannot be sold to US investors at the time of issue\nbecause they are not registered with the US Securities and Exchange Commission (SEC).\nC. Incorrect because Eurobonds are issued outside the jurisdiction of any single country. They are underwritten by an\ninternational syndicate\u2014that is, a group of financial institutions from different jurisdictions-and mostly sold to\ninvestors in\nEurope, the Middle East, and Asia.\nFixed-Income Cash Flows and Types\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Fixed-Income Cash Flows and Types",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q044",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Efficiency",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements about market efficiency is most accurate? In \na:",
+    "questionType": "standard",
+    "choices": {
+      "A": "weak-form efficient market, technical analysis generates abnormal returns over the long run.",
+      "B": "semi-strong-form efficient market, active portfolio managers outperform the market on a consistent basis.",
+      "C": "strong-form efficient market, insiders would not be able to earn abnormal returns from trading on private\ninformation."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because securities markets are weak-form efficient, and therefore, investors cannot earn abnormal\nreturns by trading on the basis of past trends in price (using technical analysis).\nB. Incorrect because if securities markets are weak-form and semi-strong-form efficient, the implication is that active\ntrading, whether attempting to exploit price patterns or public information, is not likely to generate abnormal\nreturns. In other words, active portfolio managers cannot beat the market on a consistent basis.\nC. Correct because in the case of a strong-form efficient market, insiders would not be able to earn abnormal returns\nfrom trading on the basis of private information.\nMarket Efficiency\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Efficiency",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q045",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Credit Analysis for Government Issuers",
+    "difficulty": "Easy",
+    "questionText": "The type of developed market bond that most likely has the greatest risk of \ndefault is a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "revenue bond.",
+      "B": "sovereign bond.",
+      "C": "general obligation bond."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because revenue bonds have greater risk than both sovereign debt and general obligation bonds.\nGovernment bonds in developed countries have traditionally been viewed as the default risk-free rate off of which\nall other credits are priced. Revenue bonds, which are issued to finance a specific project, have a higher degree of\nrisk than GO (general obligation) bonds because they are dependent on a single source of revenue.\nB. Incorrect because sovereign debt in developed markets is the least risky among bond market segments because\nsovereigns have the ability to use monetary policy, unlike non-sovereign governments. Government bonds in\ndeveloped countries have traditionally been viewed as the default risk-free rate off of which all other credits are\npriced.\nC. Incorrect because general obligation bonds are less risky than revenue bonds but more risky than sovereign debt.\nGovernment bonds in developed countries have traditionally been viewed as the default risk-free rate off of which\nall other credits are priced. Revenue bonds, which are issued to finance a specific project, have a higher degree of\nrisk than GO (general obligation) bonds because they are dependent on a single source of revenue.\nCredit Analysis for Government Issuers\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Credit Analysis for Government Issuers",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q046",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Pricing and Valuation of Options",
+    "difficulty": "Medium",
+    "questionText": "An increase in which of the following most likely increases the time value of a \nEuropean put option?",
+    "questionType": "calculation",
+    "choices": {
+      "A": "The volatility of the underlying only",
+      "B": "The current market interest rate only",
+      "C": "Both the volatility of the underlying and the current market interest rate"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the time value reflects the value of the uncertainty that arises from the volatility in the underlying.\nAlso, time value results in an option price being greater with volatility and time but declining as expiration\napproaches. Therefore, the increase in the volatility of the underlying will increase the time value of a put option. In\ncontrast, the value of a European put is inversely related to the risk-free interest rate.\nB. Incorrect because the value of a European put is inversely (not directly) related to the risk-free interest rate.\nC. Incorrect because the value of a European put is inversely (not directly) related to the risk-free interest rate.\nPricing and Valuation of Options\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Pricing and Valuation of Options",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q047",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "The portfolio's Sharpe ratio is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.06.",
+      "B": "0.42.",
+      "C": "0.53."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it is the Treynor ratio, not the Sharpe ratio, for the portfolio. Treynor ratio = (Rp - Ry/Bp = (8.50%\n- 1.75%)/1.10 = 0.0614 = 0.06.\nB. Correct because the Sharpe ratio is determined by using the following equation: SR = (Rp - Ry)/ 0p = (8.50% -\n1.75%)/16.00% = 0.4219 = 0.42.\nC. Incorrect because it omits the risk-free rate from the calculation for the Sharpe ratio; (8.50% - 0%)/16.00% =\n0.5313 = 0.53.\nPortfolio Risk and Return: Part II\n\u2022 calculate and interpret the Sharpe ratio, Treynor ratio, M2, and Jensen's alpha",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Risk and Return: Part II",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q048",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Interest Rate Risk and Return",
+    "difficulty": "Medium",
+    "questionText": "If the duration gap is zero, the investment horizon is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "5.2 years.",
+      "B": "5.7 years.",
+      "C": "6.3 years."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the candidate calculates the Macaulay duration incorrectly: MacDur # 5.7 / (1 + 10%) = 5.18, or\n5.2. Because the duration gap is equal to the bond's Macaulay duration minus the investment horizon the\ninvestment horizon is incorrectly stated as 5.2 years.\nB. Incorrect because the candidate confuses the Macaulay duration with the modified duration, thus incorrectly\ndetermining the investment horizon as 5.7 years.\nC. Correct because we use the fact that ModDur = MacDur / (1 + r) to calculate the Macaulay duration of the bond:\nMacDur = 5.7 x (1 + 10%) = 6.27, or 6.3. Because the duration gap is equal to the bond's Macaulay duration\nminus the investment horizon the investment horizon is closest to 6.3 years.\nInterest Rate Risk and Return\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Interest Rate Risk and Return",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q049",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Efficiency",
+    "difficulty": "Medium",
+    "questionText": "The behavioral bias that best describes investors reacting slowly to new \ninformation is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "conservatism bias.",
+      "B": "narrow framing bias.",
+      "C": "representativeness bias."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because conservatism bias occurs when investors tend to be slow to react to new information and\ncontinue to maintain their prior views or forecasts.\nB. Incorrect because narrow framing bias occurs when investors focus on issues in isolation and respond to the\nissues based on how the issues are posed.\nC. Incorrect because representativeness bias occurs when investors assess new information and probabilities of\noutcomes based on similarity to the current state or to a familiar classification.\nMarket Efficiency\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Efficiency",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q050",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "difficulty": "Medium",
+    "questionText": "A bond's price sensitivity to a non-parallel shift in the benchmark yield curve is \nbest measured by:",
+    "questionType": "standard",
+    "choices": {
+      "A": "key rate duration.",
+      "B": "effective duration.",
+      "C": "modified duration."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because key rate duration (or partial duration) is a measure of a bond's sensitivity to a change in the\nbenchmark yield curve at a specific maturity segment. In contrast to effective duration, key rate durations help\nidentify 'shaping risk' for a bond-that is, a bond's sensitivity to changes in the shape of the benchmark yield curve\n(e.g., the yield curve becoming steeper or flatter, i.e. a non-parallel shift as opposed to a parallel shift).\nB. Incorrect because effective duration is a curve duration statistic in that it measures interest rate risk in terms of a\nparallel shift in the benchmark yield curve.\nC. Incorrect because approximate modified duration is a yield duration statistic in that it measures interest rate risk in\nterms of a change in the bond's own yield-to-maturity. It is a measure tied to an individual bond, not the benchmark\nyield curve. It also assumes a parallel shift in rates.\nCurve-Based and Empirical Fixed-Income Risk Measures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q051",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "Which of the following financial intermediaries most likely buy and sell similar \ninstruments at different prices in different markets?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Dealers",
+      "B": "Brokers",
+      "C": "Arbitrageurs"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because dealers connect a buyer who arrived at one point in time with a seller who arrived at another\npoint in time and by trading with another client on the other side of the market, not buyers and sellers in different\nmarkets.\nB. Incorrect because brokers are agents who fill orders for their clients. They do not trade with their clients. Instead,\nthey search for traders who are willing to take the other side of their clients' orders. They do not buy and sell, but\narrange trades.\nC. Correct because arbitrageurs buy and sell identical or essentially similar instruments at different prices in different\nmarkets.\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Organization and Structure",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q052",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Forward Commitment and Contingent Claim Features and Instruments",
+    "difficulty": "Medium",
+    "questionText": "An investor buys a call for $24.70 that has a strike price of $650. If the value at \nexpiration for this call is $47.60, the price of the underlying at expiration is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$602.40.",
+      "B": "$672.90.",
+      "C": "$697.60."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because $602.40 represents the value or payoff to the put buyer at expiration, which is PT = Max 0, X-\nST), where X is the exercise price and Sy is the price of the underlying at expiration. Given the information in the\nstem we get $47.60 = Max(0,$650 - S) which yields S, = $650 - $47.60 = $602.40. By contrast, the value or\npayoff to the call buyer at expiration is Cy = Max(0,5, - X). Given the information in the stem we get $47.60 =\nMax(0,S, - $650). Hence, S, = 650 + 47.60 = 697.60, not $602.40.\nB. Incorrect because $672.90 simply represents the difference between $697.60 and $24.70. By contrast, the value\nor payoff to the call buyer at expiration is Cy = Max(0,S, - X) where X is the strike price, S, is the price of the\nunderlying at expiration. Given the information in the stem we get $47.60 = Max(0,S, - $650). Hence, S, =$ 650 +\n$47.60 = $697.60, not $672.90.\nC. Correct because the value or payoff to the call buyer at expiration is Cy = Max (0,S, - X) where X is the strike\nprice, Sy is the price of the underlying at expiration. Given the information in the stem we get $47.60 = Max(0,S, -\n$650). Hence, S, =$ 650 + $47.60 = $697.60.\nForward Commitment and Contingent Claim Features and Instruments\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Forward Commitment and Contingent Claim Features and Instruments",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q053",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Pricing and Valuation of Options",
+    "difficulty": "Medium",
+    "questionText": "Prior to expiration, an at-the-money option most likely trades:",
+    "questionType": "standard",
+    "choices": {
+      "A": "below intrinsic value.",
+      "B": "at intrinsic value.",
+      "C": "above intrinsic value."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the price of an at-the-money option prior to expiration is above the option's intrinsic value, as\ndescribed in the justification for the correct answer.\nB. Incorrect because the price of an at-the-money option prior to expiration is above the option's intrinsic value, as\ndescribed in the justification for the correct answer.\nC. Correct because the value of a European call at expiration is also sometimes referred to as the exercise value or\nintrinsic value. When the underlying is precisely at the exercise price, the option is said to be at-the-money.\nAmerican options possess every characteristic of European options and one additional trait: they can be exercised\nat any time prior to expiration. Early exercise cannot be required, so the right to exercise early cannot have\nnegative value. Thus, American options cannot sell for less than European options. Therefore, for a European or\nAmerican call or a put option that is at-the-money, the relationship between value or trading price of the option and\ntime is positive, which means that the option has a value or price that exceeds the intrinsic value.\nPricing and Valuation of Options\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Pricing and Valuation of Options",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q054",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "Using the two-stage dividend discount model, the value per share of this \ncommon stock is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$28.57.",
+      "B": "$31.57.",
+      "C": "$38.70."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect. The terminal value is discounted for 3 years instead of 2 years.\nV = 1.50*(1.25)/1.12 + 1.50*(1.25)2/1.122 + 1.50*(1.25)2*(1.05)/(0.12-0.05)*(1/1.123)\n= $1.67 + $1.87 + $25.03 = $28.57\nB. Correct. Dividend per share (most recent year) = $2.50(0.6) = $1.50.\nV = 1.50*(1.25)/1.12 + 1.50*(1.25)2/1.122 + 1.50*(1.25)2*(1.05)/(0.12-0.05)*(1/1.122)\n= $1.67 + $1.87 + $28.03 = $31.57\nC. Incorrect. The terminal value is not discounted to the present.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_058_0.png ===\n\u2022\nQuestion 54 of 90\nQ. Using the two-stage dividend discount model, the value per share of this common stock is closest to:\nA. $28.57.\nB. $31.57.\nC. $38.70.\nSolution\nA. Incorrect. The terminal value is discounted for 3 years instead of 2 years.\nV = 1.50*(1.25)/1.12 + 1.50*(1.25)2/1.122 + 1.50*(1.25)2*(1.05)/(0.12-0.05)*(1/1.123)\n= $1.67 + $1.87 + $25.03 = $28.57\nB. Correct. Dividend per share (most recent year) = $2.50(0.6) = $1.50.\nV = 1.50*(1.25)/1.12 + 1.50*(1.25)2/1.122 + 1.50*(1.25)2*(1.05)/(0.12-0.05)*(1/1.122)\n= $1.67 + $1.87 + $28.03 = $31.57\nC. Incorrect. The terminal value is not discounted to the present.\nV = 1.50*(1.25)/1.12 + 1.50*(1.25)2/1.122 + 1.50*(1.25)2*(1.05)/(0.12-0.05)\n= $1.67 + $1.87 + $35.16 = $38.70\nEquity Valuation: Concepts and Basic Tools\n\u2022 calculate and interpret the intrinsic value of an equity security based on the Gordon (constant) growth dividend\ndiscount model or a two-stage dividend discount model, as appropriate",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Equity Valuation: Concepts and Basic Tools",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q055",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "The preferred stock's intrinsic value is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "\u20ac58.75.",
+      "B": "\u20ac78.33.",
+      "C": "\u20ac79.90."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the preferred stock's intrinsic value is calculated as follows:\nVo= Dol r = \u20ac4.70 / 0.08 = \u20ac58.75\nWhere: Vo = intrinsic value of non-callable, non-convertible, perpetual preferred stock;\nDo = preferred stock constant annual dividend;\nr= required rate of return on preferred shares.\nB. Incorrect because it mistakenly deducts the growth rate in earnings (g) from r in the denominator as follows:\nVo= Do' (r-g) = \u20ac4.70 / (0.08 - 0.02) = \u20ac78.33.\nC. Incorrect because it mistakenly values the preferred stock using the Gordon growth model as follows:\nVo= Dox (1 + 9) 1(r- 9) = \u20ac4.70 \u00d7 (1 + 0.02) / (0.08 - 0.02) = \u20ac79.90.\nEquity Valuation: Concepts and Basic Tools",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q056",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "You are preparing an investment policy statement for a client who manages her own successful marketing\nconsultancy. Her annual income is approximately $500,000. She describes herself as a finance novice. Most of her\nsavings are invested in bank term deposits and short-term government securities. In her responses to the standard risk\nassessment questionnaire, she strongly agrees with the statements that she \"feels more comfortable putting money in\na bank account than in the stock market.\" Also, she \"thinks of the word 'risk' as being a 'loss'\". Based on this\ninformation, your client's ability and willingness to take risk can best be described as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "low ability and high willingness.",
+      "B": "high ability and willingness.",
+      "C": "high ability and low willingness."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because her ability to take risk is high (not low), and there is low (not high) willingness to take risk.\nB. Incorrect because her ability to take risk is high, but there is low (not high) willingness to take risk.\nC. Correct. Although the client owns a successful business and has a high income, she exhibits above-average risk\naversion, indicating that her ability to take risk is high, but her willingness to take risk is low.\nBasics of Portfolio Planning and Construction\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Basics of Portfolio Planning and Construction",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q057",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield-Based Bond Duration Measures and Properties",
+    "difficulty": "Medium",
+    "questionText": "A $100,000,000 par value bond has a value of $88,500,000 and an annual modified duration of 7.75. If the yield-to-\nmaturity decreases by 100 basis points, the change in value is closest to:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "-$6,858,750.",
+      "B": "$6,858,150.",
+      "C": "$7,750,000."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because the money duration is computed as: MoneyDur = AnnModDur \u00d7 PVFull = 7.75 x $88,500,000 =\n$685,875,000 (p. 34, Equation 11). The change in the bond's value is incorrectly computed as: PVFull =\nMoneyDur \u00d7 -AYield = $685,875,000 x -0.01 = -$6,858,750. This answer ignores the negative sign before\nMoneyDur in the second equation.\nB. Correct because the money duration is computed as: MoneyDur = AnnModDur \u00d7 PVFull = 7.75 x $88,500,000 =\n$685,875,000. The change in the bond's value is computed as: PVFull = -MoneyDur \u00d7 Yield = -$685,875,000 x\n-0.01 = $6,858,750\nC. Incorrect because the money duration is computed using the par value of $100,000,000 rather than the full value of\nthe bond: MoneyDur = AnnModDur \u00d7 PVFull = 7.75 \u00d7 $100,000,000 = $775,000,000. The change in the bond's\nvalue is incorrectly computed as: APVFull = -MoneyDur \u00d7 -4Yield = -$775,000,000 x -0.01 = $7,750,000\nYield-Based Bond Duration Measures and Properties\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Yield-Based Bond Duration Measures and Properties",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q058",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "If a portfolio consists of two risky assets and the portfolio's standard deviation is \nequal to the weighted average of the assets' standard deviations, the assets' returns are:",
+    "questionType": "standard",
+    "choices": {
+      "A": "perfectly negatively correlated.",
+      "B": "uncorrelated.",
+      "C": "perfectly positively correlated."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because when two assets in a portfolio are perfectly negatively correlated or P12 = -1, the portfolio's\nstandard deviation is:\np=Vc1021+02022-2010020102\nwhich is less than the weighted average of the securities' standard deviations.\nB. Incorrect because when two assets in a portfolio are uncorrelated or, P12 = 0 the portfolio's standard deviation is:\nOp = V c1021 + 002022 which is less than the weighted average of the securities' standard deviations.\nC. Correct because portfolio risk is unaffected when the two assets are perfectly correlated or P12 = +1, the portfolio\nstandard deviation is:\np=Vc101+0202+201020102\nIn other words, the portfolio's standard deviation is simply a weighted average of the standard deviations of the two\nassets and as such a portfolio's risk is unchanged with the addition of assets with the same risk parameters.\nPortfolio Risk and Return: Part I\n\u2022 describe the effect on a portfolio's risk of investing in assets that are less than perfectly correlated",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Risk and Return: Part I",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q059",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Introduction to Digital Assets",
+    "difficulty": "Medium",
+    "questionText": "Cryptocurrencies can be issued by:",
+    "questionType": "standard",
+    "choices": {
+      "A": "individuals only.",
+      "B": "corporations and organisations only.",
+      "C": "individuals, corporations and organisations."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because cryptocurrencies are not only issued by individuals but also by corporations and organizations.\nWhile there were around 70 cryptocurrencies recorded in 2013, by early 2022, there were close to 10,000 different\ncryptocurrencies issued by corporations, organizations, and in many cases, individuals.\nB. Incorrect because cryptocurrencies are not only issued by corporations and organizations but also by individuals.\nWhile there were around 70 cryptocurrencies recorded in 2013, by early 2022, there were close to 10,000 different\ncryptocurrencies issued by corporations, organizations, and in many cases, individuals.\nC. Correct because while there were around 70 cryptocurrencies recorded in 2013, by early 2022, there were close to\n10,000 different cryptocurrencies issued by corporations, organizations, and in many cases, individuals.\nIntroduction to Digital Assets\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Introduction to Digital Assets",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q060",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield-Based Bond Convexity and Portfolio Properties",
+    "difficulty": "Medium",
+    "questionText": "If the bond currently trades at a price of 96.63 with a yield-to-maturity of 5.0%, \nthe approximate convexity is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-4.851.",
+      "B": "-0.039.",
+      "C": "-0.019."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because approximate convexity is computed as: [PV_) + (PV+) - (2x PV)/[AYield)x (PV )I= [96.44 +\n96.79 - (2 \u00d7 96.63)|[(0.008)2 \u00d7 96.63] = -4.8510 = -4.851.\nB. Incorrect because approximate convexity is computed as: [(PV_) + (PV+) - (2 x PV )/[(AYield)x (PVo)]. This\nanswer fails to square the change in yield in the denominator: [96.44 + 96.79 - (2 \u00d7 96.63)]/[0.008 x 96.63] = -\n0.0388=-0.039.\nC. Incorrect because approximate convexity is computed as: [(PV_) + (PV+) - (2 x PV)/[(AYield)2 x (PVo)]. This\nanswer multiplies the change in yield in the denominator by 2 rather than squaring it: [96.44 + 96.79 - (2 x\n96.63)]/[(2 \u00d7 0.008) \u00d7 96.63] = -0.0194 = -0.019.\nYield-Based Bond Convexity and Portfolio Properties\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Yield-Based Bond Convexity and Portfolio Properties",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q061",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements best describes the relationship between the \nnet costs of carry and the forward price?",
+    "questionType": "standard",
+    "choices": {
+      "A": "If the costs of carry exceed the benefits, the forward price would be lower",
+      "B": "If the costs of carry exceed the benefits, the forward price would be higher",
+      "C": "If the benefits exceed the costs of carry, the forward price would be higher"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because if the costs exceed the benefits, the forward price would be higher because the forward contract\navoids the costs at the expense of the lesser benefits.\nB. Correct because if the costs exceed the benefits, the forward price would be higher because the forward contract\navoids the costs at the expense of the lesser benefits.\nC. Incorrect because the formula adjusts the forward price downward when benefits exceed costs of carry. So the\nforward price would be lower, not higher, when the present value of benefits exceeds the present value of costs.\nArbitrage, Replication, and the Cost of Carry in Pricing Derivatives\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q062",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Performance and Returns",
+    "difficulty": "Hard",
+    "questionText": "The annual management fee is based on the year-end valuation, and the incentive \nfee is calculated net of the management fee. If the fund return before fees is 10% at \nyear end, the total annual fee earned by the fund manager is closest to:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "$3.2 million.",
+      "B": "$3.6 million.",
+      "C": "$3.8 million."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the hurdle rate is a minimum rate of return, typically 8%, that the GP must exceed in order to\nearn the performance fee. GPs typically receive 20% of the total profit of the private equity fund net of any hard\nhurdle rate, in which case the GP earns fees on annual returns in excess of the hurdle rate, or net of the soft hurdle\nrate, in which case the fee is calculated on the entire annual gross return as long as the set hurdle is exceeded.\nManagement fee = $110 million \u00d7 2% = $2.2 million.\nAnnual return is 10%; and the hard hurdle rate is 3%. Thus the incentive fee is paid on a 7% return: 7% \u00d7 $100\nmillion = $7 million\nThus the incentive fee = ($7 million - $.2.2 million management fee) \u00d7 20% = $0.96 million\nTherefore, total fees = management fee + incentive fee = $2.2 million + $0.96 million = $3.16 million, rounded to\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_067_0.png ===\n\u2022\nQuestion 62 of 90\nA. Correct because the hurdle rate is a minimum rate of return, typically 8%, that the GP must exceed in order to\nearn the performance fee. GPs typically receive 20% of the total profit of the private equity fund net of any hard\nhurdle rate, in which case the GP earns fees on annual returns in excess of the hurdle rate, or net of the soft hurdle\nrate, in which case the fee is calculated on the entire annual gross return as long as the set hurdle is exceeded.\nManagement fee = $110 million \u00d7 2% = $2.2 million.\nAnnual return is 10%; and the hard hurdle rate is 3%. Thus the incentive fee is paid on a 7% return: 7% \u00d7 $100\nmillion = $7 million\nThus the incentive fee = ($7 million - $.2.2 million management fee) \u00d7 20% = $0.96 million\nTherefore, total fees = management fee + incentive fee = $2.2 million + $0.96 million = $3.16 million, rounded to\n$3.2 million.\nB. Incorrect because the incentive fee is calculated gross of management fee.\nAnnual return is 10%; and the hard hurdle rate is 3%. Thus the incentive fee is paid on a 7% return: 7% \u00d7 $100\nmillion = $7 million.\nThe incentive fee\n$7 million \u00d7 20% = $1.4 million.\nTherefore, total fees\nmanagement fee + incentive fee = $2.2 million + $1.4 million = $3.6 million.\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_068_0.png ===\n\u2022\nQuestion 62 of 90\nB. Incorrect because the incentive fee is calculated gross of management fee.\nAnnual return is 10%; and the hard hurdle rate is 3%. Thus the incentive fee is paid on a 7% return: 7% \u00d7 $100\nmillion = $7 million.\nThe incentive fee\n$7 million \u00d7 20% = $1.4 million.\nTherefore, total fees\n#\nmanagement fee + incentive fee = $2.2 million + $1.4 million = $3.6 million.\nC. Incorrect because a soft hurdle rate is used instead of a hard hurdle rate.\nManagement fee = $110 million \u00d7 2% = $2.2 million.\nAs the hurdle rate was exceeded, the incentive fee = ($10 million - $2.2 million) \u00d7 20% = $1.56 million.\nTherefore, total fees = management fee + incentive fee # $2.2 million + $1.56 million = $3.76 million, rounded to\n$3.8 million.\nAlternative Investment Performance and Returns\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Alternative Investment Performance and Returns",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q063",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Easy",
+    "questionText": "Short sellers most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "sell securities they own.",
+      "B": "borrow securities from security lenders.",
+      "C": "cannot lose more than their initial investment."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because if you sell a stock you own, you no longer have a position in that stock. Therefore only a\nborrowed stock can be short sold. Short sellers create short positions in contracts by selling contracts that they do\nnot own.\nB. Correct because short sellers create short positions in securities by borrowing securities from security lenders\nwho are long holders. The short sellers then sell the borrowed securities to other traders.\nC. Incorrect because the potential gains on a short position are limited to no more than 100 percent whereas the\npotential losses are unbounded. The unbounded potential losses on short positions make short positions very risky\nin volatile instruments.\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q064",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Easy",
+    "questionText": "In the priority of claims, the class of corporate debt that has the lowest priority of \npayments in the event of default is most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "second lien debt.",
+      "B": "subordinated debt.",
+      "C": "junior subordinated debt."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because within secured debt, there is first mortgage and first lien debt, which are the highest ranked debt\nin terms of priority of repayment there can also be second lien, or even third lien, secured debt, which as the name\nimplies, has a secured interest in the pledged assets. As secured debt ranks higher than unsecured debt, second\nlien debt is not the lowest priority payment in the priority of claims.\nB. Incorrect because other lower-ranked debt includes subordinated debt and junior subordinated debt. Among the\nvarious creditor classes, these obligations have among the lowest priority of claims and frequently have little or no\nrecovery in the event of default. Junior subordinated debt sits below subordinated debt in the priority of claims and\nthus subordinated debt is not the lowest priority payment in the event of default.\nC. Correct because other lower-ranked debt includes subordinated debt and junior subordinated debt. Among the\nvarious creditor classes, these obligations have among the lowest priority of claims and frequently have little or no\nrecovery in the event of default. Junior subordinated debt sits below subordinated debt in the priority of claims.\nCredit Analysis for Corporate Issuers\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q065",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is an exclusive feature of private equity funds as \nopposed to hedge funds?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Hurdle rates",
+      "B": "Performance fees",
+      "C": "Management fees based on committed capital"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the partnership agreement usually specifies that the performance fee is earned only after the\nfund achieves a return known as a hurdle rate. The hurdle rate is a minimum rate of return. Hurdle rates are less\ncommon for hedge funds but do appear from time to time.\nB. Incorrect because on top of the management fee, a performance fee (also referred to as an incentive fee or carried\ninterest) is applied based on excess returns. The partnership agreement usually specifies that the performance fee\nis earned only after the fund achieves a return known as a hurdle rate. The hurdle rate is a minimum rate of return.\nHurdle rates are less common for hedge funds but do appear from time to time. As for hedge fund managers, they\ngenerally accrue an incentive fee on their quarterly performance, but they typically crystalize (realize) their\nincentive fee once annually.\nC. Correct because the management fee is typically based on committed capital, not invested capital; the committed-\ncapital basis for management fees is an important distinction from hedge funds, whose management fees are\nbased on assets under management (AUM).\nAlternative Investment Features, Methods, and Structures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q066",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "The CAPM states that two assets with the same expected return will have the \nsame:",
+    "questionType": "standard",
+    "choices": {
+      "A": "standard deviation.",
+      "B": "correlation of returns with the market.",
+      "C": "covariance of returns with the market."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the CAPM asserts that the expected returns of assets vary only by their systematic risk as\nmeasured by beta. However, as beta captures an asset's systematic risk and ignores nonsystematic risk, the\nassets' total risk (measured by their standard deviations) may differ even though their betas are equal.\nB. Incorrect because B; = Pi,m\u00b0j / Om. As beta captures an asset's systematic risk and ignores nonsystematic risk,\nthe assets' total risk (measured by their standard deviations) may differ even though their betas and expected\nreturns are equal. When o; is different for each asset, Pi,m will have to be different for each asset if the betas are\nequal.\nC. Correct because the CAPM asserts that the expected returns of assets vary only by their systematic risk as\nmeasured by beta. Two assets with the same beta will have the same expected return irrespective of the nature of\nthose assets. The covariance of an asset with the market is defined as Biom?. Therefore, assets with the same\nexpected return and thus the same beta will have the same covariance of returns with the market.\nPortfolio Risk and Return: Part I|\n\u2022 explain the capital asset pricing model (CAPM), including its assumptions, and the security market line (SML)",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q067",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements is most accurate?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The general partner theoretically has limited liability.",
+      "B": "Co-investment rights allow the limited partner to make additional direct investments in portfolio companies.",
+      "C": "The side letter is a legal document that outlines the rules of the partnership between the general partners and all\nlimited partners."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because in the world of alternative investments, partnership structures are common. In limited\npartnerships, the fund manager is the general partner (G) and investors are the limited partners (LPs). LPs,\nwho are generally accredited investors (owing to legal restrictions on the fund), are expected to understand and be\nable to assume the risks associated with the investments, which are less regulated than offerings to the general\npublic. The GP runs the business and theoretically bears unlimited liability for anything that goes wrong.\nB. Correct because LPs play passive roles and are not involved with the management of the fund (although co-\ninvestment rights allow for the LPs to make additional direct investments in the portfolio companies); the\noperations and decisions of the fund are controlled solely by the GP.\nC. Incorrect because the partnership between the GP and LPs is governed by a limited partnership agreement\n(LPA), a legal document that outlines the rules of the partnership and establishes the framework that ultimately\nguides the fund's operations throughout its life. In addition to LPAs, side letters may also be negotiated. Side\nletters are side agreements created between the GP and a certain number of LPs that exist outside the LPA.\nAlternative Investment Features, Methods, and Structures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q068",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Cash Flows and Types",
+    "difficulty": "Medium",
+    "questionText": "A bond that allows the issuer to pay interest in the form of additional amounts of \nthe existing bond issue rather than a cash payment best describes a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "step-up coupon bond.",
+      "B": "deferred coupon bond.",
+      "C": "payment-in-kind coupon bond."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the coupon of a step-up coupon bond, which may be fixed or floating, increases by specified\nmargins at specified dates. It does not allow the issuer to pay interest in the form of additional amounts of the bond\nissue in lieu of a cash payment.\nB. Incorrect because a deferred coupon bond, sometimes called a split coupon bond, pays no coupons for its first\nfew years but then pays a higher coupon than it otherwise normally would for the remainder of its life. It does not\nallow the issuer to pay interest in the form of additional amounts of the bond issue in lieu of a cash payment.\nC. Correct because a payment-in-kind (PIK) coupon bond typically allows the issuer to pay interest in the form of\nadditional amounts of the bond issue rather than as a cash payment.\nFixed-Income Cash Flows and Types\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Fixed-Income Cash Flows and Types",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q069",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "A mutual fund that does not have a sales charge to purchase or redeem shares in \nthe fund is best described as a(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "exchange-traded fund.",
+      "B": "open-end fund.",
+      "C": "no-load fund."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because an exchange-traded fund is not classed as a mutual fund. Exchange-traded funds (ETFs) are\ninvestment funds that trade on exchanges (similar to individual stocks) and are generally structured as open-end\nfunds. While ETFs are structured similarly to open-end mutual funds, some key differences exist between the two\nproducts.\nB. Incorrect because the decision on a fund's load (the charge for purchasing or redeeming shares) is separate from\nthe decision on whether it is an open-end or closed-end fund. The fund can be set up as an open-end fund or a\nclosed-end fund. If it is an open-end fund, it will accept new investment money and issue additional shares at a\nvalue equal to the net asset value of the fund at the time of investment. An open-end fund can be either a load or a\nno-load fund.\nC. Correct because, in addition to open-end or closed-end funds, mutual funds can be classified as load or no-load\nfunds. The primary difference between the two is whether the investor pays a sales charge (a 'load') to purchase,\nhold, or redeem shares in the fund. In the case of the no-load fund, there is no fee for investing in the fund or for\nredemption but there is an annual fee based on a percentage of the fund's net asset value.\nPortfolio Management: An Overview\ndonoriha mutual firda sed domnaeo tham dlh dlhd ppdladiuoatmant neodnto",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q070",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Hard",
+    "questionText": "An investor buys a stock on margin, posting 60% of the initial $63.00 per share \nprice as equity. All else being equal, if the investor receives a margin call at $33.60 \nper share, the maintenance margin on this trade is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "12.5%.",
+      "B": "25.0%.",
+      "C": "40.0%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because it calculates the margin requirement as the initial equity per share minus the margin call price\ndivided by the margin call price: (0.6 \u00d7 $63 - $33.60) / 33.60 = $37.80 - $33.60 / $33.60 = $4.20 / $33.60 = 0.125,\nwhich is closest to 12.5%.\nB. Correct because the maintenance margin = equity/share / price/share = (initial margin % x initial stock price +\nmargin call price - initial price) / margin call price (Example 20, p. 243). In this case: (0.6 \u00d7 $63 + $33.60 - $63) /\n$33.60 = ($37.8 + $33.60 - $63) / $33.60 = = $8.40 / $33.60 = 0.2500, which is closest to 25%.\nC. Incorrect because it calculates the margin requirement as 1 - initial equity = 1 - 0.6 = 0.4, which is 40%.\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q071",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "Redemption regimes are a feature of:",
+    "questionType": "standard",
+    "choices": {
+      "A": "covered bonds.",
+      "B": "auto loan-backed securities.",
+      "C": "commercial mortgage-backed securities."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because covered bonds are similar to ABS, but they differ because of their dual recourse nature, strict\neligibility criteria, dynamic cover pool, and redemption regimes in the event of sponsor default. Redemption\nregimes exist to align the covered bond's cash flows as closely as possible with the original maturity schedule in\nthe event of default of a covered bond's financial sponsor.\nB. Incorrect because redemption regimes is not a feature of auto loan asset backed securities. In the case of ABS,\nthe financial institution that originates loans transfers securitized assets to a bankruptcy-remote special legal entity,\nbut the pool of underlying assets in a covered bond (or \"cover pool\") remains on the financial institution's balance\nsheet, against which covered bondholders retain a top-priority claim. Covered bonds are similar to ABS, but they\ndiffer because of their dual recourse nature, strict eligibility criteria, dynamic cover pool, and redemption regimes in\nthe event of sponsor default.\nC. Incorrect because redemption regimes is not a feature of commercial mortgage-backed securities. In the case of\nABS, the financial institution that originates loans transfers securitized assets to a bankruptcy-remote special legal\nentity, but the pool of underlying assets in a covered bond (or \"cover pool\") remains on the financial institution's\nbalance sheet, against which covered bondholders retain a top-priority claim. Covered bonds are similar to ABS,\nbut they differ because of their dual recourse nature, strict eligibility criteria, dynamic cover pool, and redemption\nregimes in the event of sponsor default.",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q072",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "CFA Mock Exam 2 Session 2",
+    "difficulty": "Medium",
+    "questionText": "At expiration, if the price of the stock is $100, the investor's profit from selling \nthe put is:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-$0.50.",
+      "B": "$4.50.",
+      "C": "$9.50."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because = -Max (0,X - ST) + Po (profit to the put seller), where Sis the price of the underlying at\nexpiration, X is the strike price and pois the option premium. Therefore, the correct calculation yields: -$0.5 = -\nMax(0,$105 - $100) + $4.5.\nB. Incorrect because the profit for the put seller is not equal to Po, the option premium earned, or $4.5, since the put\noption expires in the money. Instead, the correct formula is M = -Max (0,X - S7) + Po (profit to the put seller), where\nSy is the price of the underlying at expiration, X is the strike price and Po is the option premium. Therefore, the\ncorrect calculation yields: -$0.5 = -Max(0,$105 - $100) + $4.5.\nC. Incorrect because the profit for the put seller (\u041f) is not equal to Max (0,X - S) + Po, where STis the price of the\nunderlying at expiration, X is the strike price and po is the option premium. Therefore, the incorrect calculation\nyields: $9.5 = Max(0,$105 - $100) + $4.5. Instead, the correct formula is = -Max -Max(0,X - ST) + Po (profit to the put\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_079_0.png ===\n\u2022\nQuestion 72 of 90\nAn investor collects the following information about a put option:\nStock price at initiation\nStrike price\nOption premium\n$110\n$105\n$4.50\nQ. At expiration, if the price of the stock is $100, the investor's profit from selling the put is:\nA. -$0.50.\nB. $4.50. (\nC. $9.50.\nSolution\nA. Correct because = -Max (0,X - S,) + Po (profit to the put seller), where S, is the price of the underlying at\nexpiration, X is the strike price and Pois the option premium. Therefore, the correct calculation yields: -$0.5 = -\nMax(0,$105 - $100) + $4.5.\nB. Incorrect because the profit for the put seller is not equal to Po, the option premium earned, or $4.5, since the put\noption expires in the money. Instead, the correct formula is = -Max -Max(0,X - S,) + Po (profit to the put seller), where\nS, is the price of the underlying at expiration, Xis the strike price and Po is the option premium. Therefore, the\ncorrect calculation yields: -$0.5 = -Max(0,$105 - $100) + $4.5.\nC. Incorrect because the profit for the put seller (\u041f) is not equal to Max (0, - S) + Po, where STis the price of the\nunderlying at expiration, X is the strike price and Po is the option premium. Therefore, the incorrect calculation\nyields: $9.5 = Max(0,$105 - $100) + $4.5. Instead, the correct formula is I = \u2014Max (0,X - ST) + Po (profit to the put\nseller) which yields: -$0.5 = -\u041c\u0430x(0,$105 - $100) + $4.5.\nForward Commitment and Contingent Claim Features and Instruments\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "CFA Mock Exam 2 Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q073",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Performance and Returns",
+    "difficulty": "Easy",
+    "questionText": "Which of the following features of an established hedge fund is most likely \ndesigned to allow orderly liquidation of positions to meet redemptions?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Notice period",
+      "B": "Lockup period",
+      "C": "Redemption fee"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because notice periods provide an opportunity for the hedge fund manager to liquidate a position in an\norderly fashion without magnifying the losses.\nB. Incorrect because lockup periods-time periods when investors cannot withdraw their capital-provide the hedge\nfund manager the required time to implement and potentially realize a strategy's expected results. The hedge fund\nis already experiencing redemptions and thus, although a lockup period may help at the margin by delaying some\nredemptions that would otherwise need to be funded, a notice period for redemptions is more likely to assist the\nhedge fund manager to liquidate positions in an orderly manner.\nC. Incorrect because funds sometimes charge redemption fees (typically payable to the remaining investors) to\ndiscourage redemption and to offset the transaction costs for remaining investors. The hedge fund is already\nexperiencing redemptions and thus, although a redemption fee may help at the margin by offsetting costs, a notice\nperiod for redemptions is more likely to assist the hedge fund manager to liquidate positions in an orderly manner.\nAlternative Investment Performance and Returns\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Alternative Investment Performance and Returns",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q074",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Fixed-Income Markets for Corporate Issuers",
+    "difficulty": "Medium",
+    "questionText": "Which of the following statements is most accurate? US commercial paper \ntypically:",
+    "questionType": "standard",
+    "choices": {
+      "A": "requires the issuer to pledge collateral.",
+      "B": "requires the issuer to have a backup line of credit.",
+      "C": "has a maturity ranging from a few days up to two years."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because commercial paper is a short-term, unsecured promissory note issued in the public market or via\na private placement that represents a debt obligation of the issuer. Being unsecured, the issuer is not required to\npledge collateral.\nB. Correct because credit rating agencies often require that commercial paper issuers secure a backup line of credit\nfrom banks.\nC. Incorrect because maturities for US commercial paper typically range from a few days up to 270 days.\nFixed-Income Markets for Corporate Issuers\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Fixed-Income Markets for Corporate Issuers",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q075",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Valuing a derivative using a one-period binomial model",
+    "difficulty": "Medium",
+    "questionText": "The binomial option pricing model always:",
+    "questionType": "standard",
+    "choices": {
+      "A": "requires knowledge of the magnitude of possible up and down moves.",
+      "B": "requires knowledge of the actual probabilities of possible up and down moves.",
+      "C": "enables the construction of a risk-free hedge consisting of one unit of each of the option and the underlying."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the binomial model requires knowledge of what the upside case is (represented by S,*) and\nwhat the downside case is (as represented by S, ). We cannot arbitrarily set these values at just anything. We will\nbe required to know the values of St and Sy.\nB. Incorrect because the actual probabilities of the up and down moves do not matter.\nC. Incorrect because, while the binomial model does enable the construction of a risk-free hedge consisting of the\noption and the underlying, the appropriate ratio needs to be calculated. One needs to derive the number of units of\nthe underlying that will perfectly hedge one unit of the short call, and one unit of each is not the appropriate\nbalance.\nValuing a derivative using a one-period binomial model\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Valuing a derivative using a one-period binomial model",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q076",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Interest Rate Risk and Return",
+    "difficulty": "Medium",
+    "questionText": "A buy-and-hold investor purchases a fixed-rate bond at issuance and holds it \nuntil maturity. With respect to interest rate risk, this investor is exposed to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "market price risk only.",
+      "B": "coupon reinvestment risk only.",
+      "C": "both market price risk and coupon reinvestment risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because market price risk matters more when the investor has a short-term horizon relative to the time-\nto-maturity. For example, an investor who sells the bond before the first coupon is received has only market price\nrisk.\nB. Correct because coupon reinvestment risk matters more when the investor has a long-term horizon relative to the\ntime-to-maturity of the bond. For instance, a buy-and-hold investor only has coupon reinvestment risk.\nC. Incorrect because coupon reinvestment risk matters more when the investor has a long-term horizon relative to the\ntime-to-maturity of the bond. For instance, a buy-and-hold investor only has coupon reinvestment risk.\nInterest Rate Risk and Return\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Interest Rate Risk and Return",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q077",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "If 1,000 shares of stock purchased at $30 per share on 75% margin are later sold at $26 per share, the return on\nequity is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-17.8%.",
+      "B": "-13.3%.",
+      "C": "-10.0%."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because it has correctly applied margin requirement and calculated the effect of leverage on the return\ncalculation, accordingly:\nCost of purchase = Shares purchased \u00d7 Purchase price = 1,000 x $30 = $30,000\nInitial investment = Equity invested = Cost of purchase \u00d7 Margin requirement\n= $30,000 \u00d7 75% = $22,500\nProceeds from sale = Shares sold x Sales price = 1,000 x $26 = $26,000\nLoss on the position = Proceeds from Sale - Cost of purchase\n= $26,000 - $30,000 = -$4,000\nReturn on investment = Loss on the position / Initial investment\n= -$4,000 / $22,500 = 0.1777... ~ 17.78%.\nAlternatively, it can also be calculated as Return on investment = Loss on the position / Cost of purchase / Margin\nrequirement = (-$4,000 / $30,000) / 75% = -0.1777... ~ -17.78%\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_085_0.png ===\nQuestion 77 of 90\nProceeds from sale = Shares sold \u00d7 Sales price = 1,000 x $26 = $26,000\nLoss on the position = Proceeds from Sale - Cost of purchase\n= $26,000 - $30,000 = -$4,000\nReturn on investment = Loss on the position / Initial investment\n= -$4,000 / $22,500 = 0.1777... = 17.78%.\nAlternatively, it can also be calculated as Return on investment = Loss on the position / Cost of purchase / Margin\nrequirement = (-$4,000 / $30,000) / 75% = -0.1777... = -17.78%\nB. Incorrect because it has omitted the margin requirement and the effect of leverage on the return calculation,\nconsequently:\nCost of purchase = Shares purchased \u00d7 Purchase price = 1,000 x $30 = $30,000\nInitial investment = Cost of purchase = $30,000\nProceeds from sale = Shares sold x Sales price = 1,000 x $26 = $26,000\nLoss on the position = Proceeds from Sale - Cost of purchase\n= $26,000 - $30,000 = -$4,000\nReturn on investment = Loss on the position / Initial investment\n= -$4,000 / $30,000 = -0.1333... z-13.33%\nC. Incorrect because it has incorrectly applied margin requirement and miscalculated the effect of leverage on the\nreturn calculation, consequently:\n/var/folders/_w/x02yyrfj3n53n9tmh6p5zn_80000gn/T/tmpm9sws9ta/page_086_0.png ===\n\u2022\nQuestion 77 of 90\nLoss on the position = Proceeds from Sale - Cost of purchase\n= $26,000 - $30,000 = -$4,000\nReturn on investment = Loss on the position / Initial investment\n= -$4,000 / $30,000 = -0.1333... = -13.33%\nC. Incorrect because it has incorrectly applied margin requirement and miscalculated the effect of leverage on the\nreturn calculation, consequently:\nCost of purchase = Shares purchased \u00d7 Purchase price = 1,000 x $30 = $30,000\nInitial investment = Equity invested = Cost of purchase / Margin requirement\n= $30,000 / 75% = $40,000\nProceeds from sale = Shares sold x Sales price = 1,000 x $26 = $26,000\nLoss on the position = Proceeds from Sale - Cost of purchase\n= $26,000 - $30,000 = -$4,000\nReturn on investment = Loss on the position / Initial investment\n= -$4,000 / $40,000 = 0.1 = 10.00%.\nAlternatively, it can also be calculated as Return on investment = Loss on the position / Cost of purchase \u00d7 Margin\nrequirement = -$4,000 / $30,000 \u00d7 75% = -10.00%\nMarket Organization and Structure\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Market Organization and Structure",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q078",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Introduction to Risk Management",
+    "difficulty": "Medium",
+    "questionText": "Which of the following risk metrics reflects the risk of changes in an option's \ndelta?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Rho",
+      "B": "Vega",
+      "C": "Gamma"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because rho measures the change in the option price for a change in interest rates, not another risk\nmetric. Derivatives are also sensitive to changes in interest rates, which are reflected in a measure called rho.\nB. Incorrect because vega measures the change in the option price for a change in volatility, not another risk metric.\nSome derivatives, such as options, are also sensitive to changes in the volatility of the underlying. This risk is\ncaptured by a concept called vega, which is a first-order measure of the change in the derivative price for a\nchange in the volatility of the underlying.\nC. Correct because the sensitivity of the derivative price to a small change in the value of the underlying asset is\ncalled the delta. It is perhaps the most important measure of derivatives risk. Yet delta is limited to capturing only\nsmall changes in the value of the underlying. Large changes are captured by the concept of gamma. Whereas\ndelta is a first-order risk, gamma is considered a second-order risk because it reflects the risk of changes in delta.\nIntroduction to Risk Management\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Introduction to Risk Management",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q079",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Bond Valuation: Prices and Yields",
+    "difficulty": "Hard",
+    "questionText": "An investor purchases a 5% coupon bond maturing in 15 years for par value. \nImmediately after purchase, the yield required by the market increases. The investor \nwould then most likely have to sell the bond at:",
+    "questionType": "standard",
+    "choices": {
+      "A": "par.",
+      "B": "a discount.",
+      "C": "a premium."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because the yield is now greater than the coupon.\nB. Correct because the bond would sell below par or at a discount if the yield required by the market rises above the\ncoupon rate. Because the bond initially was purchased at par, the coupon rate equals the yield required by the\nmarket. Subsequently, if yields rise above the coupon, the bond's market price would fall below par.\nC. Incorrect because the yield is now greater than the coupon.\nFixed-Income Bond Valuation: Prices and Yields\n\u2022 identify the relationships among a bond's price, coupon rate, maturity, and yield-to-maturity\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Fixed-Income Bond Valuation: Prices and Yields",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q080",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "The Markowitz efficient frontier is best described as the part of the \nminimum-variance frontier of risky assets that plots:",
+    "questionType": "standard",
+    "choices": {
+      "A": "to the right of the risk-free asset.",
+      "B": "above the global minimum-variance portfolio.",
+      "C": "above and to the right of the optimal risky portfolio."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because the minimum-variance frontier gives us portfolios with the minimum variance for a given return.\nThe curve that lies above and to the right of the global minimum-variance portfolio (and not the risk-free asset) is\nreferred to as the Markowitz efficient frontier because it contains all portfolios of risky assets that rational, risk-\naverse investors will choose. In fact, all portfolios of the minimum-variance frontier lie to the right of the risk-free\nasset.\nB. Correct because the minimum-variance frontier gives us portfolios with the minimum variance for a given return.\nThe curve that lies above and to the right of the global minimum-variance portfolio is referred to as the Markowitz\nefficient frontier because it contains all portfolios of risky assets that rational, risk-averse investors will choose.\nC. Incorrect because the minimum-variance frontier gives us portfolios with the minimum variance for a given return.\nThe curve that lies above and to the right of the global minimum-variance portfolio [and not the optimal risky\nportfolio] is referred to as the Markowitz efficient frontier because it contains all portfolios of risky assets that\nrational, risk-averse investors will choose. The optimal risky portfolio is at the tangent of the capital allocation line\nand the efficient frontier of risky assets, and thus is not the same as the global minimum-variance portfolio.\nPortfolio Risk and Return: Part I\n\u2022 describe and interpret the minimum-variance and efficient frontiers of risky assets and the global minimum-variance\nportfolio",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Portfolio Risk and Return: Part I",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q081",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+    "difficulty": "Medium",
+    "questionText": "In a declining interest rate environment, an investor would find it most difficult \nto estimate future cash flows for which of the following bonds with similar maturities?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Putable bond",
+      "B": "Floating-rate bond with a floor",
+      "C": "Mortgage pass-through security"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because if interest rates decline, a putable bond will increase in value to a level above the put price and\nthe bondholder will not put the bond to the issuer (long the option).\nB. Incorrect because even though coupon payments will decline as interest rates decline, the floor sets a minimum\n(and constant) level of payments when rates decline to and below the floor level. In this sense, forecasting cash\nflows is less difficult than for the pass-through security.\nC. Correct because when interest rates decline, borrowers will accelerate their prepayments. Compared to the floater\nwith a floor, the mortgage pass-through has no restriction on the dollar amount of the prepayments. Prepayments\nare modeled to a benchmark but actual experience may be greater or less than forecast.\nMortgage-Backed Security (MBS) Instrument and Market Features\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Mortgage-Backed Security (MBS) Instrument and Market Features",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q082",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "In the investment policy statement of a pension fund, a countrywide limit on the \nproportion of high-risk assets that can be held in long-term pension portfolios is most \nlikely a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "liquidity constraint.",
+      "B": "time horizon constraint.",
+      "C": "legal and regulatory constraint."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nA. Incorrect because the countrywide constraint for pension funds that limits the proportion of high-risk assets in the\nportfolio is a regulatory constraint. The fact that the constraint is formulated as a limit to invest in high-risk assets\ndoes not indicate it is a liquidity constraint. Liquidity constraints state what the likely requirements are to withdraw\nfunds from the portfolio.\nB. Incorrect because the countrywide constraint for pension funds that limits the proportion of high-risk assets in the\nportfolio is a regulatory constraint. The constraint does not change the broad investment time horizon of the\npension fund and is therefore not a time horizon constraint. Time horizon constraints state the time horizon over\nwhich the investor is investing.\nC. Correct because the IPS should state any legal and regulatory restrictions that constrain how the portfolio is\ninvested. In some countries, such institutional investors as pension funds are subject to restrictions on the\ncomposition of the portfolio. For example, there may be a limit on the proportion of equities or other risky assets in\nthe portfolio, or on the proportion of the portfolio that may be invested overseas.\nBasics of Portfolio Planning and Construction\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Basics of Portfolio Planning and Construction",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q083",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "CFA Level I - Session 2",
+    "difficulty": "Medium",
+    "questionText": "The management and incentive fees are calculated independently. If the hedge \nfund generates a gross return of 25%, the assets under management after fees at the \nend of the period are closest to:",
+    "questionType": "calculation",
+    "choices": {
+      "A": "$94.0 million.",
+      "B": "$94.4 million.",
+      "C": "$97.6 million."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because management fee = $80 million \u00d7 (1 + 25%) \u00d7 2% = $2 million;\nIncentive fee = ($80 million \u00d7 25%) \u00d7 20% = $4 million;\nAssets under management (AUM), net of fees = ($80 million \u00d7 (1 + 25%) - $2 million - $4 million) = $94.0 million.\nB. Incorrect because incentive fees are considered to be calculated net of management fees.\nManagement fee = $80 million \u00d7 (1 + 25%) \u00d7 2% = $2 million;\nIncentive fee # (($80 million \u00d7 25%) - $2 million) \u00d7 20% = $3.6 million;\nAssets under management (AUM), net of fees \u2021 ($80 million \u00d7 (1 + 25%) - $2 million - $3.6 million) = $94.4\nmillion.\nC. Incorrect because it is the result of multiplying the total fees plus 1 with the initial investment: Assets under\nmanagement (AUM), net of fees # $80 million \u00d7 (1 + 20% + 2%) = $97.6 million.\nAlternative Investment Performance and Returns",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "CFA Level I - Session 2",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q084",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "difficulty": "Medium",
+    "questionText": "An analyst calculates the duration of a portfolio containing only fixed-rate \nbonds, callable bonds, and asset-backed securities. Which duration measure is the \nmost appropriate to use?",
+    "questionType": "calculation",
+    "choices": {
+      "A": "Macaulay duration",
+      "B": "Effective duration",
+      "C": "Modified duration"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because Macaulay duration is not suitable for instruments with uncertain future cash flows like callable\nbonds, since in brief, a callable bond does not have a well-defined internal rate of return (yield-to-maturity).\nTherefore, yield duration statistics, such as modified and Macaulay durations, do not apply; effective duration is\nthe appropriate duration measure.\nB. Correct because effective duration is suitable for instruments with uncertain future cash flows like callable bonds,\nsince in brief, a callable bond does not have a well-defined internal rate of return (yield-to-maturity). Therefore,\nyield duration statistics, such as modified and Macaulay durations, do not apply; effective duration is the\nappropriate duration measure.\nC. Incorrect because modified duration is not suitable for instruments with uncertain future cash flows like callable\nbonds, since in brief, a callable bond does not have a well-defined internal rate of return (yield-to-maturity).\nTherefore, yield duration statistics, such as modified and Macaulay durations, do not apply; effective duration is\nthe appropriate duration measure.\nCurve-Based and Empirical Fixed-Income Risk Measures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Portfolio Construction",
+      "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q085",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features, Methods, and Structures",
+    "difficulty": "Easy",
+    "questionText": "A key motivation for adding alternative investments to a portfolio is most likely \nthe:",
+    "questionType": "standard",
+    "choices": {
+      "A": "potential for diversification.",
+      "B": "ease of selecting portfolio managers.",
+      "C": "high correlation with traditional investments."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because alternative investments offer broader diversification (because of their lower correlation with\ntraditional asset classes), opportunities for enhanced returns (by increasing the portfolio's risk-return profile), and\npotentially increased income through higher yields (particularly compared with traditional investments in low-\ninterest rate periods).\nB. Incorrect because challenges to allocating a portion of a portfolio to alternative investments include obtaining\nreliable measures of risk and return and selecting portfolio managers for the alternative investments.\nC. Incorrect because alternative investments typically have low, not high, correlation of returns with more traditional\nasset classes\nAlternative Investment Features, Methods, and Structures\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Alternative Investments",
+      "Alternative Investment Features, Methods, and Structures",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q086",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "The free-cash-flow-to-equity model:",
+    "questionType": "standard",
+    "choices": {
+      "A": "requires an estimate of future dividend payments.",
+      "B": "can be used to value non-dividend paying stocks.",
+      "C": "treats non-cash expense in the same manner as cash expense."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because in practice, many analysts prefer to use a free-cash-flow-to-equity (FCFE) valuation model.\nThese analysts assume that dividend-paying capacity should be reflected in the cash flow estimates rather than\nexpected dividends. FCFE is a mea- sure of dividend-paying capacity.\nB. Correct because analysts may also use FCFE valuation models for a non-dividend-paying stock.\nC. Incorrect because the calculation of FCFE starts with the calculation of cash flow from operations (CFO). CFO is\nsimply defined as net income plus non-cash expenses minus investment in working capital. Cash expenses are\nincluded in net income but non-cash expenses are added back in calculating CFO.\nEquity Valuation: Concepts and Basic Tools\n\u2022 explain the rationale for using present value models to value equity and describe the dividend discount and free-\ncash-flow-to-equity models\n",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Equity Valuation: Concepts and Basic Tools",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q087",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "difficulty": "Medium",
+    "questionText": "Yield measures for both bonds and money market instruments are most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "compounded.",
+      "B": "stated in annual terms.",
+      "C": "based on simple interest."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because there are several important differences in yield measures between the money market and the\nbond market: Bond yields-to-maturity are compounded (as well as annualized). Yield measure in the money\nmarket are not compounded. Instead, the rate of return on a money market instrument is annulaized and stated on\na simple interest basis.\nB. Correct because bond yields-to-maturity are annualized (and compounded) and yield measures in the money\nmarket are annualized (but not compounded).\nC. Incorrect because bond yields-to-maturity are annualized and compounded. Yield measures in the money market\nare annualized but not compounded. Instead, the rate of return on a money market instrument is stated on a\nsimple interest basis.\nYield and Yield Spread Measures for Floating-Rate Instruments\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Yield and Yield Spread Measures for Floating-Rate Instruments",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q088",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "difficulty": "Medium",
+    "questionText": "A 6% 25-year bond with semiannual payments has a market price of $850.00. \nThe yield to maturity of this bond is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "5.72%.",
+      "B": "7.32%.",
+      "C": "7.91%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nA. Incorrect because this is the YTM found when reversing the price and face value.\nB. Correct. The yield to maturity is the discount rate that equates the price of the bond ($850.00) with its cash flows\n(49 semiannual cash flows of $30 and a 50th cash flow of $1,030), or\n$850 = $30/(1+YTM/2)' + $30/(1+YTM/2)? +..+ $1030/(1+YTM/2)50\nUsing a financial calculator to find the yield to maturity gives 7.32%.\nC. Incorrect because this is the YTM found when setting a calculator for 2 payments per year but inputting only 25\npayments, rather than 50.\nYield and Yield Spread Measures for Fixed-Rate Bonds\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Fixed Income",
+      "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q089",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Derivative Instrument and Derivative Market Features",
+    "difficulty": "Medium",
+    "questionText": "Which of the following contracts is an example of a contingent claim? A(n):",
+    "questionType": "standard",
+    "choices": {
+      "A": "currency option",
+      "B": "interest rate swap",
+      "C": "commodity forward"
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because there are two general classes of derivatives. Some provide the ability to lock in a price at which\none might buy or sell the underlying. Because they force the two parties to transact in the future at a previously\nagreed-on price, these instruments are called forward commitments. The various types of forward commitments\nare called forward contracts, futures contracts, and swaps. Another class of derivatives provides the right but not\nthe obligation to buy or sell the underlying at a pre-determined price. Because the choice of buying or selling\nversus doing nothing depends on a particular random outcome, these derivatives are called contingent claims.\nThe primary contingent claim is called an option. Therefore, a currency option is an example of a contingent\nclaim.\nB. Incorrect because swaps are forward commitments and not contingent claims.\nC. Incorrect because forward contracts are forward commitments and not contingent claims.\nDerivative Instrument and Derivative Market Features\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Derivatives and Risk Management",
+      "Derivative Instrument and Derivative Market Features",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  },
+  {
+    "id": "MOCK2-S2-Q090",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Security Market Indexes",
+    "difficulty": "Medium",
+    "questionText": "An index provider launches a new index that will include value stocks in a \nspecific country. This index will most likely be a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "style index.",
+      "B": "large-capitalization index.",
+      "C": "fundamentally weighted index."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because style indexes represent a group of securities classified according to market capitalization, value,\nand growth or a combination of these characteristics. Therefore, the new index will most likely be a style index with\na value classification.\nB. Incorrect because large-capitalization indexes represent and track the largest securities in terms of market\ncapitalization. They do not represent the category of value stocks.\nC. Incorrect because fundamentally weighted indexes use measures such as book value, cash flow, revenues,\nearnings, dividends, and number of employees to weight the constituent securities. Securities of different styles\nand sectors could be included in the same fundamentally weighted index. Therefore, fundamentally weighted\nindexes do not represent the category of value stocks.\nSecurity Market Indexes\n\u2022",
+    "source": "Official CFA Institute February 2025 Mock 2 (Session 2)",
+    "tags": [
+      "Equities",
+      "Security Market Indexes",
+      "Mock 2",
+      "Session 2",
+      "2025/2026 CFA Level I",
+      "Official CFA Mock"
+    ]
+  }
+]

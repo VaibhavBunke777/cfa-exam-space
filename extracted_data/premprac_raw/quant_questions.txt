@@ -1,0 +1,889 @@
+
+--- PAGE 56 ---
+Quantitative Methods-Practice Pack Ques
+Question 1 of 90
+Question
+Which of the following factors is not used in the calculation of a confidence interval?
+Point estimate
+Reliability actor
+Question 2 of 90
+Question
+n analyst performs a simple linear regression of a stock's monthly return on the monthly return o
+market index (both in %) and gathers the following informatior
+Estimated slope
+1.0
+Estimated intercept
+1.2%
+Standard error of the forecast
+1.4%
+Critical t-values at a 5% significance level ‡2.032
+The 95% prediction interval for the stock's monthly return, given that the forecastedmonthly
+return on the index to 6.3%. is closest to:
+B.
+0.7% to 6.3%.
+1.9% to 7.5%.
+C.
+3.3% to 6.1%.
+Question 3 of 90
+Question
+An investor purchases a stock for $100. Immediately after receiving a dividend of $7, the
+investor sells the stock for $107. The holding period return of the investment is closest to:A.
+0%.
+7%.
+14%.
+Question 4 of 90
+Question
+For a sample of 50 observations, in which of the following situations is a nonparametrictest
+least likely to be appropriate? The data:
+A.
+contain outliers.
+B.
+are given in ranks.
+come from a population with a lognormal distribution.
+Question 5 of 90
+Question
+52
+--- PAGE 57 ---
+Which of the following test statistics is most appropriate for a hypothesis test concerningthe mean
+difference between two normally distributed populations?
+Chi-square statistic
+53
+--- PAGE 58 ---
+Question 6 of 90
+Question
+Ansesearns 13.1% over a 16-month period. The asset's annualized compound rate ofreturn is
+A.
+B.
+C.
+9.3%.
+9.7%.
+9.8%.
+Question 7 of 90
+Question
+company estimates its revenue will be 50% higher than today in four years' time. Thecompour
+inual growth rate is closest t
+11.8%.
+12.5%.
+Question 8 of 90
+Question
+In investor purchased a stock for $450 and then sold the stock immediately after receiving
+ividend of $2. If the holding period return is a loss of 10.2%, the investor sold the stock at a pric
+closest to:
+A.
+$402.
+B.
+C.
+$404.
+$406.
+Question 9 of 90
+Question
+An investor considers the following certificates of deposit (CDs) available for purchase at face value:
+CD Interest Rate
+1 2.2%
+2 3.3%
+3 4.4%
+If each CD has the same maturity and default risk, the opportunity cost of investing in CD 1is
+closest to:
+A.
+B.
+0.0%.
+1.1%.
+C.
+2.2%.
+Question 10 of 90
+Which of the following statements is most accurate with respect to the widespreadadoption of
+algorithmic trading in financial markets?
+A.
+The need for low-latency networks has grown.
+B. Markets have become less fragmented in terms of trading venues.
+C.
+Average trade size has increased as algorithmic trading is used to execute large
+institutional orders.
+54
+--- PAGE 59 ---
+Question 11 of 90
+Question
+The failure of machine learning models to accurately predict outcomes can be the result of:
+A.
+overfitting, but not underfitting.
+B.
+C.
+either over bing or underiting.
+Question 12 of 90
+Question
+An investment pays $1,000 annually for five years, with the first payment occurring three years
+from today. If the discount rate is 6% compounded annually, the present value oftheinvestment
+C.
+$4,212.
+Question 13 of 90
+Question
+Which of the following is most likely an advantage of traditional financial advisers over fully
+automated digital wealth managers?
+Lower account minimums
+Dividend reinvestment options
+Solutions that better address the needs of complex portfolios
+Question 14 of 90
+To test whether a population's mean, 4, is greater than zero, the alternative hypothesisshould be
+formulated as:
+A.
+B.
+C.
+uS 0.
+HZO.
+4 > 0.
+Question 15 of 90
+Question
+A test of independence is based on the data in a contingency table with 5 rows and 4 columns.
+Using a nonparametric test statistic that is chi-square distributed, the number ofdegrees of freedom
+A.
+B.
+C.
+7.
+12.
+20.
+55
+--- PAGE 60 ---
+Question 16 of 90
+Question
+In a parametric test of the correlation between two variables with a sample size of 51 andsample
+correlation of 0.6, the t-statistic is clasest to:
+5.25.
+6.64.
+Question 17 of 90
+Question
+the highest al return distribution is negatively skewed, which of the following mostlikely has
+B.
+C.
+Mode
+Median
+Question 18 of 90
+Question
+A portfolio manager will invest €100,000 and is presented with the following information about
+three portfolios with normally distributed returns:
+Expected Annual Return Standard Deviation of Returns
+Portfolio 1
+23%
+15%
+Portfolio 2
+12%
+6%
+Portfolio 3
+15%
+8%
+If the manager wants to withdraw €5,000 in one year without invading initial capital, thesafety-
+first optimal portfolio is:
+A.
+B.
+Portfolio 1.
+Portfolio 2.
+Portfolio 3.
+Question 19 of 90
+Question
+Which of the following best describes when a transformation of the data may be needed toenable
+the use of a simple linear regression model? When the:
+dependene depale is nand indepely dint variables are uncorrelated with one
+another
+relationship between the independent variable and the dependent variable is non-
+linear
+Question 20 of 90
+Question
+For a continuous positively skewed unimodal distribution:
+A.
+B.
+C.
+both the mode and the median are less than the mean.
+both the mode and the median are greater than the mean.
+the mode is less than the mean and the median is greater than the mean.
+56
+--- PAGE 61 ---
+Question 21 of 90
+Question
+In its broadest sense, fintech is best described as:
+the vast amount of data being generated by the financial services industry.
+B. the execution of investment strategies through computer-generated algorithms.
+technological innovation in the design and delivery of financial services and
+products.
+Question 22 of 90
+Question
+An analyst estimates the following information from a simple linear regression:
+Sum of squares error
+280
+Sum of squares regression
+25
+Number of paired observations
+30
+The standard error of the estimate is closest to:
+2.5.
+3.2.
+10.0.
+Question 23 of 90
+Question
+An analyst draws samples from an original sample to estimate the standard error of apopulation
+mean. Which of the following best describes this sampling procedure?
+Bootstrap method
+B.
+Cluster sampling method
+C.
+Convenience sampling method
+Question 24 of 90
+Question
+An investor is considering buying a US T-bill. If the real risk-free rate is 1% and the inflation
+remium is 2%, the investor's opportunity cost of failing to make this investmentis closest to:
+2%.
+3%.
+Question 25 of 90
+Question
+An investor records the following information and transactions for a stock:
+YearPrice per Share at Beginning of Year Cash Flow at Beginning of Year
+$100
+$100 used to purchase one share
+2
+3
+$100
+$9 received in dividends and not reinvested
+$100
+$100 received from selling one share
+The investor's money-weighted rate of return is closest to:A.
+B.
+4.4%.
+4.5%.
+57
+--- PAGE 62 ---
+C.
+4.6%.
+--- PAGE 63 ---
+Question 26 of 90
+Question
+The null hypothesis for the F-distributed test statistic in a simple linear regression modeltests
+whether the:
+A.
+slope is equal to zero.
+B.
+ntercept is equal to zero
+C.
+lope is not equal to zero
+Question 27 of 90
+Question
+n analyst estimates the probabilities of three possible economic scenarios and the probabilities ‹
+stock having a positive or a negative return in each scenario. Thesescenarios are best represente
+by a:
+A.
+B.
+C.
+tree-map.
+tree diagram.
+probability density function.
+Question 28 of 90
+Question
+Which of the following is most likely used to detect sentiment shifts in an analyst'scommentary?
+Tokenization
+B.
+C.
+Data curation
+Natural language processing
+Question 29 of 90
+Question
+Which of the following visualizations is most appropriate for interpreting the correlationbetween
+two variables?
+A.
+Tree-map
+B.
+Scatter plot
+Clustered bar chart
+Question 30 of 90
+An investor has three options for receiving payments from an investment:
+)ption 1: a single payment of $136,000 today
+Option 3: 20 annual payments of $13,000, beginning today.
+If the annual discount rate is 8%, the option with the highest present value is:
+A.
+B.
+C.
+Option 1.
+Option 2.
+Option 3.
+Question 31 of 90
+Question
+Roy's safety-first criterion:
+B.
+evaluates only downside risk.
+uses semideviation as a risk measure.
+assumes asset prices are normally distributed.
+59
+--- PAGE 64 ---
+Question 32 of 90
+Question
+All else being equal, when compared to non-probability sampling, probabilitysampling most
+likely yields:
+a less representative sample.
+an equally representative sample.
+a more representative sample.
+Question 33 of 90
+Question
+An analyst examines 30 paired monthly returns for two stock indexes. To determine if themean
+difference of the returns is zero, the number of degrees of freedom of the t-test is: A
+Question 34 of 90
+An analyst calculates the following statistics for a sample with 100 observations:
+First quartile
+Value
+11
+Second quartile 62
+Third quartile
+93
+Fourth quartile 359
+The interquartile range of the sample is equal to:
+A.
+31.
+в.
+82.
+C.
+348.
+Question 35 of 90
+Question
+The probability of correctly rejecting a null hypothesis is best defined as the:
+p-value.
+ower of the tes
+vel of significanc
+Question 36 of 90
+Question
+An investor summarizes end-of-year cash outlays and proceeds from a two-year investment in a
+company's shares below:
+Yea Outlays
+Proceeds
+$100 to purchase the first share
+-..
+$110 to purchase the second share $10 dividend received from first share (not reinvested)
+2
+$230 received from selling two shares at $115 per share
+60
+--- PAGE 65 ---
+The annualized time-weighted rate of return of the investment over the two-year periodis
+closest to:
+61
+--- PAGE 66 ---
+9.7%.
+12.0%.
+12.3%.
+Question 37 of 90
+Question
+Ranked in ascending order, the 19" observation in a sample of 75 is in the second:
+decile.
+quintile.
+quartile
+Question 38 of 90
+Question
+For a given dataset with different non-negative observations, which of the following willhave the
+largest value?
+A.
+B.
+C.
+larmonic mea
+rithmetic mea
+Geometric mean
+Question 39 of 90
+Question
+Sampling error is the difference between the observed value of a:
+random variable and the respective statistic.
+random variable and its hypothesized value.
+statistic and the quantity it is intended to estimate.
+uestion 40 of9
+Questio
+The central limit theorem:
+A.
+B.
+C.
+requires that the population be approximately normally distributed.
+implies that the sample mean is a consistent estimator of the population mear
+tates that the product of independent random variables is normally distributed
+Question 41 of 90
+Question
+An analyst assumes that a company's future EPS will be either $2.00, $2.20, or $2.40. If eachscenario
+is equally likely, the variance [in $‹] of the company's future EPS is closest to:
+62
+--- PAGE 67 ---
+Question 42 of 90
+Question
+An analyst observes the following EPS for four companies: -£0.50, £0.50, £2.50, and £5.50.The 50th
+percentile of the EPS values is closest to:
+A.
+B.
+C.
+Question 43 of 90
+Question
+The standard error of the estimate in a simple linear regression is best described as:
+a relative measure of fit for the regression.
+B. the percentage of the variation of the dependent variable that is explained by the
+independent variable.
+a measure of the distance between the observed values of the dependent variable
+and those predicted from the estimated regression.
+Question 44 of 90
+Question
+Year Return
+(%)
+1 6%
+2 7%
+An analyst gathers the following information about a portfolio's returns:
+3 3%
+4 2%
+5 4%
+If the target return is 5%, the target downside deviation is closest to:A.
+1.7%.
+B.
+C.
+1.9%.
+2.2%.
+Question 45 of 90
+Question
+Which of the following measures best quantifies the amount of risk per unit of meanreturn?
+Sharpe ratio
+Standard deviation
+Coefficient of variation
+Question 46 of 90
+Question
+An analyst gathers the following returns for seven funds:
+12% 7% 5% 4% 8% 3% 3%
+The second quartile return is:A.
+63
+--- PAGE 68 ---
+B.
+C.
+4%.
+5%.
+6%
+64
+--- PAGE 69 ---
+Question 47 of 90
+Question
+The correlation coefficient:
+A.
+B.
+C.
+ranges from 0 to 1.
+is not affected by outliers.
+indicates the strength of the linear relationship between two random variables.
+Question 48 of 90
+Question
+If the covariance between two positively correlated random variables remains the samebut the
+variance of both variables increases, the correlation between the two variables:
+A.
+B.
+C.
+decreases.
+stays the same.
+increases.
+Question 49 of 90
+Question
+The correlation between two variables measures:
+A.
+B.
+C.
+only their linear relationship.
+only their non-linear relationship.
+both their linear and non-linear relationships.
+Question 50 of 90
+Question
+Which of the following is required to compute the standard error of a sample mean usingthe
+bootstrap resampling method?
+The mean of each resample
+The mean of the original sample
+The standard deviation of the original sample
+Question 51 of 90
+Question
+A discrete random variable Xhas the following probability distribution:
+Probabilit Outcome
+0.20
+35
+0.30
+50
+0.50
+80
+The standard deviation of X is closest to:A.
+18.73.
+B.
+C.
+20.00.
+22.91.
+65
+--- PAGE 70 ---
+luestion 52 of 9
+Question
+A tree diagram contains the following information about the dividend per share payable by a
+company under two scenarios:
+Scenario Probability of Scenario Dividend per
+Probability of Dividend
+Share
+$2.00
+0.80
+Favorable 0.60
+$1.50
+0.20
+$0.75
+Unfavorable 0.40
+$0.50
+0.30
+0.70
+The expected dividend per share under the favorable scenario is closest to:A.
+B.
+C.
+$1.14.
+$1.37.
+$1.90.
+Question 53 of 90
+Question
+An investor is considering two term deposits with the following characteristics:
+Term Deposit 1 Term Deposit
+Quarterly
+Continuous
+Compounding frequency
+Stated annual rate
+The stated annual rate for Term Deposit 2 that should make the investor indifferentbetween the
+two term deposits is closest to:
+3.98%.
+Question 54 of 90
+Question
+An investor invests a fixed amount of money into a fund each year for three years as follows:
+Year
+Price per Share
+1
+€14.00
+2
+€12.00
+€17.00
+The investor's average cost per share is closest to:
+€14.05.
+€14.33.
+€14.63.
+Question 55 of 90
+Question
+The simple linear regression model in which only the independent variable is inlogarithmic
+66
+--- PAGE 71 ---
+form is best described as the:
+® listin model.
+log-log model.
+--- PAGE 72 ---
+Question 56 of 90
+Question
+Comparis, aduces the following joint probably function for the returns on two
+Return
+Return of Y = 15% ofY = 10% Return of Y = 5%
+0.2
+Return of X = 20%
+Return of X = 15%
+Return of X = 10%
+0
+0.4
+0.4
+The expected returns of companies Xand Yare 14% and 9%, respectively. The covarianceof
+returns between X and Y (in percent squared) is closest to:
+Question 57 of 90
+Question
+Return
+- 2%
+- 1%
+1%
+2%
+An analyst gathers the following sample returns for a security:
+The mean absolute deviation of the sample returns is:
+ess than the sample standard deviatio
+qual to the sample standard deviatio
+greater than the sample standard deviation.
+Question 58 of 90
+Question
+An investor gathers the following information about a stock:
+Stock price at t = 0
+$20
+Dividend paid at t= 1 $3
+Stock price at t = 1
+$12
+Dividend paid att= 2 $1
+Stock price at t = 2
+$20
+The investor purchased one unit of the stock at t = 0 and sold it at t = 2. If the dividendswere not
+reinvested, the money-weighted rate of return is closest to:
+68
+--- PAGE 73 ---
+Question 59 of 90
+Which of the following statements is most accurate? The money-weighted return:
+69
+--- PAGE 74 ---
+A.
+B.
+C.
+ignores cash withdrawals and additional cash investments.
+measures what the investor actually earned on the funds invested.
+should be used to compare the performance of different investment managers.
+Question 60 of 90
+Question
+In evaluating portfolio performance, the return measure most affected by an addition offunds to
+the portfolio just before a market downturn is the:
+time-weighted return.
+arithmetic mean return.
+money-weighted return.
+Question 61 of 90
+Question
+An equally weighted portfolio consists of two securities, each with a standard deviation of3%. If the
+two securities' returns are uncorrelated, the portfolio's standard deviation
+is closest to:
+Question 62 of 90
+Question
+An investment requires 10 equal annual payments, starting today, and will pay out a lumpsum of
+$500,000 15 years from today. If the interest rate is 4% per year compounded annually, the
+required annual payment is closest to:
+Question 63 of 90
+Question
+The probability of correctly rejecting a false null hypothesis is best described as one minusthe:
+test statistic's p-value.
+B.
+probability of a Type I error.
+C.
+probability of a Type Il error.
+Question 64 of 90
+Question
+All else being equal, which of the following would most likely lead to a wider predictioninterval for
+the dependent variable when re-estimating a linear regression model? An increase in the:
+sample size
+level of significance
+standard error of the estimate
+70
+--- PAGE 75 ---
+Question 65 of 90
+Question
+from today:
+An investor needs to make the following payments to cover college tuition fees, starting 10 years
+Annual fee (payable at the beginning of each year) $50,000
+Number of years of fee payments
+4
+If the investor's annual discount rate is 3%, the minimum investment amount requiredtoday to
+fund all four years of college tuition is closest to:
+A.
+$138,294.
+$142,442.
+$146,716.
+Question 66 of 90
+Question
+An annuity makes seven annual payments of $10,000 each, with the first payment occurring five
+years from today. If the discount rate is 6% per year, the value of the annuitytoday is closest to:
+$41,715.
+$44,218.
+C.
+$55,824.
+Question 67 of 90
+Question
+With respect to simple linear regression, a residual is best described as the differencebetween the
+observed value of a dependent variable and:
+A.
+its mean.
+B.
+C.
+its estimated value using a fitted regression line based on the sample
+its expected value based on the true underlying population relationship.
+Question 68 of 90
+Question
+the:
+The time preference of individuals for current instead of future real consumption iscaptured by
+A.
+B.
+C.
+liquidity premium.
+maturity premium.
+real risk-free interest rate.
+Question 69 of 90
+Question
+A portfolio has a mean return of 1.0% and a standard deviation of returns of 2.7%. If thespecified
+minimum target return is 1.0%, the sample target semideviation is:
+A.
+B.
+C.
+less than 2.7%.
+equal to 2.7%.
+greater than 2.7%.
+Question 70 of 90
+Question
+71
+--- PAGE 76 ---
+An analyst discards the lowest 2.5% and the highest 2.5% of values in a sample, and computes the
+mean of the remaining 95% of values. The resulting mean is best described as
+72
+--- PAGE 77 ---
+A.
+B.
+C.
+trimmed mean.
+harmonic mean.
+winsorized mean.
+Question 71 of 90
+Question
+If a stock's continuously compounded return is normally distributed, the future stock priceis most
+likely:
+A.
+B.
+C.
+Question 72 of 90
+Question
+B.
+C.
+soneraba salty sampling.
+Question 73 of 90
+Question
+A bank offers a savings account with a stated annual rate of 3% in the first year and 5% inthe
+second year. If returns are compounded quarterly and €90,000 is deposited in the account at the
+beginning of the first year, the account's value at the end of the second yearis closest to:
+€97,455.
+Question 74 of 90
+Question
+The lognormal distribution:
+A.
+is unbounded.
+is asymmetrical.
+has the same mean as that of its associated normal distribution.
+Question 75 of 90
+Question
+In simple linear regression analysis, the total sum of squares best describes:
+a scatter plot.
+e variation ofthe dependent variabl
+haired observation between variable
+73
+--- PAGE 78 ---
+Question 76 of 90
+Question
+A pension fund needs to pay a lump sum $10,000,000 to its participants in 15 years. If thefund is
+expected to earn 5% per year compounded semi-annually, the amount needed today to meet its
+liability in 15 years is closest to:
+$4,767,427.
+B.
+C.
+$4,810,171.
+$4,892,771.
+Question 77 of 90
+Question
+Which of the following is an underlying assumption of the simple linear regression model? The
+regression residuals:
+are normally distributed.
+have high correlations across observations.
+have different varlances across observations.
+Question 78 of 90
+Question
+For a set of return observations, the coefficient of variation is best described as a measureof:
+risk per unit of mean return.
+mean excess return earned per unit of risk.
+average absolute deviation around the mean return.
+Question 79 of 90
+Question
+An analyst performs a hypothesis test concerning the difference between the mean returns of
+two portfolios, assuming normally distributed populations with unknown butequal variances. If
+the analyst decides to change the hypothesized difference in mean returns from 0% to 1%,
+which of the following will change?
+A.
+C.
+The value of the test statistic
+The degrees of freedom used in the test
+The pooled estimate of the common population variance
+Question 80 of 90
+An analyst tabulates the ranks of four paired observations of random variables Xand Yas follows:
+Observatio Rank of X Rank of
+Y
+1
+1
+2
+3
+3
+4
+1
+The Spearman rank correlation coefficient between X and Y is closest to:A.
+0.2.
+B.
+C.
+0.8.
+1.0.
+-
+74
+--- PAGE 79 ---
+Question 81 of 90
+Question
+An analyst runs a simple linear regression to test whether the variation in the demand forcorn
+explains the variation in the supply of wheat. In this model, the supply of wheat is a(n:
+A.
+B.
+indicator variable.
+explained variable.
+independent variable.
+Question 82 of 90
+Question
+A return distribution with negative skew and a mean of zero most likely has:
+frequent small gains and a few extreme losses.
+3. frequent small losses and a few extreme gains
+C.
+frequent extreme losses and a few small gains
+Question 83 of 90
+Question
+If the relationship between the dependent variable and independent variable is linear, the
+regression residuals when plotted against the independent value should appear to:
+A.
+B.
+C.
+be linear.
+be random.
+follow a pattern.
+Question 84 of 90
+Question
+In which of the following cases is cluster sampling most likely used? When:
+conducting a market survey
+B.
+C.
+auditing financial statements
+creating a bond portfolio to mirror the performance of a specified index
+Question 85 of 90
+Question
+amples are drawn from a population that follows a binomial distribution with a probability c
+uccess on a trial of 0.3. According to the central limit theorem, as the samplesize increases, th
+distribution of the sample mean approaches a:
+A.
+B.
+C.
+egatively skewed distributio
+ymmetric distributio
+positively skewed distribution.
+Question 86 of 90
+Question
+A graphical depiction of a continuous distribution shows the left tail to be longer than theright tail.
+The distribution is best described as having:
+A.
+negative skewness.
+B.
+leptokurtosis.
+C.
+positive skewness.
+Question 87 of 90
+Question
+A nonparametric test is most appropriate when:
+comparing differences between means.
+75
+--- PAGE 80 ---
+data are given in ranks.
+data meet distributional assumptions.
+76
+--- PAGE 81 ---
+Question 88 of 90
+Question
+If a client controls the timing of cash flows into and out of a portfolio, which of the following is
+most appropriate her evaluatite theeperformance of the portfolio manager?
+Time-weighted rate of return
+Arithmetic mean rate of return
+Money-weighted rate of return
+Question 89 of 90
+Question
+Grouping all publicly traded US firms by sector and then randomly selecting subsamples offirms
+from each sector according to the sector's proportion in the total population is an example of:
+A.
+B.
+C.
+cluster sampling.
+simple random sampling.
+stratified random sampling.
+Question 90 of 90
+Question
+In hypothesis testing, which of the following best describes a Type Il error?
+Rejecting a true null hypothesis
+Rejecting a false null hypothesis
+Failure to reject a false null hypothesis
+= 77

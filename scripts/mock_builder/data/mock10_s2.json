@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "MOCK10-S2-Q001",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "A trading venue where client orders trade directly with other client orders using an order matching rule without designated intermediaries is best classified as an [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "quote-driven dealer market.",
+      "B": "order-driven market.",
+      "C": "brokered market."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because order-driven markets use rules to match buy and sell orders directly without intermediaries taking dealer positions.\nA. Incorrect because quote-driven markets rely on dealers quoting bid/ask prices.\nC. Incorrect because brokered markets use brokers to search for counterparties for unique assets.",
+    "tags": [
+      "equity",
+      "order-driven-vs-quote-driven",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q002",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "An investor who owns shares of Stock Z currently trading at $50 wishes to protect against a catastrophic price decline by automatically selling the shares if the market price drops to $45 or below [Set 10]. The most appropriate order to place is a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "stop-buy order with stop price $45.",
+      "B": "stop-loss sell order with stop price $45.",
+      "C": "limit buy order at $45."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a stop-loss sell order becomes a market sell order once the stop price of $45 is reached, limiting downside losses.\nA. Incorrect because stop-buy orders protect short positions against price rises.\nC. Incorrect because limit buy purchases additional shares.",
+    "tags": [
+      "equity",
+      "order-types",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q003",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "An investor purchases 1,000 shares of stock at $100 per share using 50% initial margin. The maintenance margin requirement is 30% [Set 10]. The stock price below which the investor will receive a margin call is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$60.71",
+      "B": "$71.43",
+      "C": "$70.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Margin Call Price P = P0 * (1 - Initial Margin) / (1 - Maintenance Margin) = $100 * (1 - 0.50) / (1 - 0.30) = $100 * 0.50 / 0.70 = $71.43.\nA. Incorrect calculation error.\nC. Incorrect because it ignores leverage dynamics.",
+    "tags": [
+      "equity",
+      "margin-call-price-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q004",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "In a short sale transaction [Set 10], the short seller:",
+    "questionType": "standard",
+    "choices": {
+      "A": "borrows securities from a lender, sells them in the open market, and is obligated to make payments-in-lieu of dividends to the lender.",
+      "B": "buys call options to hedge downside risk.",
+      "C": "has limited potential losses equal to the initial margin deposited."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because short sellers borrow stock, sell it, and must compensate the lender for any dividends paid while the position remains open.\nB. Incorrect because call options are not inherent to short sale mechanics.\nC. Incorrect because potential losses on a short position are theoretically unlimited.",
+    "tags": [
+      "equity",
+      "short-selling-mechanics",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q005",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Security Market Indexes",
+    "difficulty": "Medium",
+    "questionText": "A price-weighted index consists of three stocks priced at $20, $50, and $80 (Index Value = 50.0 with divisor = 3.0) [Set 10]. The third stock splits 2-for-1, reducing its price to $40. To maintain index continuity, the new index divisor is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "2.00",
+      "B": "2.20",
+      "C": "2.50"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because before split, Index = (20 + 50 + 80) / 3 = 50.0. After split, sum of prices is 20 + 50 + 40 = 110. To maintain Index = 50.0: New Divisor = 110 / 50.0 = 2.20.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tags": [
+      "equity",
+      "price-weighted-index-divisor",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q006",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Security Market Indexes",
+    "difficulty": "Medium",
+    "questionText": "Compared with a market-capitalization-weighted index [Set 10], an equal-weighted index of the same constituent stocks will most likely:",
+    "questionType": "standard",
+    "choices": {
+      "A": "exhibit higher turnover and give greater relative weight to smaller-capitalization stocks.",
+      "B": "require zero periodic rebalancing.",
+      "C": "be dominated by the largest mega-cap enterprises."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because equal-weighted indices assign identical weight to all constituents (overweighting small-caps relative to cap-weighted) and require frequent rebalancing turnover as prices diverge.\nB. Incorrect because periodic rebalancing is required.\nC. Incorrect because cap-weighted indices are dominated by mega-caps.",
+    "tags": [
+      "equity",
+      "value-weighted-vs-equal-weighted",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q007",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Efficiency",
+    "difficulty": "Medium",
+    "questionText": "If stock prices fully reflect all publicly available information, including financial statements, corporate disclosures, and historical price data [Set 10], the market is best described as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "weak-form efficient.",
+      "B": "semi-strong-form efficient.",
+      "C": "strong-form efficient."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because semi-strong-form market efficiency implies that asset prices fully and instantaneously reflect all publicly available information.\nA. Incorrect because weak-form reflects only historical market trading data.\nC. Incorrect because strong-form also reflects private/insider information.",
+    "tags": [
+      "equity",
+      "forms-of-market-efficiency",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q008",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Efficiency",
+    "difficulty": "Medium",
+    "questionText": "The persistent historical observation that small-capitalization equities earn higher risk-adjusted returns than large-capitalization equities (the size effect) is best classified as a [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "calendar anomaly.",
+      "B": "cross-sectional anomaly.",
+      "C": "time-series anomaly."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the size effect and value effect compare cross-sectional characteristics across firms at a point in time (cross-sectional anomalies).\nA. Incorrect because calendar anomalies relate to specific times of year (e.g. January effect).\nC. Incorrect because time-series anomalies relate to momentum/reversal over time.",
+    "tags": [
+      "equity",
+      "market-anomalies",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q009",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Overview of Equity Securities",
+    "difficulty": "Medium",
+    "questionText": "Holders of cumulative preference shares are entitled to [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "full voting rights identical to common shareholders in all annual director elections.",
+      "B": "receive any omitted past preference dividend payments before any common dividends can be paid.",
+      "C": "receive mandatory fixed interest payments enforceable under bankruptcy reorganization."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because cumulative preference shares accumulate unpaid dividends in arrears, which must be fully paid before common shareholders can receive any dividend distribution.\nA. Incorrect because preferred shares typically have no voting rights.\nC. Incorrect because dividends are discretionary, not contractual debt interest.",
+    "tags": [
+      "equity",
+      "preference-shares-features",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q010",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Overview of Equity Securities",
+    "difficulty": "Medium",
+    "questionText": "A sponsored American Depository Receipt (ADR) Level III program allows a foreign company to [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "trade exclusively in private OTC institutional markets without SEC registration.",
+      "B": "raise new capital in US public markets and list its ADRs on a major US stock exchange.",
+      "C": "avoid all US GAAP or IFRS reporting reconciliation requirements."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Level III ADRs represent public offerings of new shares on major US exchanges and require full SEC registration and compliance.\nA. Incorrect because Level III trades on public exchanges.\nC. Incorrect because SEC registration requires standard financial reporting compliance.",
+    "tags": [
+      "equity",
+      "depository-receipts",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q011",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Company Analysis: Past and Present",
+    "difficulty": "Medium",
+    "questionText": "Which of the following sectors is best characterized as a cyclical industry sensitive to macroeconomic growth cycles [Set 10]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Consumer Staples (packaged foods and beverages).",
+      "B": "Automobiles and Capital Goods Manufacturing.",
+      "C": "Regulated Electric Utilities."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because capital goods and automobile manufacturing depend heavily on business investment and consumer discretionary income, exhibiting high cyclical sensitivity.\nA. Incorrect because consumer staples are defensive.\nC. Incorrect because electric utilities are defensive.",
+    "tags": [
+      "equity",
+      "industry-classification",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q012",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Company Analysis: Past and Present",
+    "difficulty": "Medium",
+    "questionText": "An industry characterized by slowing revenue growth, intense price competition, significant industry consolidation, and widespread firm bankruptcies is best classified in the [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "growth stage.",
+      "B": "shakeout stage.",
+      "C": "embryonic stage."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the shakeout stage follows rapid growth; demand decelerates, excess capacity emerges, price competition intensifies, and weaker competitors exit or fail.\nA. Incorrect because growth features accelerating demand.\nC. Incorrect because embryonic features high initial development costs.",
+    "tags": [
+      "equity",
+      "industry-life-cycle-phases",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q013",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Company Analysis: Past and Present",
+    "difficulty": "Medium",
+    "questionText": "According to Porter's Five Forces framework [Set 10], an industry's long-term profitability is most likely constrained when:",
+    "questionType": "standard",
+    "choices": {
+      "A": "suppliers are highly fragmented with numerous competing alternatives.",
+      "B": "barriers to entry are low and substitute products are readily available at low switching costs.",
+      "C": "industry rivalry is weak and customer brand loyalty is high."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because low barriers to entry invite new competitors, and low-cost substitutes cap pricing power, severely depressing industry return on invested capital.\nA. Incorrect because fragmented suppliers enhance firm bargaining power.\nC. Incorrect because low rivalry supports higher profitability.",
+    "tags": [
+      "equity",
+      "porter's-five-forces",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q014",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Company Analysis: Past and Present",
+    "difficulty": "Medium",
+    "questionText": "A corporate strategy that focuses on achieving the lowest operating cost of production in an industry to gain market share or protect operating margins is best termed [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "product differentiation strategy.",
+      "B": "cost leadership strategy.",
+      "C": "broad niche focus strategy."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because cost leadership focuses on operational efficiency, scale economies, and tight cost control to become the low-cost producer in the industry.\nA. Incorrect because differentiation focuses on premium pricing through unique features.\nC. Incorrect because niche focus targets narrow segments.",
+    "tags": [
+      "equity",
+      "competitive-strategies",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q015",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "A stock recently paid an annual dividend of D0 = $3.80. Dividends are expected to grow at a constant perpetual rate of 5.0% indefinitely [Set 10]. If the required rate of return is 10.0%, the intrinsic value of the stock using the Gordon Growth Model is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$76.00",
+      "B": "$79.80",
+      "C": "$26.60"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because P0 = D1 / (r - g) = D0 * (1 + g) / (r - g) = $3.80 * 1.05 / (0.10 - 0.05) = $79.80.\nA. Incorrect because it uses D0 instead of D1.\nC. Incorrect because it adds r and g in the denominator.",
+    "tags": [
+      "equity",
+      "gordon-growth-model",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q016",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "A corporation reports Return on Equity (ROE) = 18.0% and pays out 40% of its net earnings as cash dividends [Set 10]. The firm's sustainable growth rate (g) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "7.20%",
+      "B": "10.80%",
+      "C": "18.00%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Sustainable Growth Rate g = b * ROE = (1 - Dividend Payout Ratio) * ROE = (1 - 0.40) * 18.0% = 0.60 * 18.0% = 10.80%.\nA. Incorrect because payout ratio was used instead of retention rate b.\nC. Incorrect because it assumes 100% retention.",
+    "tags": [
+      "equity",
+      "sustainable-growth-rate",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q017",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "A stock has a dividend payout ratio of 40% (retention rate b = 60%), an expected return r of 11.0%, and a perpetual growth rate g of 6.0% [Set 10]. The justified forward price-to-earnings ratio (P0 / E1) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "6.0x",
+      "B": "8.0x",
+      "C": "12.0x"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Justified Forward P/E = (P0 / E1) = (1 - b) / (r - g) = 0.40 / (0.11 - 0.06) = 0.40 / 0.05 = 8.0x.\nA. Incorrect calculation error.\nC. Incorrect because it uses retention rate 0.60 / 0.05 = 12.0x.",
+    "tags": [
+      "equity",
+      "justified-forward-p/e",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q018",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "A company has common equity market capitalization of $800M, total debt of $300M, cash of $100M, and EBITDA of $160M [Set 10]. The Enterprise Value to EBITDA (EV/EBITDA) multiple is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$6.88x",
+      "B": "$6.25x",
+      "C": "$5.00x"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Enterprise Value (EV) = Market Cap + Debt - Cash = $800M + $300M - $100M = $1,000M. EV / EBITDA = $1,000M / $160M = 6.25x.\nA. Incorrect because cash was not subtracted.\nC. Incorrect because debt was omitted.",
+    "tags": [
+      "equity",
+      "enterprise-value-to-ebitda",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q019",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Equity Valuation: Concepts and Basic Tools",
+    "difficulty": "Medium",
+    "questionText": "In equity valuation, an asset-based valuation model is generally most appropriate for valuing [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "high-growth biotech software startups with substantial intangible intellectual property.",
+      "B": "financial institutions or natural resource enterprises with predominantly tangible, mark-to-market assets.",
+      "C": "advertising agencies with heavy brand equity and human capital."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because asset-based models work best when assets are predominantly tangible and easily valued at market, such as financial institutions, real estate holding companies, and mining firms.\nA. Incorrect because startups hold unrecorded intangible assets.\nC. Incorrect because human capital is difficult to value objectively on a balance sheet.",
+    "tags": [
+      "equity",
+      "asset-based-valuation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q020",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Market Organization and Structure",
+    "difficulty": "Medium",
+    "questionText": "A transaction in which a corporate issuer sells newly created shares directly to an institutional investor via a private placement is executed in the [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "secondary market.",
+      "B": "primary market.",
+      "C": "tertiary call market."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the primary market is the market where new securities are created and sold by the issuer to raise fresh capital.\nA. Incorrect because the secondary market involves trading existing securities between investors.\nC. Incorrect terminology.",
+    "tags": [
+      "equity",
+      "primary-vs-secondary-markets",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q021",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Overview of Equity Securities",
+    "difficulty": "Medium",
+    "questionText": "Participating preference shares differ from non-participating preference shares because participating shares [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "receive additional dividends if common dividends exceed a specified threshold or upon corporate liquidation.",
+      "B": "convert automatically into common shares after five years.",
+      "C": "allow holders to vote on ordinary board member elections."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because participating preference shares entitle holders to receive their fixed preference dividend plus an additional distribution if corporate profits or common dividends exceed specified hurdles.\nB. Incorrect because that describes convertible shares.\nC. Incorrect because voting rights are not implied.",
+    "tags": [
+      "equity",
+      "participating-preference-shares",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q022",
+    "session": 2,
+    "topic": "Equities",
+    "subtopic": "Company Analysis: Past and Present",
+    "difficulty": "Medium",
+    "questionText": "The economic principle that unit costs decline by a predictable percentage as cumulative historical production volume doubles is known as the [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "diminishing marginal returns law.",
+      "B": "experience curve (learning curve) effect.",
+      "C": "monopolistic competition surplus."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the experience curve captures efficiencies gained from cumulative output, learning, specialization, and process redesign as total production volume doubles.\nA. Incorrect because diminishing returns increase marginal costs.\nC. Incorrect terminology.",
+    "tags": [
+      "equity",
+      "experience-curve-and-scale-economies",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q023",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Securities: Defining Elements",
+    "difficulty": "Medium",
+    "questionText": "A floating-rate note (FRN) pays a quarterly coupon based on 90-day SOFR plus a quoted margin of 190 basis points [Set 10]. If 90-day SOFR on the reset date is 4.50%, the annualized coupon rate for the upcoming quarter is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "4.50%",
+      "B": "6.40%",
+      "C": "23.50%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because FRN Coupon Rate = Reference Rate + Quoted Margin = 4.50% + 1.90% = 6.40%.\nA. Incorrect because it ignores quoted margin.\nC. Incorrect basis point conversion.",
+    "tags": [
+      "fixed-income",
+      "floating-rate-notes",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q024",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Securities: Defining Elements",
+    "difficulty": "Medium",
+    "questionText": "A $1,000 par value convertible bond has a conversion price of $48.00 [Set 10]. The conversion ratio (number of common shares per bond) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$16.7",
+      "B": "20.8 shares",
+      "C": "48.0 shares"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Conversion Ratio = Par Value / Conversion Price = $1,000 / $48.00 = 20.8 common shares.\nA. Incorrect calculation error.\nC. Incorrect because that is the conversion price.",
+    "tags": [
+      "fixed-income",
+      "convertible-bonds-conversion-ratio",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q025",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Markets: Issuance and Trading",
+    "difficulty": "Medium",
+    "questionText": "In a repurchase agreement (repo) [Set 10], the party selling the security today and agreeing to buy it back in the future is effectively:",
+    "questionType": "standard",
+    "choices": {
+      "A": "lending funds and receiving collateral.",
+      "B": "borrowing funds and pledging the security as collateral.",
+      "C": "executing an outright forward sale with zero collateral."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the seller in a repo receives cash today and repurchases the security later at a higher price (repo rate), acting as a collateralized cash borrower.\nA. Incorrect because that describes the reverse repo counterparty.\nC. Incorrect because repo is a secured financing transaction.",
+    "tags": [
+      "fixed-income",
+      "repurchase-agreement-mechanics",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q026",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Introduction to Fixed-Income Valuation",
+    "difficulty": "Medium",
+    "questionText": "A 2-year annual coupon bond with a 6.0% coupon rate ($60 in Year 1, $1,060 in Year 2) has a par value of $1,000 [Set 10]. The 1-year spot rate is 4.0% and the 2-year spot rate is 5.0%. The no-arbitrage price of the bond is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$1,000.00",
+      "B": "$1019.14",
+      "C": "$1025.62"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Bond Price = $60 / (1.04)^1 + $1,060 / (1.05)^2 = $57.69 + $961.45 = $1019.14.\nA. Incorrect because it assumes par.\nC. Incorrect because it averages spot rates.",
+    "tags": [
+      "fixed-income",
+      "spot-rate-valuation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q027",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Introduction to Fixed-Income Valuation",
+    "difficulty": "Medium",
+    "questionText": "A bond has a full (dirty) price of $1065.00 and accrued interest of $15.00 [Set 10]. The clean (flat) price quoted by dealers is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$1080.00",
+      "B": "$1050.00",
+      "C": "$1065.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Clean Price = Full Price - Accrued Interest = $1065.00 - $15.00 = $1050.00.\nA. Incorrect because accrued interest is subtracted, not added.\nC. Incorrect because that is the full price.",
+    "tags": [
+      "fixed-income",
+      "clean-vs-dirty-price",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q028",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Introduction to Fixed-Income Valuation",
+    "difficulty": "Medium",
+    "questionText": "An analyst values an illiquid corporate bond using matrix pricing [Set 10]. Matrix pricing is primarily employed when:",
+    "questionType": "standard",
+    "choices": {
+      "A": "interest rate swap curves are inverted.",
+      "B": "the bond is infrequently traded and market prices are unavailable, requiring yields of comparable bonds with similar credit quality and maturity to be interpolated.",
+      "C": "calculating empirical effective duration under high inflation."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because matrix pricing estimates market discount rates and prices for illiquid bonds by interpolating yields from actively traded benchmark bonds of similar credit quality and maturity.\nA. Incorrect because swap curve inversion is irrelevant.\nC. Incorrect because matrix pricing is an estimation tool for illiquid valuations.",
+    "tags": [
+      "fixed-income",
+      "matrix-pricing",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q029",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield Spreads",
+    "difficulty": "Medium",
+    "questionText": "The Zero-Volatility Spread (Z-spread) of a corporate bond is the constant yield spread added to the [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "benchmark government bond yield-to-maturity.",
+      "B": "entire benchmark spot rate yield curve to equate the bond's discounted cash flows to its market price.",
+      "C": "swap floating rate to reflect credit default risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the Z-spread is the single constant spread added to each spot rate along the benchmark Treasury spot curve to make discounted cash flows equal the bond's market price.\nA. Incorrect because that is the G-spread.\nC. Incorrect because that is the swap spread.",
+    "tags": [
+      "fixed-income",
+      "z-spread-definition",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q030",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Yield Spreads",
+    "difficulty": "Medium",
+    "questionText": "For a callable bond, compared with its Z-spread, the Option-Adjusted Spread (OAS) will be [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "higher than the Z-spread.",
+      "B": "lower than the Z-spread, because OAS removes the cost of the call option granted to the issuer.",
+      "C": "identical to the Z-spread under all yield scenarios."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because for a callable bond, the investor is short the call option to the issuer. OAS = Z-spread - Option Cost, so OAS is strictly lower than Z-spread.\nA. Incorrect because putable bonds have OAS > Z-spread.\nC. Incorrect because embedded options cause Z-spread and OAS to diverge.",
+    "tags": [
+      "fixed-income",
+      "option-adjusted-spread-(oas)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q031",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "The Term Structure and Interest Rate Dynamics",
+    "difficulty": "Medium",
+    "questionText": "The 1-year spot rate is S1 = 4.0% and the 2-year spot rate is S2 = 5.8% [Set 10]. The implied 1-year forward rate one year from today (1y1y) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.80%",
+      "B": "7.63%",
+      "C": "8.70%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because (1 + S2)^2 = (1 + S1) * (1 + 1y1y). Thus, 1y1y = (1 + S2)^2 / (1 + S1) - 1 = (1.058)^2 / 1.04 - 1 = 7.63%.\nA. Incorrect because simple subtraction ignores compounding.\nC. Incorrect calculation error.",
+    "tags": [
+      "fixed-income",
+      "forward-rate-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q032",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "The Term Structure and Interest Rate Dynamics",
+    "difficulty": "Medium",
+    "questionText": "The Liquidity Preference Theory of the term structure posits that [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "forward rates reflect purely unbiased expectations of future spot rates.",
+      "B": "investors demand an additional liquidity premium for holding longer-term bonds due to greater interest rate risk, implying an upward bias to yield curves.",
+      "C": "borrowers and lenders are strictly confined to specific maturity segments without cross-market substitution."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because liquidity preference theory argues that longer maturities require higher yields (liquidity premiums) to compensate risk-averse investors for price volatility.\nA. Incorrect because that describes pure expectations theory.\nC. Incorrect because that describes segmented markets theory.",
+    "tags": [
+      "fixed-income",
+      "term-structure-theories",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q033",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Sources of Return and Risk",
+    "difficulty": "Medium",
+    "questionText": "A bond has a Macaulay duration of 7.5 years and a yield-to-maturity of 8.0% with annual compounding [Set 10]. The Modified duration is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "7.50 years",
+      "B": "6.94 years",
+      "C": "8.10 years"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Modified Duration = Macaulay Duration / (1 + y) = 7.5 / (1 + 0.080) = 6.94 years.\nA. Incorrect because that is Macaulay duration.\nC. Incorrect because it multiplies instead of divides.",
+    "tags": [
+      "fixed-income",
+      "macaulay-vs-modified-duration",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q034",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Sources of Return and Risk",
+    "difficulty": "Medium",
+    "questionText": "A bond is currently priced at $1,000. If yields increase by 20 basis points (Delta y = 0.0020), the price falls to $985. If yields decrease by 20 basis points, the price rises to $1,016 [Set 10]. The approximate modified duration is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "6.50",
+      "B": "7.75",
+      "C": "9.25"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because ApproxModDur = (P_minus - P_plus) / [2 * P0 * Delta y] = ($1,016 - $985) / [2 * $1,000 * 0.0020] = $31 / $4.00 = 7.75.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tags": [
+      "fixed-income",
+      "approximate-modified-duration",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q035",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Sources of Return and Risk",
+    "difficulty": "Medium",
+    "questionText": "A bond has a modified duration of 8.0 and a convexity of 120.0 [Set 10]. If interest rates decrease by 100 basis points (Delta y = -0.01), the estimated percentage price change including the convexity adjustment is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "+8.00%",
+      "B": "8.60%",
+      "C": "+7.60%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because %Delta P = -ModDur * Delta y + 0.5 * Convexity * (Delta y)^2 = -8.0 * (-0.01) + 0.5 * 120.0 * (0.0001) = +8.0% + 0.60% = 8.60%.\nA. Incorrect because it omits convexity.\nC. Incorrect sign on convexity.",
+    "tags": [
+      "fixed-income",
+      "convexity-adjustment",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q036",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Sources of Return and Risk",
+    "difficulty": "Medium",
+    "questionText": "A callable bond exhibits negative convexity at low interest rate levels primarily because [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "default probability increases as interest rates fall.",
+      "B": "price appreciation is capped by the call price, as the issuer is highly likely to exercise the call option.",
+      "C": "duration increases dramatically as interest rates decline."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because at low interest rates, the embedded call option limits upside price gains, causing the price-yield curve to become concave (negative convexity).\nA. Incorrect because credit default is not the cause.\nC. Incorrect because duration actually shortens toward call maturity.",
+    "tags": [
+      "fixed-income",
+      "negative-convexity-of-callable-bonds",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q037",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Credit Analysis: Fundamentals",
+    "difficulty": "Medium",
+    "questionText": "A corporate bond has a Probability of Default (PD) of 4.5% and a Recovery Rate of 40% (Loss Given Default LGD = 60%) [Set 10]. The Expected Loss is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "4.50%",
+      "B": "2.70%",
+      "C": "1.80%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Expected Loss = Probability of Default * Loss Given Default = PD * (1 - Recovery Rate) = 4.5% * (1 - 0.40) = 2.70%.\nA. Incorrect because it assumes zero recovery.\nC. Incorrect because it multiplies by recovery rate.",
+    "tags": [
+      "fixed-income",
+      "expected-loss-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q038",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Credit Analysis: Fundamentals",
+    "difficulty": "Medium",
+    "questionText": "Credit rating agencies use modifier notches (e.g. AA+, AA, AA-) within letter rating categories [Set 10] to indicate:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the currency denomination of the debt issue.",
+      "B": "relative standing and creditworthiness within a broad rating band.",
+      "C": "the liquidity and bid-ask spread of the bond issue."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because notches (+ / - or 1 / 2 / 3) distinguish relative standing and credit quality within a major letter grade rating class.\nA. Incorrect because currency is unrelated.\nC. Incorrect because ratings measure creditworthiness, not liquidity.",
+    "tags": [
+      "fixed-income",
+      "credit-rating-notch-vs-transition",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q039",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Asset-Backed Securities (ABS) Instrument and Market Features",
+    "difficulty": "Medium",
+    "questionText": "In a falling interest rate environment, mortgage-backed securities (MBS) experience heightened [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "extension risk.",
+      "B": "contraction risk, as homeowners refinance mortgages at lower rates, shortening MBS duration.",
+      "C": "credit upgrade risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because falling interest rates induce homeowners to prepay and refinance mortgages, returning cash early and shortening average life (contraction risk).\nA. Incorrect because extension risk occurs when rates rise.\nC. Incorrect terminology.",
+    "tags": [
+      "fixed-income",
+      "prepayment-risk",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q040",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Asset-Backed Securities (ABS) Instrument and Market Features",
+    "difficulty": "Medium",
+    "questionText": "In a Collateralized Mortgage Obligation (CMO) with Planned Amortization Class (PAC) tranches and support tranches [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "support tranches absorb prepayment risk first, providing predictable cash flows to PAC tranches within a specified prepayment collar.",
+      "B": "PAC tranches absorb all initial default and prepayment losses.",
+      "C": "support tranches are completely insulated from extension risk."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because support tranches absorb contraction and extension risk first, protecting PAC tranches from prepayment volatility as long as prepayments remain within the collar.\nB. Incorrect because support tranches protect PACs.\nC. Incorrect because support tranches absorb the risk.",
+    "tags": [
+      "fixed-income",
+      "cmo-tranche-structures",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q041",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Fixed-Income Securities: Defining Elements",
+    "difficulty": "Medium",
+    "questionText": "A Treasury Inflation-Protected Security (TIPS) pays a fixed real coupon of 2.0% on an inflation-adjusted principal [Set 10]. If the CPI increases by 3.0% in Year 1, the semiannual coupon payment on a $1,000 original par bond is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$10.00",
+      "B": "$10.30",
+      "C": "$15.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Inflation-adjusted principal = $1,000 * (1 + 0.03) = $1,030. Semiannual coupon = $1,030 * (2.0% / 2) = $1,030 * 1.0% = $10.30.\nA. Incorrect because it ignores inflation adjustment ($1,000 * 1% = $10).\nC. Incorrect calculation error.",
+    "tags": [
+      "fixed-income",
+      "inflation-linked-bonds-(tips)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q042",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Credit Analysis: Fundamentals",
+    "difficulty": "Medium",
+    "questionText": "In traditional credit analysis, evaluating an issuer's governance, management track record, and integrity falls under the credit category of [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Capacity.",
+      "B": "Character.",
+      "C": "Collateral."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Character evaluates the borrower's integrity, management quality, governance history, and willingness to repay obligations.\nA. Incorrect because Capacity assesses financial cash flow ability.\nC. Incorrect because Collateral assesses pledged assets.",
+    "tags": [
+      "fixed-income",
+      "four-cs-of-credit",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q043",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Introduction to Fixed-Income Valuation",
+    "difficulty": "Medium",
+    "questionText": "A key assumption underlying the calculation of a bond's Yield to Maturity (YTM) is that [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "interest rates will remain unchanged across the yield curve.",
+      "B": "all coupon cash flows are reinvested at the bond's calculated Yield to Maturity until the bond matures.",
+      "C": "the bond will be sold at par value two years before maturity."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because YTM represents the internal rate of return, which implicitly assumes all intermediate coupon payments are reinvested at the YTM rate until maturity.\nA. Incorrect because yield curves can change.\nC. Incorrect because YTM assumes holding to final maturity.",
+    "tags": [
+      "fixed-income",
+      "yield-to-maturity-assumption",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q044",
+    "session": 2,
+    "topic": "Fixed Income",
+    "subtopic": "Sources of Return and Risk",
+    "difficulty": "Medium",
+    "questionText": "If an institutional investor's investment horizon is longer than the Macaulay duration of their bond portfolio (positive duration gap) [Set 10], the investor is most exposed to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "price risk from rising interest rates.",
+      "B": "reinvestment risk from falling interest rates.",
+      "C": "liquidity freeze risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because when investment horizon > duration, reinvestment risk dominates price risk. If rates fall, coupons are reinvested at lower yields, reducing total terminal wealth.\nA. Incorrect because price risk dominates when horizon < duration.\nC. Incorrect terminology.",
+    "tags": [
+      "fixed-income",
+      "duration-gap",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q045",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Derivative Markets and Instruments",
+    "difficulty": "Medium",
+    "questionText": "A central clearinghouse that acts as the buyer to every seller and the seller to every buyer in futures markets [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "maximizes bilateral counterparty credit risk.",
+      "B": "eliminates bilateral counterparty risk through novation and daily settlement.",
+      "C": "prohibits institutional participation."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because clearinghouses novate contracts, stepping between counterparties to guarantee contract performance and mitigate credit risk.\nA. Incorrect because credit risk is reduced.\nC. Incorrect because institutional investors heavily participate.",
+    "tags": [
+      "derivatives",
+      "exchange-traded-vs-otc",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q046",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Forward Commitments",
+    "difficulty": "Medium",
+    "questionText": "An investor enters into a long forward contract at a forward price F0 = $120. At expiration T, the underlying asset spot price is ST = $135 [Set 10]. The payoff to the long forward position is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-$15.00",
+      "B": "+$15.00",
+      "C": "+$115.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Long Forward Payoff = ST - F0 = $115 - $100 = +$15.00.\nA. Incorrect because that is the short forward payoff.\nC. Incorrect because that is the spot price.",
+    "tags": [
+      "derivatives",
+      "forward-contract-payoff",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q047",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Forward Commitments",
+    "difficulty": "Medium",
+    "questionText": "A futures contract has an initial margin of $5,000 and a maintenance margin of $3,500 [Set 10]. Following an adverse price move, the trader's margin account balance drops to $3,200. The variation margin required to be deposited is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$300",
+      "B": "$1,800",
+      "C": "$5,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because when balance falls below maintenance margin ($3,500), the investor must deposit variation margin to restore the account back to the INITIAL margin ($5,000): $5,000 - $3,200 = $1,800.\nA. Incorrect because restoring to maintenance margin ($300) is a common misconception.\nC. Incorrect because the existing balance is retained.",
+    "tags": [
+      "derivatives",
+      "futures-margin-call",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q048",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Forward Commitments",
+    "difficulty": "Medium",
+    "questionText": "In a plain vanilla fixed-for-floating interest rate swap [Set 10], on each settlement date, the two counterparties:",
+    "questionType": "standard",
+    "choices": {
+      "A": "exchange full notional principal amounts.",
+      "B": "net the fixed interest cash flow against the floating interest cash flow, with only the net difference transferred.",
+      "C": "liquidate the contract at fair market value."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because interest rate swaps involve no principal exchange; only the net difference between the fixed and floating rate cash flows is settled.\nA. Incorrect because notional is never exchanged.\nC. Incorrect because swaps continue until maturity.",
+    "tags": [
+      "derivatives",
+      "interest-rate-swaps",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q049",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "An investor purchases a European call option with strike price X = $70 for a premium of $4.00 [Set 10]. If the underlying stock price at expiration is $62, the net profit per share is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$-8.00",
+      "B": "$-12.00",
+      "C": "$58.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Call Payoff = max(0, ST - X) = max(0, $62 - $70) = $-8.00. Net Profit = Payoff - Premium = $-8.00 - $4.00 = $-12.00.\nA. Incorrect because it ignores option premium paid.\nC. Incorrect calculation error.",
+    "tags": [
+      "derivatives",
+      "option-payoffs",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q050",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "A put option with strike price $70 when the underlying asset trades at $62 is best described as [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "at-the-money.",
+      "B": "in-the-money.",
+      "C": "out-of-the-money."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a put option is in-the-money when the strike price exceeds the underlying asset price (X > S: $70 > $62).\nA. Incorrect because at-the-money requires S = X.\nC. Incorrect because out-of-the-money requires S > X.",
+    "tags": [
+      "derivatives",
+      "moneyness",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q051",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "Holding all other variables constant, an increase in underlying asset price volatility will [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "increase the value of both call and put options.",
+      "B": "increase call option values and decrease put option values.",
+      "C": "decrease both call and put option values."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because higher volatility increases upside potential while option downside remains truncated at zero, increasing the value of both calls and puts.\nB. Incorrect because puts also gain from volatility.\nC. Incorrect because options benefit from volatility.",
+    "tags": [
+      "derivatives",
+      "factors-affecting-option-prices",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q052",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "An American-style equity call option on a non-dividend paying stock [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "should be exercised early if it moves deeply in-the-money.",
+      "B": "should never be exercised early prior to expiration because its live market value exceeds its exercise value.",
+      "C": "has a lower value than an identical European call option."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because on non-dividend paying stocks, the time value of an American call is always positive; selling the option captures more value than early exercise.\nA. Incorrect because early exercise sacrifices remaining time value.\nC. Incorrect because American options are worth >= European options.",
+    "tags": [
+      "derivatives",
+      "american-vs-european-exercise",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q053",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Arbitrage and Replication",
+    "difficulty": "Medium",
+    "questionText": "A non-dividend-paying stock currently trades at S0 = $58.00. The 1-year risk-free rate is 6.0% with continuous compounding [Set 10]. The no-arbitrage 1-year forward price is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$61.48",
+      "B": "$61.59",
+      "C": "$54.62"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because F0 = S0 * e^(r*T) = $58.00 * e^(0.06*1) = $61.59.\nA. Incorrect because it uses discrete annual compounding.\nC. Incorrect because it discounts instead of compounding.",
+    "tags": [
+      "derivatives",
+      "no-arbitrage-forward-price",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q054",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Arbitrage and Replication",
+    "difficulty": "Medium",
+    "questionText": "Gold spot price is $2,000/oz. The 1-year risk-free interest rate is 5.0% and annual storage costs are $40/oz payable at year-end [Set 10]. The 1-year forward price is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$2,060",
+      "B": "$2,140",
+      "C": "$2,180"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Forward Price = S0 * (1 + r) + Storage Costs = $2,000 * 1.05 + $40 = $2,100 + $40 = $2,140.\nA. Incorrect because storage costs were subtracted: $2,100 - $40 = $2,060.\nC. Incorrect calculation error.",
+    "tags": [
+      "derivatives",
+      "forward-price-with-storage-costs",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q055",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Arbitrage and Replication",
+    "difficulty": "Medium",
+    "questionText": "A trader entered into a 1-year forward contract six months ago at F0 = $100. Today (t = 0.5), the spot price is $110 and the risk-free rate is 4.0% [Set 10]. The value of the long forward contract today is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$10.00",
+      "B": "$11.94",
+      "C": "$8.02"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Value Vt = St - F0 / (1 + r)^(T - t) = $110 - $100 / (1.04)^0.5 = $110 - $98.06 = $11.94.\nA. Incorrect because it ignores time value of money on forward price.\nC. Incorrect because it compounds F0.",
+    "tags": [
+      "derivatives",
+      "value-of-forward-during-life",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q056",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "According to put-call parity for European options [Set 10], a fiduciary call portfolio consisting of a call option plus a risk-free bond (C + X / (1 + r)^T) is identical to a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "covered call portfolio (S - C).",
+      "B": "protective put portfolio (S + P).",
+      "C": "short straddle position."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Put-Call Parity establishes that Fiduciary Call (Call + Present Value of Strike) equals Protective Put (Stock + Put): C + X / (1+r)^T = S + P.\nA. Incorrect because covered call is long stock plus short call.\nC. Incorrect because straddles involve calls and puts with same strike.",
+    "tags": [
+      "derivatives",
+      "put-call-parity",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q057",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "Using put-call parity [Set 10], an investor can construct a synthetic long stock position by:",
+    "questionType": "standard",
+    "choices": {
+      "A": "buying a call option, buying a put option, and borrowing at the risk-free rate.",
+      "B": "buying a call option, selling a put option, and buying a zero-coupon risk-free bond (C - P + PV(X)).",
+      "C": "selling a call option and buying a put option."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because rearranging put-call parity (S = C - P + PV(X)) shows that a synthetic stock is created by buying a call, selling a put (same strike and maturity), and buying a risk-free bond.\nA. Incorrect because that creates a long straddle.\nC. Incorrect because that creates a synthetic short stock.",
+    "tags": [
+      "derivatives",
+      "synthetic-long-stock",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q058",
+    "session": 2,
+    "topic": "Derivatives and Risk Management",
+    "subtopic": "Contingent Claims",
+    "difficulty": "Medium",
+    "questionText": "An investor executes a covered call strategy by owning stock at $50 and selling an out-of-the-money call option with strike X = $55 for a $3 premium [Set 10]. The maximum potential profit per share is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$3.00",
+      "B": "$8.00",
+      "C": "unlimited"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Max Profit = (Strike - Purchase Price) + Premium = ($55 - $50) + $3 = $5 + $3 = $8.00 per share.\nA. Incorrect because it reflects only the premium received.\nC. Incorrect because upside profit is capped at the strike price.",
+    "tags": [
+      "derivatives",
+      "covered-call-strategy",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q059",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "Compared with traditional public equity and fixed-income assets, alternative investments are generally characterized by [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "higher liquidity, lower transaction costs, and daily transparent pricing.",
+      "B": "lower correlation with traditional asset classes, illiquidity premiums, and higher fee structures.",
+      "C": "strict regulatory oversight and zero lockup periods."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because alternatives offer diversification through low correlation, illiquidity premiums for locked capital, and specialized fee structures (2 and 20).\nA. Incorrect because alternatives are illiquid with high costs.\nC. Incorrect because alternatives have lighter regulation and multi-year lockups.",
+    "tags": [
+      "alternatives",
+      "alternative-characteristics",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q060",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "A hedge fund manages $100M at start of year and ends at $128M before fees [Set 10]. The fund charges a 2% management fee on ending assets and a 20% incentive fee on net return above a high-water mark of $100M. The incentive fee is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$5.60M",
+      "B": "$5.09M",
+      "C": "$4.00M"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because management fee = 2% * $128M = $2.56M. Net assets before incentive fee = $125.44M. Incentive fee = 20% * ($125.44M - $100M) = $5.09M.\nA. Incorrect because it calculates fee gross of management fees.\nC. Incorrect calculation error.",
+    "tags": [
+      "alternatives",
+      "hedge-fund-fee-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q061",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "In private equity fund distribution waterfalls [Set 10], a European (whole-fund) waterfall differs from an American (deal-by-deal) waterfall because the European waterfall:",
+    "questionType": "standard",
+    "choices": {
+      "A": "distributes incentive carry to the GP on each profitable exit before the LP capital is fully returned.",
+      "B": "requires that limited partners receive all invested capital and preferred return across the entire fund before the general partner receives any carried interest.",
+      "C": "eliminates the need for any clawback provisions."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because European (whole-fund) waterfalls require 100% of contributed capital and hurdle returns across all fund investments to be returned to LPs before GP carry begins.\nA. Incorrect because that describes American waterfalls.\nC. Incorrect because clawback clauses remain common.",
+    "tags": [
+      "alternatives",
+      "hurdle-rates-and-waterfalls",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q062",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "A hedge fund manager who simultaneously buys undervalued convertible bonds and shorts the underlying common stock to hedge equity market risk is employing a [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "global macro strategy.",
+      "B": "convertible arbitrage (relative value) strategy.",
+      "C": "distressed debt event-driven strategy."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because convertible arbitrage is a relative value strategy that profits from mispricings between convertible securities and the underlying common stock while hedging market exposure.\nA. Incorrect because macro trades currencies and rates.\nC. Incorrect because distressed trades bankrupt debt.",
+    "tags": [
+      "alternatives",
+      "hedge-fund-strategies",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q063",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "In a Leveraged Buyout (LBO) transaction [Set 10], the financial sponsor primarily creates value through:",
+    "questionType": "standard",
+    "choices": {
+      "A": "high leverage that magnifies equity returns, operating cash flow improvements, and debt paydown.",
+      "B": "issuing speculative public penny stock offerings.",
+      "C": "eliminating corporate governance boards."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because LBOs utilize financial leverage (60-80% debt), revenue and margin expansion, and cash flow generation to pay down debt, magnifying equity returns upon exit.\nB. Incorrect because LBOs take companies private.\nC. Incorrect because governance is tightened.",
+    "tags": [
+      "alternatives",
+      "private-equity-lbo",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q064",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "Which of the following private equity exit routes typically provides the fastest complete cash realization for the private equity fund [Set 10]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Initial Public Offering (IPO) subject to a 180-day lockup.",
+      "B": "Outright trade sale to a strategic corporate acquirer for 100% cash.",
+      "C": "Dividend recapitalization borrowing facility."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a trade sale to a strategic buyer for all-cash provides immediate, complete liquidity and full exit with zero lockup restrictions.\nA. Incorrect because IPOs involve lockup periods and gradual share sales.\nC. Incorrect because dividend recaps provide partial cash while maintaining equity ownership.",
+    "tags": [
+      "alternatives",
+      "private-equity-exit-routes",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q065",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "Private direct lending to middle-market corporate borrowers is generally characterized by [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "unsecured fixed-rate junior subordinated notes.",
+      "B": "senior secured floating-rate debt with protective maintenance financial covenants.",
+      "C": "daily redemption liquidity on public exchanges."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because direct lending typically comprises senior secured floating-rate loans with protective covenants tailored directly between private credit lenders and borrowers.\nA. Incorrect because direct lending is senior secured.\nC. Incorrect because private credit is illiquid.",
+    "tags": [
+      "alternatives",
+      "private-debt-direct-lending",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q066",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Real Estate",
+    "difficulty": "Medium",
+    "questionText": "A commercial office property generates a constant Net Operating Income (NOI) of $1600000 per year [Set 10]. If the prevailing market capitalization rate is 6.0%, the estimated property value using the direct capitalization method is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$96,000",
+      "B": "$26,666,667",
+      "C": "$20,000,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Property Value = Net Operating Income / Capitalization Rate = $1,600,000 / 0.06 = $26,666,667.\nA. Incorrect because it multiplies by cap rate.\nC. Incorrect because it uses an 8% cap rate.",
+    "tags": [
+      "alternatives",
+      "cap-rate-valuation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q067",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Real Estate",
+    "difficulty": "Medium",
+    "questionText": "Which of the following vehicles provides individual retail investors with liquid, publicly traded equity exposure to diversified real estate portfolios [Set 10]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Private equity open-ended commingled funds.",
+      "B": "Real Estate Investment Trusts (REITs).",
+      "C": "Direct whole-property commercial deeds."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because publicly traded REITs trade on stock exchanges like equities, providing liquid, pass-through fractional ownership of commercial property portfolios.\nA. Incorrect because private funds are illiquid.\nC. Incorrect because direct property deeds are illiquid and lumpy.",
+    "tags": [
+      "alternatives",
+      "forms-of-real-estate-ownership",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q068",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Commodities",
+    "difficulty": "Medium",
+    "questionText": "The three distinct components of total return from an investment in collateralized commodity futures contracts are [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "coupon return, capital gains, and foreign currency return.",
+      "B": "spot price return, roll yield (return from rolling expiring contracts), and collateral yield (interest on margin cash).",
+      "C": "dividend return, storage yield, and convenience yield."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because total return on fully collateralized commodity futures = Spot Return + Roll Yield + Collateral Return (risk-free yield earned on margin cash).\nA. Incorrect because commodities pay no coupons.\nC. Incorrect because commodities pay no dividends.",
+    "tags": [
+      "alternatives",
+      "sources-of-commodity-futures-return",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q069",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Commodities",
+    "difficulty": "Medium",
+    "questionText": "When commodity futures prices are lower than the spot price (F < S0) and forward contracts trade at a discount [Set 10], the market is said to be in:",
+    "questionType": "standard",
+    "choices": {
+      "A": "contango with a negative roll yield.",
+      "B": "backwardation with a positive roll yield for long futures investors.",
+      "C": "perfect equilibrium with zero convenience yield."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because backwardation occurs when futures prices trade below spot (F < S), typically due to high convenience yield, generating a positive roll yield as contracts roll up to spot at maturity.\nA. Incorrect because contango is F > S with negative roll yield.\nC. Incorrect because backwardation implies high convenience yield.",
+    "tags": [
+      "alternatives",
+      "contango-vs-backwardation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q070",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "Compared with Brownfield infrastructure investments (existing operational assets) [Set 10], Greenfield infrastructure projects generally feature:",
+    "questionType": "standard",
+    "choices": {
+      "A": "higher construction risk, longer lead times to cash generation, and higher required rates of return.",
+      "B": "predictable immediate cash flow yields and lower operational risk.",
+      "C": "zero regulatory or environmental permitting risks."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Greenfield involves designing and constructing new assets from scratch, entailing substantial development and construction risk before generating revenues.\nB. Incorrect because that describes Brownfield.\nC. Incorrect because Greenfield faces extensive permitting hurdles.",
+    "tags": [
+      "alternatives",
+      "infrastructure-greenfield-vs-brownfield",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q071",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "In the context of alternative digital assets [Set 10], distributed ledger technology (blockchain) primarily provides:",
+    "questionType": "standard",
+    "choices": {
+      "A": "a centralized server governed by a single clearing intermediary.",
+      "B": "a decentralized, cryptographically secure consensus mechanism for recording transactions without a central intermediary.",
+      "C": "guaranteed immunity from market price volatility."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because distributed ledger technology uses cryptographic hashing and decentralized consensus algorithms to record and verify transactions across peer-to-peer nodes without central authorities.\nA. Incorrect because blockchain is decentralized.\nC. Incorrect because digital assets remain highly volatile.",
+    "tags": [
+      "alternatives",
+      "digital-assets-and-tokenization",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q072",
+    "session": 2,
+    "topic": "Alternative Investments",
+    "subtopic": "Alternative Investment Features and Methods",
+    "difficulty": "Medium",
+    "questionText": "A clawback provision in a private equity partnership agreement protects limited partners by [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "requiring the general partner to return previously distributed carried interest if later fund investments produce aggregate losses.",
+      "B": "capping annual management fees at 1.0%.",
+      "C": "prohibiting LPs from exiting before fund liquidation."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because a clawback clause requires the GP to return past carry payments if subsequent investment losses result in the GP having received more than their contractual share of total fund profits.\nA. Incorrect because fees are separate.\nC. Incorrect because lockups govern exits.",
+    "tags": [
+      "alternatives",
+      "clawback-provision",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q073",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Management: An Overview",
+    "difficulty": "Medium",
+    "questionText": "The primary economic justification for the portfolio approach to investing is that [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "combining securities with less than perfect correlation reduces overall portfolio risk without proportionally sacrificing expected return.",
+      "B": "eliminating systematic market risk entirely.",
+      "C": "achieving 100% tax efficiency across all holding accounts."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because diversification across imperfectly correlated assets reduces unsystematic (specific) variance while preserving expected returns.\nB. Incorrect because systematic risk cannot be eliminated through diversification.\nC. Incorrect because tax efficiency is an operational benefit, not the core portfolio rationale.",
+    "tags": [
+      "portfolio-management",
+      "portfolio-approach",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q074",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "An investor allocates 60% of capital to Asset 1 with expected return 12.0% and 40% to Asset 2 with expected return 9.0% [Set 10]. The expected portfolio return is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "9.50%",
+      "B": "10.80%",
+      "C": "10.50%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because E(Rp) = w1 * E(R1) + w2 * E(R2) = 0.60 * 12.0% + 0.40 * 9.0% = 7.20% + 3.60% = 10.80%.\nA. Incorrect calculation error.\nC. Incorrect because it assumes equal weighting.",
+    "tags": [
+      "portfolio-management",
+      "portfolio-expected-return",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q075",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "A two-asset portfolio holds 50% Asset A (sigma = 15%) and 50% Asset B (sigma = 25%). If the correlation coefficient is -1.0 (perfect negative correlation) [Set 10], the portfolio standard deviation is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.00%",
+      "B": "5.00%",
+      "C": "10.00%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because when rho = -1.0, sigma_p = |w_A * sigma_A - w_B * sigma_B| = |0.50 * 15% - 0.50 * 25%| = |7.5% - 12.5%| = 5.0%.\nA. Incorrect because weights would need to be 25/(15+25) = 62.5% in A and 37.5% in B to reach 0%.\nC. Incorrect calculation error.",
+    "tags": [
+      "portfolio-management",
+      "two-asset-portfolio-variance",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q076",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "On a graph with expected return on the vertical axis and standard deviation on the horizontal axis [Set 10], the Markowitz Efficient Frontier represents portfolios that:",
+    "questionType": "standard",
+    "choices": {
+      "A": "have the highest standard deviation for any given level of expected return.",
+      "B": "maximize expected return for a given level of risk, or minimize risk for a given level of expected return.",
+      "C": "consist entirely of risk-free cash equivalents."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the Markowitz efficient frontier is the set of optimal risky portfolios offering the maximum expected return for each level of standard deviation.\nA. Incorrect because efficient portfolios minimize, not maximize, risk.\nC. Incorrect because the Markowitz frontier consists exclusively of risky assets.",
+    "tags": [
+      "portfolio-management",
+      "markowitz-efficient-frontier",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q077",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "An investor with a risk-aversion coefficient of A = 5.0 evaluates a portfolio with expected return 10.0% and standard deviation 16.0% [Set 10]. Using the standard mean-variance utility formula U = E(R) - 0.5 * A * sigma^2, the investor's utility score is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.1000",
+      "B": "0.0360",
+      "C": "-0.7000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because U = E(R) - 0.5 * A * sigma^2 = 0.10 - 0.5 * 5.0 * (0.0256) = 0.10 - 0.0640 = 0.0360.\nA. Incorrect because it ignores risk.\nC. Incorrect because it fails to square standard deviation.",
+    "tags": [
+      "portfolio-management",
+      "investor-utility-function",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q078",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part I",
+    "difficulty": "Medium",
+    "questionText": "The Capital Allocation Line (CAL) is constructed by combining [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "a risk-free asset with an optimal portfolio of risky assets.",
+      "B": "two mutually exclusive risky assets.",
+      "C": "the market portfolio with cash debt."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because the CAL represents all linear risk-return combinations formed by allocating capital between a risk-free asset and an optimal risky portfolio.\nB. Incorrect because CAL requires a risk-free asset.\nC. Incorrect because CML specifically combines the market portfolio.",
+    "tags": [
+      "portfolio-management",
+      "capital-allocation-line-(cal)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q079",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "The Capital Market Line (CML) plots expected return against [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Beta (systematic risk).",
+      "B": "Total risk (standard deviation) for fully efficient portfolios.",
+      "C": "Downside semivariance only."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the CML is the CAL where the risky portfolio is the market portfolio; it plots expected return against total risk (standard deviation sigma) and applies strictly to efficient portfolios.\nA. Incorrect because SML plots return against Beta.\nC. Incorrect terminology.",
+    "tags": [
+      "portfolio-management",
+      "capital-market-line-(cml)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q080",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "A stock has a standard deviation of 24%, the market portfolio standard deviation is 16%, and their correlation coefficient is 0.80 [Set 10]. The stock's Beta is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.80",
+      "B": "1.20",
+      "C": "0.53"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Beta = [Cov(i, m)] / sigma_m^2 = [rho * sigma_i * sigma_m] / sigma_m^2 = rho * (sigma_i / sigma_m) = 0.80 * (0.24 / 0.16) = 1.20.\nA. Incorrect because it equals correlation.\nC. Incorrect because it inverts standard deviation ratio.",
+    "tags": [
+      "portfolio-management",
+      "beta-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q081",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "If the risk-free rate is 3.5%, expected market return E(Rm) is 9.5%, and a stock has Beta = 1.60 [Set 10], the CAPM required return is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "9.50%",
+      "B": "13.10%",
+      "C": "15.20%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because E(R) = Rf + Beta * [E(Rm) - Rf] = 3.5% + 1.60 * (9.5% - 3.5%) = 3.5% + 1.60 * 6.0% = 13.10%.\nA. Incorrect because that is the market return.\nC. Incorrect because it multiplies Beta by total market return.",
+    "tags": [
+      "portfolio-management",
+      "capm-security-market-line",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q082",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "An analyst calculates that a stock's required return based on the CAPM is 11.0%. The analyst independently forecasts the stock will earn an actual return of 13.5% [Set 10]. On the Security Market Line (SML) graph, the stock plots:",
+    "questionType": "standard",
+    "choices": {
+      "A": "below the SML and is considered overvalued.",
+      "B": "above the SML and is considered undervalued.",
+      "C": "directly on the SML and is fairly priced."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because if estimated return (13.5%) exceeds required return (11.0%), the stock plots above the SML, offers positive Jensen's alpha, and is undervalued (a Buy).\nA. Incorrect because stocks plotting below the SML are overvalued.\nC. Incorrect because returns differ.",
+    "tags": [
+      "portfolio-management",
+      "sml-undervalued-vs-overvalued",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q083",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "When evaluating the historical performance of a fund that represents an investor's entire aggregate wealth (undiversified in any other assets) [Set 10], the most appropriate risk-adjusted performance metric is the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Treynor ratio.",
+      "B": "Sharpe ratio.",
+      "C": "Information ratio."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the Sharpe ratio evaluates excess return per unit of total risk (standard deviation). For an investor whose entire wealth is in the fund, total risk is the relevant risk measure.\nA. Incorrect because Treynor uses Beta, appropriate only when the fund is added to a diversified portfolio.\nC. Incorrect because Information ratio evaluates active risk vs a benchmark.",
+    "tags": [
+      "portfolio-management",
+      "sharpe-vs-treynor-ratio",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q084",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Portfolio Risk and Return: Part II",
+    "difficulty": "Medium",
+    "questionText": "A portfolio achieves an annual return of 14.0% with Beta = 1.30 [Set 10]. The risk-free rate is 3.0% and market return is 11.0%. Jensen's alpha for this portfolio is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "3.00%",
+      "B": "0.60%",
+      "C": "-0.30%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Jensen's Alpha = Rp - [Rf + Beta * (Rm - Rf)] = 14.0% - [3.0% + 1.30 * 8.0%] = 14.0% - [13.40%] = 0.60%.\nA. Incorrect because it ignores Beta risk.\nC. Incorrect because it omits risk-free rate.",
+    "tags": [
+      "portfolio-management",
+      "jensen's-alpha-calculation",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q085",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "In constructing an Investment Policy Statement (IPS) [Set 10], the two fundamental elements that comprise the investor's objectives are:",
+    "questionType": "standard",
+    "choices": {
+      "A": "liquidity constraints and tax status.",
+      "B": "return objective and risk objective (risk tolerance).",
+      "C": "asset allocation and broker execution instructions."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because an IPS is divided into Objectives (risk and return) and Constraints (time horizon, taxes, liquidity, legal/regulatory, unique circumstances).\nA. Incorrect because liquidity and taxes are constraints.\nC. Incorrect because allocation is an execution output.",
+    "tags": [
+      "portfolio-management",
+      "investment-policy-statement-(ips)-components",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q086",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "A wealthy 35-year-old software executive with substantial liquid financial assets and a 30-year horizon states a psychological preference to hold only cash to avoid sleepless nights [Set 10]. The adviser should conclude that the client has:",
+    "questionType": "standard",
+    "choices": {
+      "A": "low ability and low willingness to bear risk.",
+      "B": "high ability to bear risk, but low willingness to bear risk.",
+      "C": "low ability to bear risk, but high willingness to bear risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because ability to take risk is determined objectively by time horizon and wealth (long horizon and high wealth = high ability), while willingness is subjective psychology (fear of loss = low willingness).\nA. Incorrect because wealth gives high ability.\nC. Incorrect because ability is high.",
+    "tags": [
+      "portfolio-management",
+      "ability-vs-willingness-to-take-risk",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q087",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "An endowment fund is legally mandated by its donor charter to distribute 5% of its portfolio value annually to fund undergraduate student scholarships [Set 10]. In the IPS, this 5% distribution requirement is classified as a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "time horizon constraint.",
+      "B": "liquidity constraint.",
+      "C": "tax concern."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because liquidity constraints specify known cash outflow requirements that must be met over the planning horizon without forced liquidation of illiquid assets.\nA. Incorrect because time horizon relates to planning span.\nC. Incorrect because endowments are typically tax-exempt.",
+    "tags": [
+      "portfolio-management",
+      "ips-constraints-(rrttllu)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q088",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "The establishment of long-term target asset class weights designed to satisfy an investor's IPS return objectives and risk constraints is known as the [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Tactical Asset Allocation (TAA).",
+      "B": "Strategic Asset Allocation (SAA).",
+      "C": "Core-satellite dynamic overlay."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Strategic Asset Allocation (SAA) establishes the long-term target asset weights that align the portfolio with the investor's IPS objectives and constraints.\nA. Incorrect because TAA refers to short-term deviations to exploit mispricings.\nC. Incorrect because core-satellite is an implementation structure.",
+    "tags": [
+      "portfolio-management",
+      "strategic-asset-allocation-(saa)",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q089",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "In technical analysis, a 'Golden Cross' signal occurs when [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the 50-day moving average crosses below the 200-day moving average, signaling a bearish trend.",
+      "B": "a shorter-term moving average (e.g. 50-day) crosses above a longer-term moving average (e.g. 200-day), signaling a bullish momentum breakout.",
+      "C": "the Relative Strength Index (RSI) exceeds 80."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a Golden Cross is a bullish technical signal where a short-term moving average crosses above a long-term moving average, indicating upward momentum.\nA. Incorrect because that is a Death Cross (bearish).\nC. Incorrect because RSI is an oscillator, not a cross.",
+    "tags": [
+      "portfolio-management",
+      "technical-analysis-moving-averages",
+      "mock-10"
+    ]
+  },
+  {
+    "id": "MOCK10-S2-Q090",
+    "session": 2,
+    "topic": "Portfolio Construction",
+    "subtopic": "Basics of Portfolio Planning and Construction",
+    "difficulty": "Medium",
+    "questionText": "A Relative Strength Index (RSI) reading above 70 is traditionally interpreted by technical analysts as indicating that the asset is [Set 10]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "oversold and poised for a rapid rally.",
+      "B": "overbought and vulnerable to a downward price correction.",
+      "C": "in an indefinite non-trending consolidation range."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because RSI is a bounded momentum oscillator (0 to 100); readings above 70 indicate overbought conditions, while readings below 30 indicate oversold conditions.\nA. Incorrect because oversold is below 30.\nC. Incorrect because high RSI indicates strong directional trend.",
+    "tags": [
+      "portfolio-management",
+      "technical-analysis-rsi-oscillator",
+      "mock-10"
+    ]
+  }
+]

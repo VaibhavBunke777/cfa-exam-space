@@ -1,0 +1,1514 @@
+
+--- PAGE 5 ---
+Equity Investments: Practice Pack- Questions
+Question 1 of 154
+A firm reports negative earnings for the year just ended. The price multiple of the firm's
+stock that is least likely to be meaningful is
+A.
+trailing price to earnings
+B.
+price to cash flow
+C.
+eading price to earning
+Question 2 of 154
+Quest of the following dates in the dividend chronology can fall on a weekend?
+A.
+B.
+C.
+D.
+The payment d
+ate.
+The record date.
+The ex-date.
+Question 3 of 154
+Question
+An investor writes a put option on FTSE 100 Index futures. Which of the
+Short, short
+Question 4 of 154
+Question
+Which of the following financial intermediaries is most likely to provide liquidity service to
+its clients?
+A.
+Brokers
+B. Dealers
+C.
+Exchanges
+Question 5 of 154
+Question
+The value effect market-pricing anomaly most likely occurs when stocks that have below-
+averse pristore mies and market-to-book ratios, as well as above-average dividend
+large-cap stocks.
+growth stocks.
+stocks that have had negative earnings surprises.
+Question 6 of 154
+Question
+Depreciation expense is best used in forecasting:
+--- PAGE 6 ---
+growth capital expenditure only.
+maintenance capital expenditure only.
+both growth capital expenditure and maintenance capital expenditure.
+--- PAGE 7 ---
+Question 7 of 154
+Question
+Which of the following forecast objects for a bank's revenue is best classified as a top-down
+driver?
+A.
+B.
+C.
+Net interest income
+Growth in market share
+Growth in the number of branches
+Question 8 of 154
+Question
+Which of the following statements about scenario analysis is most accurate.
+A.
+Scenario analysis provides a point estimate forecast
+B. Forecast scenarios can be compared to forecasts implied by current valuations
+C.
+Generic risk factors in scenario analysis are assumed to affect all companies in the
+same way
+Question 9 of 154
+Question
+Which financial statement forecasting approach is best suited for companies in highly
+cyclical industries?
+Historical results
+B.
+C.
+Management guidance
+Analyst's discretionary forecasts
+Question 10 of 154
+Question
+Downside and upside risk factors are most likely included in:
+A.
+an initial company research report only.
+B.
+a subsequent company research report only.
+C.
+both initial and subsequent research reports.
+Question 11 of 154
+Question
+À natural resources company having access to cheap energy most likely will be able to sell
+its output:
+A.
+at market price.
+B.
+above market price.
+c.
+at a price unilaterally set by management.
+Question 12 of 154
+Question
+An investor considers the following certificates of deposit (CDs) available for purchase at
+face value:
+CD Interest
+Rate
+1 2.2%
+2 3.3%
+3 4.4%
+If each CD has the same maturity and default risk, the opportunity cost of investing in CD 1
+is closest to:
+A.
+Debt issuances
+B.
+Positive per asking capital
+3
+--- PAGE 8 ---
+Question 13 of 154
+Clearing instructions for an order most likely indicate:
+how to fill the order.
+when the order may be filled.
+how to arrange the settlement of the trade.
+Which of the following statements about forecasting selling, general and administrative
+(SG&A) expenses is most accurate?
+General corporate costs are mostly variable costs
+3. Selling and distribution expenses can be modeled as a percentage of sales
+C.
+Overall SG&A expenses have a more direct relationship with revenues than cost of
+goods sold
+Question 15 of 154
+Question
+Preference shares most likely rank above common shares with respect to:
+voting rights.
+B.
+sharing in the operating performance of the company.
+C.
+the distribution of the company's net assets upon liquidation
+Question 16 of 154
+Question
+A free-cash-flow-to-equity model is a(n):
+A.
+B.
+C.
+multiplier model.
+present value model.
+asset-based valuation model.
+Question 17 of 154
+Question
+An analyst gathers the following information about an equal-weighted index composed of
+three securities:
+Security Beginning of Period Price
+(€)
+1
+2
+20
+10
+End of Period Price
+(€)
+18
+15
+Total Dividends
+(€)
+1
+3
+15
+The price return of the index is closest to:
+A.
+B.
+C.
+20%.
+27%.
+38%.
+4
+--- PAGE 9 ---
+Question 18 of 154
+Question
+A limit order book (in € per share) has the following order prices:
+Bids Asks
+48.20
+48.00
+47.85 -
+47.70 -
+A sell order is behind the market at a price of:
+A.
+B.
+C.
+€47.70.
+€48.00.
+€48.20.
+Question 19 of 154
+All else being equal, the preference share with the lowest certainty of future cash flows and
+the greatest potential risk for investors is most likely:
+putable with non-cumulative dividends.
+non-callable with cumulative dividends.
+callable with non-cumulative dividends.
+The index weighting method that underrepresents securities that constitute the largest
+fraction of the target market value is most likely the:
+price-weighting method.
+equal-weighting method.
+market-capitalization-weighting method.
+Question 21 of 154
+An analyst gathers the following information about a company:
+Estimated forward P/E ratio 8
+Retention rate
+45%
+If the investor's required rate of return is 10%, the company's ROE is closest to:
+A.
+6.9%.
+B.
+C.
+8.0%.
+9.7%.
+Question 22 of 154
+Which of the following is least likely to directly affect a company's book value?
+Changes in the company's net income
+Purchases by the company of its own shares
+Investor estimates of the company's future cash flows
+--- PAGE 10 ---
+Question 23 of 154
+Question
+With respect to behavioral biases, when investors tend to be slow to react to new
+information and continue to maintain their prior views, this is best described as:
+B.
+conservatism.
+herding behavior.
+C.
+representativeness.
+Question 24 of 154|
+Question
+If a stock index's constituents make no distributions to their shareholders, the total return
+of the index is:
+A.
+B.
+C.
+less than its price return.
+equal to its price return.
+greater than its price return.
+Question 25 of 154
+Aursier gathers the following limit order information about a stocke
+Bid Size (number of shares) Share Price (S) Offer Size (number of
+shares)
+10
+75.70
+20
+75.80
+75.90
+5
+-
+76.00
+10
+76.10
+15
+If the trader submits a fill or kill buy order for 20 shares at a limit price of $76.00, the
+trader s average price per share for this trade will be closest to:
+B.
+$75.97.
+C.
+$76.00.
+Question 26 of 154
+Question
+An instruction that indicates when an order may be filled is most likely a(n):
+A.
+validity instruction.
+B.
+clearing instruction.
+C.
+execution instruction.
+Question 27 of 154
+Question
+A stock dividend:
+A.
+B.
+C.
+is relevant for valuation of a company.
+involves a reduction in the number of shares outstanding.
+does not affect the shareholders' proportional ownership in the company.
+6
+--- PAGE 11 ---
+Question 28 of 154
+Question
+Common shares that are tradeable on different stock exchanges in different currencies
+are best described as:
+global registered shares.
+global depository receipts.
+a basket of listed depository receipts.
+Question 29 of 154
+A.
+stop order.
+limit order.
+market order.
+Question 30 of 154
+Question
+All else being equal, a reverse stock split results in:
+a decrease in the number of shares and an increase in the share price.
+an increase in the number of shares and a decrease in the share price.
+an increase in the number of shares and an increase in the share price.
+Question 31 of 154
+cash dividen equal, which of tho following has the same effect on shareholders wealth as a
+A.
+A stock split
+B.
+A stock dividend
+C.
+A share repurchase
+Question 32 of 154
+Question
+Sponsored depository receipts most likely differ from unsponsored ones in terms of
+whether:
+A.
+investors have voting rights.
+B.
+they are traded on exchanges.
+their prices are affected by exchange rate movements.
+Question 33 of 154
+Question
+All else being equal, which of the following are equivalent to stock dividends in terms of the
+economic effect on the company and shareholders?
+A. Stock splits
+B.
+Cash dividends
+Share repurchases
+7
+--- PAGE 12 ---
+Question 34 of 154
+Question
+Asset-based valuation most likely uses estimates of the company's:
+assets only.
+B.
+C.
+assets and liabilities only.
+assets, liabilities and projected cash flow.
+Question 35 of 154
+Question
+The dividend discount model assumes that dividends are paid:
+A.
+B.
+C.
+quarterly.
+half yearly.
+at the end of each year.
+Question 36 of 154
+Question
+An analyst gathers the following information about a company and its common stock:
+Forward P/E
+8
+Required rate of return 12%
+Dividend growth rate 4%
+Using the Gordon growth model, the company's dividend payout ratio is closest to:
+A.
+8%.
+B.
+33%.
+C.
+64%.
+Question 37 of 154
+Question
+Asset-based valuation models are most appropriate for companies with a high proportion
+A.
+B.
+C.
+illiquid assets.
+current assets.
+intangible assets.
+Question 38 of 154
+Question
+Both equity and fixed income indexes can be categorized according to the:
+A.
+B.
+C.
+currency of payments.
+issuer's economic sector.
+degree of inflation protection.
+Question 39 of 154
+Question
+Trading by arbitrageurs most likely:
+A.
+reduces liquidity.
+increases pricing discrepancies.
+C.
+contributes to market efficiency.
+Question 40 of 154
+Question
+A feature of an efficient market is that:
+A.
+B.
+C.
+the market reflects all past and present information.
+asset prices react to information that is fully anticipated.
+an investor can earn consistent, superior, risk-adjusted returns.
+8
+--- PAGE 13 ---
+Question 41 of 154
+Question
+Decreased market efficiency is most likely associated with an increase in:
+A.
+transaction costs.
+B.
+financial disclosure.
+C.
+the number of market participants.
+Question 42 of 154
+unish of the following is most likely a demographic influence on industry growth?
+A.
+Lifestyle
+B.
+C.
+Distribution of age
+Spending behavior
+Question 43 of 154
+Question
+Fixed-income indexes most likely:
+are more easily replicated than equity indexes.
+3. require the provider to estimate the prices of some constituent securities
+are created from a smaller universe of possible constituent securities than th
+universe of equity securities.
+Question 44 of 154
+Question
+As time passes after inception, the value of the price version of an index is:
+A. less than the value of the total return version.
+B.
+C.
+equal to the value of the total return version.
+greater than the value of the total return version.
+Question 45 of 154
+Question
+With respect to behavioral finance, which of the following is least likely a behavioral bias
+used to explain pricing anomalies?
+A.
+Risk aversion
+B.
+Loss aversion
+C.
+Overconfidence
+Question 46 of 154
+Question
+Companies issue equity securities for which of the following purpose(s)?
+A.
+B.
+C.
+Making acquisitions only
+Ensuring that debt covenants are met only
+Both making acquisitions and ensuring that debt covenants are met
+Question 47 of 154
+Question
+The voting method that allows shareholders to cast all their votes for a single candidate
+is best described as:
+A.
+proxy voting.
+B.
+statutory voting.
+C.
+cumulative voting.
+--- PAGE 14 ---
+Question 48 of 154
+Question
+Convertible preference shares most likely:
+A.
+are riskier than the underlying common shares for investors.
+B.
+allow investors to benefit from a rise in the price of the common shares.
+C.
+are issued primarily by companies of lower risk and used as a financing option.
+Question 49 of 154
+Industries whose revenues and profits are least affected by fluctuations in the overall
+economy are most likely:
+A.
+growth industries.
+B.
+cyclical industries.
+C.
+defensive industries.
+Question 50 of 154
+quote-driven markets.
+Question 51 of 154
+Question
+A disadvantage of using price multiples to value stocks is that:
+A.
+multiples are not easily calculated.
+Question 52 of 154
+Question
+All else being equal, an increase in which of the following most likely increases a company's
+enterprise value?
+A.
+Book value of debt
+B.
+Market value of investments
+C.
+Market value of preferred stock
+Question 53 of 154
+Question
+The Global Industry Classification Standard (GICS) classifies industries based on:
+A.
+B.
+C.
+statistical similarities.
+business-cycle sensitivities.
+products and/or services supplied.
+10
+--- PAGE 15 ---
+Question 54 of 154
+Question
+Which of the following indexes is composed of futures contracts?
+A.
+B.
+C.
+Question 55 of 154
+Exestial Factors affecting an industry's growth most likely include:
+A.
+economies of scale.
+C.
+technological influences.
+Question 56 of 154
+Which of the following is most likely used to raise funds for a capital project?
+Question 57 of 154
+In dividend payment chronology, the ex-dividend date most likely comes after the:
+record date.
+payment date.
+declaration date.
+Question 58 of 154
+Question
+An analyst gathers the following information about an industry and three comparable
+companies within the industry:
+Company 1 Company 2 Company Industry Average
+Price/sales
+5.7
+6.2
+Price/book 5.7
+2.6
+2.3
+4.7
+Based only on this information, the most overvalued company is:
+A.
+Company 1.
+B.
+Company 2.
+C.
+Question 59 of 154
+Which of the following industries or sectors is most likely dassified as cyclical?
+B.
+Industrials
+C.
+Health care
+11
+--- PAGE 16 ---
+Question 60 of 154
+Question
+An increase in shares held by controlling shareholders most likely impacts the constituent
+weightings of a(n):
+A.
+price-weighted index.
+B.
+equal-weighted index.
+C. float-adjusted market-capitalization-weighted index.
+Question 61 of 154
+Question
+Free-cash-flow-to-equity is equal to cash flow from operations:
+A.
+B.
+C.
+less fixed capital investment less net borrowing.
+less fixed capital investment plus net borrowing
+›lus fixed capital investment less net borrowing
+Question 62 of 154
+Over time, which of the following indexes most likely has portfolio weights that shift away
+from securities that have increased in relative value and toward securities that have fallen
+in relative value? A:
+price-weighted index
+fundamentally weighted index
+market-capitalization-weighted index
+Question 63 of 154
+Question
+An analyst gathers the following data for three companies in the same industry (in
+millions):
+Enterprise Value
+Earnings Before Interest, Taxes, Depreciation, &
+Company
+(EV)
+Amortization (EBITDA)
+1
+2
+$100
+$8
+$150
+$10
+$200
+$15
+Based on enterprise value multiples, which of the three companies is likely
+the most undervalued?
+A.
+Company 1
+Company 2
+C.
+Company 3
+Question 64 of 154
+Which of the following statements best describes hedge fund indexes?
+Index constituents are regulated entities
+3. Potential survivorship bias is reduced by voluntary performance reporting
+There may be little overlap in index constituents between different indexes offered
+by different index providers
+12
+--- PAGE 17 ---
+Question 65 of 154
+bread we eat as al real air no and sable anformation.
+A.
+B.
+C.
+Question 66 of 154
+Question
+In a highly efficient market, a passive investment strategy most likely has:
+A.
+B.
+hover transaction sost ticoat active strate strategy.
+C.
+higher risk-adjusted returns before all expenses than an active strategy.
+Question 67 of 154
+Fundamental analysis most likely:
+uses stock price patterns to trade.
+is an input for passive portfolio management.
+helps participants understand the value implications of information.
+Question 68 of 154
+Question
+Which of the following is considered an external influence on industry growth?
+A.
+B.
+C.
+Social trends
+Barriers to entry
+Industry concentration
+Question 69 of 154
+Question
+In a weak-form efficient market, which of the following information is reflected in security
+prices?
+A.
+B.
+C.
+Historical prices only
+Historical prices and historical trading volumes only
+Historical prices, historical trading volumes, and current earnings
+Question 70 of 154
+Question
+Security market indices most likely serve as proxies for:
+A.
+nonsystematic risk.
+B.
+asset classes in asset allocation models.
+C.
+the fair value of assets in asset-based valuation models.
+13
+--- PAGE 18 ---
+Question 71 of 154
+Question
+Vhen constructing an equity index, each company's weight in the index is dependent on it
+umber of shares outstanding if the index is
+A.
+B.
+C.
+Question 72 of 154
+Question
+All else being equal, which of the following preference shares pays the lowest dividend?
+A.
+Putable
+B.
+Callable
+C.
+Non-callable
+Question 73 of 154
+Question
+When an investment bank guarantees the sale of an entire issue at a negotiated offering
+price, this best describes a(n):
+rights offering
+B.
+C.
+best effort offering.
+underwritten offering.
+Question 74 of 154
+Question
+Management is more likely to focus on short-term results instead of long-term earnings
+growth if a company raises equity through:
+venture capital.
+a leveraged buyout
+an initial public offering.
+Question 75 of 154
+Question
+An analyst gathers the following information about a security index:
+Period Return
+1
+(%)
+12
+2
+-8
+3
+If the index's value is 100 at the beginning of Period 1, the index's value at the end of Period
+3 is closest to:
+A.
+103.
+B.
+105.
+14
+--- PAGE 19 ---
+C.
+106.
+15
+--- PAGE 20 ---
+Question 76 of 154
+guestost to fill trades increases, the market's informational efficiency most likely:
+decreases.
+remains the same.
+increases.
+Question 77 of 154
+Auesalyst gathers the following information about a company and the economy:
+Current share price
+€36
+P/E ratio
+22
+Nominal risk-free rate 2.5%
+Risk premium
+6.0%
+Expected retention rate 60%
+The bestestimate of the company's dividend growth rate is:
+B.
+6.7%.
+C.
+7.4%.
+Question 78 of 154
+Financial intermediaries that help their clients arrange seasoned securities offerings
+are best known as:
+investment banks
+commercial banks.
+multi-lateral trading facilities.
+Question 79 of 154
+Question
+Over the long run, if a market is semi-strong-form efficient, which of the following
+investment strategies should result in the highest return to investors? A(n):
+passive investment strategy
+active trading strategy seeking to exploit price patterns
+active trading strategy seeking to exploit public information
+Question 80 of 154
+Question
+A multi-market index is most appropriately used as a benchmark:
+A.
+for a single country ETF.
+B.
+for a small-capitalization growth stock manager.
+C.
+to calculate beta for the portfolio of a global stock manager.
+Question 81 of 154
+Question
+Industry classification systems are developed and used by:
+commercial entities only.
+governmental agencies only.
+both commercial entities and governmental agencies.
+16
+--- PAGE 21 ---
+Question 82 of 154
+Question
+An investor gathers the following information about a company and its common stock:
+Current dividend per share (D.) $1.00
+Dividend payout ratio
+60%
+ROE
+12%
+If the required rate of return is 10%, using the Gordon growth model, the intrinsic value
+per share of the stock is closest to:
+$14.56.
+B.
+C.
+$19.23.
+$20.15.
+Question 83 of 154
+Question
+According to the efficient market hypothesis, if market prices reflect private information,
+the market is most likely:
+A.
+strong-form efficient.
+weak-form efficient only.
+C.
+semi-strong-form efficient, but not strong-form efficient.
+Question 84 of 154
+Question
+The Global Industry Classification Standard's broadest level of classification is a(n):
+A.
+B.
+C.
+sector.
+industry.
+industry group.
+Question 85 of 154
+Question
+In which of the following forms of market efficiency are investors able to consistently
+outperform the market using fundamental analysis?
+A.
+B.
+C.
+Weak-form market efficiency
+Semi-strong-form market efficiency
+Strong-form market efficiency
+Question 86 of 154
+Question
+Which of the following indexes are regularly rebalanced by the index provider?
+A.
+B.
+C.
+Price-weighted indexes only
+Equal-weighted indexes only
+Both price-weighted indexes and equal-weighted indexes
+Question 87 of 154
+Question
+Which of the following best describes an industry-level force in a thorough industry
+analysis?
+A.
+Threat of new entrants
+B. Demographic influences
+C.
+Technological influences
+--- PAGE 22 ---
+Question 88 of 154
+Aestayst gathers the following information about a price weighted index composed of
+three stocks:
+Outstanding
+Stoc
+Shares
+Beginning of Period
+Price
+Dividends per
+Share
+End of Period
+Price
+1
+2
+10,000
+$25.00
+40,000
+$10.00
+50,000
+$10.00
+$2.00
+$0.50
+$0.00
+$20.00
+$13.50
+$14.00
+The index's price return is closest to:
+5.6%.
+B.
+C.
+11.1%.
+25.2%.
+Question 89 of 154
+Question
+Commercial industry classification systems are most likely updated:
+less frequently than government classification systems.
+B. as frequently as government classification systems.
+C.
+more frequently than government classification systems.
+Question 90 of 154
+Question
+A company's net income available to ordinary shareholders divided by the average total
+book value of equity is best described the:
+company's intrinsic value.
+B. company's return on equity.
+minimum required rate of return of investors in the company's equity.
+Question 91 of 154
+Question
+A world equity index is most likely considered a:
+A.
+style index.
+B. sector index
+C.
+multi-market index.
+Question 92 of 154
+Question
+All else being equal, which of the following preference share characteristics may contain
+provisions that entitle shareholders to an additional distribution of the company's assets
+upon liquidation, above the par value?
+Callable
+Cumulative
+Participating
+Question 93 of 154
+Question
+A three-stage dividend discount model is most appropriate for valuing a company that is:
+A.
+mature.
+B. transitioning to maturity.
+C.
+young and entering the growth phase.
+18
+--- PAGE 23 ---
+Question 94 of 154
+Question
+A company's management is most likely able to directly influence the company's:
+A.
+book value.
+B.
+market value.
+C.
+intrinsic value.
+Question 95 of 154
+Question
+In contrast to the market value of an equity security, intrinsic value is most likely:
+A.
+not known with certainty.
+B.
+constant throughout the life of the security.
+C.
+determined by the intersection of supply and demand.
+Question 96 of 154
+Question
+Short sellers are most likely exposed to:
+A.
+unlimited gains and limited losses.
+B.
+C.
+limited gains and unlimited losses.
+unlimited gains and unlimited losses.
+Question 97 of 154
+Question
+In which markets are government bills most likely traded?
+A.
+Money markets
+B.
+Capital markets
+Alternative investment markets
+Question 98 of 154
+Question
+Enterprise value is most likely associated with:
+multiplier models.
+present value models.
+asset-based valuation models.
+Question 99 of 154
+Question
+A characteristic of real assets is that they most likely:
+A.
+trade in liquid markets.
+B.
+are inexpensive to manage.
+C.
+are unique assets with different attributes.
+Question 100 of 154
+Question
+If a European investor believes the US equity market will decline in the next three months,
+the transaction most likely to allow the investor to profit from this view is the purchase of a:
+B. call option.
+currency swap.
+19
+--- PAGE 24 ---
+Question 101 of 154
+If the ability of clients to identify competent agents increases, the need for regulation most
+decreases.
+remains the same.
+Question 102 of 154
+Question
+Shanalyst gathers the following book value information about a company and its common
+Inventories
+€20 million
+Net fixed assets
+€80 million
+Total assets
+€150 million
+Total liabilities
+€90 million
+Shares outstanding 4 million
+The analyst estimates the market value of net fixed assets to be 125% of book value and the
+market value of inventories to be 90% of book value. If the stock is currently trading at
+€19.50 per share, the asset-based value per share is most likely:
+A.
+less than the market price.
+equal to the market price.
+greater than the market price.
+Question 103 of 154
+Question
+The book value of a company's equity is:
+A.
+B.
+C.
+the present value of its future cash flows.
+the difference between its total assets and total liabilities.
+its share price multiplied by the number of outstanding shares.
+Question 104 of 154
+Question
+A company's ROE most likely decreases if shareholders' equity increases at:
+A.
+a lower rate than net income.
+B.
+the same rate as net income.
+a higher rate than net income.
+Question 105 of 154
+An equity index representing groups of securities classified on the basis of market
+capitalization is most likely a:
+style index.
+sector index.
+20
+--- PAGE 25 ---
+Question 106 of 154
+Question
+An analyst gathers the following information about common shares:
+Company Peer Group
+Dividend payout ratio
+40%
+50%
+Estimated future dividend growth rate 5%
+4%
+If the investor's required rate of return is 9%, the company's justified forward P/E is:
+A.
+B.
+C.
+less than the peer group's justified forward P/E.
+the same as the peer group's justified forward P/E.
+greater than the peer group's justified forward P/E.
+Question 107 of 154
+An analyst gathers the following information about a company's shares:
+Dividend payable per share
+$0.50
+Ex-date
+20 August
+Closing share price on 19 August $29.00
+All else being equal, at the beginning of trading on 20 August, the company's shares
+will most likely trade at:
+$29.00.
+Question 108 of 154
+Question
+An analyst gathers the following information about a company's dividend payment
+chronology:
+Ex-dividend date
+2 August
+Holder-of-record date 5 August
+The last date an investor can purchase the company's stock and be entitled to receive the
+dividend is most likely:
+A.
+1 August.
+B.
+2 August.
+C.
+4 August.
+Question 109 of 154
+Question
+The January effect is an example of:
+A.
+B.
+C.
+loss aversion.
+an earnings surprise.
+a market pricing anomaly.
+21
+--- PAGE 26 ---
+Question 110 of 154
+Question
+An investor gathers the following data regarding three stocks:
+Stock Expected Rate of
+Investor's Required Rate of
+1
+Return
+Return
+9%
+9%
+2
+13%
+11%
+3
+15%
+16%
+All else being equal, the investor should purchase:
+A.
+Stock 1.
+B.
+Stock 2.
+C.
+Stock 3.
+Question 111 of 154
+Question
+Behavioral finance:
+A.
+B.
+C.
+making.
+suggests that behavioral biases only affect novice investors.
+provides a possible explanation for a number of pricing anomalies.
+relies on the assumption that people consider all available information in decision.
+Question 112 of 154
+Question
+An analyst gathers and estimates the following information about a company's stock:
+Current dividend per share (Do) $4
+Current EPS
+$5
+Dividend growth rate
+4%
+If the estimated stock value using the Gordon growth model is $92 per share, the required
+return on this stock is closest to:
+R.
+C.
+8.52%.
+9.44%.
+Question 113 of 154
+Questist date that a share trades without the declared dividend is the:
+A.
+ex-date.
+B.
+payable date.
+C.
+declaration date.
+Question 114 of 154
+B.
+$26.00.
+22
+--- PAGE 27 ---
+C.
+$31.25.
+23
+--- PAGE 28 ---
+Question 115 of 154
+An investor buys a security on margin posting 50% of the initial price as equity. All else
+being equal, if the price declines 25%, the investor's new leverage ratio is closest to:
+A.
+B.
+3.
+C.
+Question 116 of 154
+Question
+When using a multiplier model, the fundamental variable is stated on:
+A.
+B.
+C.
+a trailing basis only.
+a forward basis only.
+either a forward basis or a trailing basis.
+Question 117 of 154
+Question
+For a security position purchased on margin, the leverage ratio is the ratio of the value of
+the position to:
+A.
+B.
+C.
+the value of equity in the position.
+the amount of the margin loan in the position.
+the amount of the margin loan plus equity in the position.
+Question 118 of 154
+Question
+A non-callable, non-convertible perpetual preferred share pays a level dividend of $1.20
+with a current market price of $20. If an investor has a required rate of return of 6%, the
+preferred shares are most likely:
+undervalued.
+B.
+C.
+fairly valued.
+overvalued.
+Question 119 of 154
+Question
+Broker 1 has a minimum margin requirement of 62.5% and Broker 2 has a maximum
+leverage ratio of 1.6. The maximum financial leverage possible with Broker 1 is:
+A.
+B.
+less than the maximum financial leverage with Broker 2.
+equal to the maximum financial leverage with Broker 2.
+greater than the maximum financial leverage with Broker 2.
+Question 120 of 154
+Question
+If securities are purchased on margin with a maximum leverage ratio of 1.75, the minimum
+margin requirement is closest to:
+24
+--- PAGE 29 ---
+Question 121 of 154
+Question
+Which of the following market anomalies is best described as a time-series anomaly?
+A.
+Size effect
+Momentum
+Initial Public Offerings
+Question 122 of 154
+Question
+An analyst gathers the following information about a company:
+Dividend payout ratio
+40%
+Required rate of return on equity 15%
+Return on equity
+20%
+The ustied forward P/E ratio for the company's stock is closest to;
+13.3.
+Question 123 of 154
+Question
+A trader uses margin to purchase a stock for $50 by posting 30% equity. If the first margin
+call occurs when the price falls below $43.75, the maintenance margin requirement
+is closest to:
+A.
+13%.
+B.
+18%.
+C.
+20%.
+Question 124 of 154
+Question
+A trader buys a stock on margin with the following conditions:
+Purchase price per share
+$50
+Equity per share
+$25
+Maintenance margin requirement 25%
+If the share price declines, the highest price at which the trader will receive a margin call
+is closest to:
+$12.50.
+B.
+C.
+$33.33.
+$37.50.
+Question 125 of 154
+The observation that a large-capitalization company's stock price is inflated after the
+company releases unexpected good news at year end is most likely related to the:
+A.
+value effect.
+overreaction effect.
+turn-of-the-year effect.
+25
+--- PAGE 30 ---
+Question 126 of 154
+Question
+Order matching rules in order-driven trading systems are used to:
+match buy orders to sell orders.
+determine the prices at which the orders submitted by dealers are matched.
+determine the prices at which the orders submitted by customers are matched.
+Question 127 of 154
+Question
+Which of the following is an objective of market regulation?
+ontrolling agency problems on.
+nsuring that long-term liabilities are funded on
+Both controlling agency problems and ensuring that long-term liabilities are funded
+Question 128 of 154
+Question
+multiples:
+An analyst gathers the following information about a company and its historical price
+Current Historica
+EPS
+$3.00
+Cash flow per share $4.00
+Book value per share $40.00
+---
+P/B
+0.6
+P/E
+12.0
+P/CF
+8.0
+Based only on this information, if the share price is $30, the company's shares are most
+likely overvalued based on:
+A.
+B.
+C.
+P/E.
+P/CF.
+Question 129 of 154
+Question
+Porter's five determinants of the intensity of competition in an industry do not include the:
+A.
+power of buyers.
+B.
+threat of substitutes.
+C.
+position of a company in its life-cycle stage.
+Question 130 of 154
+Question
+1 year:
+A trader reports the following information about an equity investment which was sold after
+Number of shares purchased 2,000
+Leverage ratio
+Purchase price per share
+Sale price per share
+3
+$12.00
+$9.50
+Call money rate per year
+3%
+The trader's equity value as a result of the trade is closest to:
+--- PAGE 31 ---
+A.
+B.
+C.
+$460.
+$2,520.
+$3,000.
+Question 131 of 154
+Question
+If a security's intrinsic value is $55 per share and is currently selling for $50 per share, the
+security is:
+A.
+B.
+C.
+undervalued.
+fairly valued.
+overvalued.
+Question 132 of 154
+Question
+Convertible preference shares:
+are popular in financing venture capital and private equity transactions.
+are subject to more price volatility than the underlying common shares.
+do not increase in value due to an increase in price of the underlying common
+Question 133 of 154
+If the price of a stock bought on 30% margin increases by 40%, the return on equity to the
+buyer is closest to:
+Question 134 of 154
+Question
+The size effect anomaly results when it is observed that on a risk-adjusted basis small cap
+companies tend to:
+A.
+B.
+C.
+underperform equities of large-cap companies.
+perform in line with equities of large-cap companies
+›utperform equities of large-cap companies
+Question 135 of 154
+Within Porter's five forces framework, the power of buyers within an industry is most
+likely influenced by the:
+industry concentration.
+availability of lower priced alternative brands.
+number of customers for the industry's products.
+--- PAGE 32 ---
+Question 136 of 154
+Question
+n investor purchases 1,000 shares of a non-dividend paying stock on margin and sell
+nem after one year as follow:
+Purchase price per share $25
+Sale price per share
+$20
+Annual call money rate
+5%
+Leverage ratio
+2
+Ignoring commissions, the investor's holding period return is closest to:
+A.
+-45%.
+B.
+C.
+-40%.
+-23%.
+Question 137 of 154
+Question
+An analyst gathers the following information about a market-capitalization-weighted index
+and one of its four constituent stocks:
+Total Market Capitalization (in $ billions)
+Stock
+20
+Index
+57
+If the stock price is $30 per share and the index value is 100, the stock's weight in the index
+is closest to:
+A.
+25%.
+B.
+C.
+30%.
+35%.
+Question 138 of 154
+Question
+The beginning value for an index is 1540 and the ending value is 1575. If the income for the
+period is 55, the total return of the index is closest to:
+A.
+1.3%.
+B.
+2.2%.
+C.
+5.8%.
+Question 139 of 154
+Question
+If investors can successfully predict future asset prices based on past prices, markets
+are most likely:
+A.
+inefficient.
+B.
+weak-form efficient only.
+C.
+semi-strong-form efficient.
+Question 140 of 154
+Question
+A company's current dividend (D.) of $3 per share is expected to grow 20% per year for
+three years, then 5% per year thereafter. If the required rate of return is 10%, using a
+multistage dividend discount model, the intrinsic value of the stock at the end of Year 3
+is closest to:
+A.
+$81.79.
+$92.53.
+C.
+$108.86.
+28
+--- PAGE 33 ---
+Question 141 of 154
+Question
+A disadvantage of an equal-weighted index is that:
+1. maintaining equal weights requires frequent reconstitution of the inde›
+securities that represent a relatively large fraction of the target market value ar
+underrepresented.
+securities that represent a relatively small fraction of the target market value are
+underrepresented.
+Question 142 of 154
+Question
+An analyst gathers the following information about a company's non-callable, non-
+convertible preferred stock:
+Par value per share
+Required rate of return 7.2%
+Maturity
+€100
+5 years
+If the stock's intrinsic value is €125, the company's semi-annual dividend on the preferred
+stock is closest to:
+A.
+€6.62.
+B.
+€7.20.
+C.
+€9.00.
+Question 143 of 154
+Question
+In contrast to a public company, a company that has gone private most likely:
+A.
+faces greater regulatory costs
+B.
+focuses more on short-term results.
+C.
+lacks an active secondary market for its equity.
+Question 144 of 154
+Question
+An analyst gathers the following information about an equal-weighted index composed of
+three stocks:
+Stock Beginning-of-Peried
+End-of-Period
+Price
+Price
+$10
+$8
+$20
+$24
+$30
+$30
+intere is a 2% return from dividends for each of the three stocks, the total return of the
+A.
+B.
+0%.
+2%.
+C.
+6%.
+Question 145 of 154
+Question
+Which of the following factors would most likely increase market efficiency? Limits on:
+short selling
+B.
+transaction costs
+C.
+trading by foreign investors
+--- PAGE 34 ---
+Question 146 of 154
+Question
+Which of the following index weighting schemes most likely causes a bias in the index when
+high-priced stocks split?
+Price weighted
+Equal weighted
+Value weighted
+Question 147 of 154
+Question
+In the secondary market, funds flow from:
+B.
+C.
+traders to traders.
+issuers to investors.
+investors to issuers.
+Question 148 of 154
+Question
+When issuers sell securities to investors:
+A.
+B.
+C.
+Question 149 of 154
+Question
+In a well-functioning financial system, changes in asset prices primarily reflect changes in:
+A.
+c.
+execution costs.
+the demand for liquidity.
+fundamental asset values.
+Question 150 of 154
+Question
+likely:
+A.
+When a company raises common equity capital in the public market, the company most
+C.
+moves money from the present to the future.
+agrees to make scheduled distributions in the future.
+is required to meet regulatory reporting requirements.
+Question 151 of 154
+Question
+Preference shares are less risky than common shares because preference shares have:
+A.
+B.
+C.
+fixed dividends.
+a guaranteed return if a company is liquidated.
+a larger portion of total return based on future price return.
+30
+--- PAGE 35 ---
+Question 152 of 154
+Question
+The Gordon growth model assumes a dividend growth rate:
+A.
+B.
+C.
+less than the required rate of return.
+equal to the required rate of return.
+greater than the required rate of return.
+Question 153 of 154
+Question
+Private equity securities most likely:
+A.
+are listed on public exchanges.
+B.
+are illiquid and difficult to trade.
+C.
+have easily available financial information.
+Question 154 of 154
+The Gordon growth model is most appropriate for valuing the equity of a dividend-paying:
+electric utility firm.
+technology company.
+automobile manufacturer.
+31

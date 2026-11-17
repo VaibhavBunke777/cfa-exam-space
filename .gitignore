@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Production Build outputs
+dist/
+dist-ssr/
+build/
+out/
+.next/
+
+# Heavy Assets & Proprietary Source PDFs
+Resources/
+*.pdf
+!public/*.pdf
+*.log
+
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.docx
+ocr_engine
+*.dSYM/
+
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel
+.vercel/
+
+# Operating System & IDE
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# TypeScript build info
+*.tsbuildinfo
+.vercel
+
+user_cfa_data/
+scratch/
+*Secret*Sauce*.pdf
+Secret Sauce*.pdf
+/*.pdf

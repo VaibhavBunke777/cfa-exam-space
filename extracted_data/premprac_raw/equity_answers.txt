@@ -1,0 +1,2287 @@
+
+--- PAGE 36 ---
+Equity Investments: Practice Pack- Answers
+Answer 1 of 154
+Answer
+Solution
+A.
+Correct. Negative earnings in the last year result in a negative ratio of trailing price
+to earnings and are not meaningful. Practitioners may use the ratio of (1) current price to
+cash flow or (2) leading price to earnings by replacing last year's loss with forecasted
+Incorrect. Alternative to negative trailing price-to-earnings ratio, practitioners may
+use price-to-cash-flow ratio because it is possible cash flow would be positive in spite of a
+Incorrect. Alternative to negative trailing price-to-earnings ratio, practitioners may
+use leading price-to-earnings ratio by replacing last year's loss with forecasted earnings
+which may be positive.
+Answer 2 of 154
+Answer
+Solution
+Correct. The payment date can occur on a weekend or holiday unlike other
+pertinent dates, such as the ex-date and record date, which occur only on business days.
+Incorrect. The payment date can occur on a weekend or holiday unlike other
+pertinent dates, such as the ex-date and record date, which occur only on business days.
+Incorrect. The payment date can occur on a weekend or holiday unlike other
+pertinent dates, such as the ex-date and record date, which occur only on business days.
+Answer 3 of 154
+Answer
+Solution
+A.
+Incorrect. The investor has a short position in the put contract, not a long position,
+because she suffers a loss when the quoted price of the contract increases. The investor has
+a long exposure to the underlying index future, not a short position, because she benefits
+when its quoted price increases (or suffers a loss when its quoted price decreases).
+B.
+Correct. The investor has written a put contract, which means she is short the
+option. She, therefore, must satisfy the obligation to purchase the asset if requested to do
+so by the put owner. The investor has a long exposure to the risk of the underlying index
+future because she benefits when its quoted price increases—-that is, when the put declines
+in value (or suffers a loss when its quoted price decreases as the put increases in value).
+C.
+Incorrect. The investor has a long exposure to the underlying index future, not a
+short position, because she benefits when its quoted price increases (or suffers a loss when
+its quoted price decreases).
+Answer 4 of 154
+Answer
+Solution
+A.
+Incorrect. Brokers are agents who fill orders for their clients. They do not trade with
+their clients.
+32
+--- PAGE 37 ---
+Correct. The service that dealers provide is liquidity. Liquidity is the ability to buy
+or sell with low transaction costs when investors want to trade. By allowing their clients to
+trade when they want to trade, dealers provide liquidity to them.
+their trades.
+Incorrect. Exchanges provide places where traders and dealers can meet to arrange
+Answer 5 of 154
+Answer
+Solution
+Incorrect. It is the size effect, not the value effect, that compares returns with
+respect to large-cap stocks.
+Correct. The value effect occurs when value stocks, which are generally referred to
+as stocks that have below-average price-to-earnings and market-to-book ratios, as well as
+above-average dividend yields, outperform growth stocks consistently and for long
+Incorrect. Value effect does not compare stocks on the basis of earnings surprises. It
+is the "earnings surprise" anomaly that compares companies on the basis of the unexpected
+part of the earnings announcement.
+Answer 6 of 154
+Answer
+Solution
+A. Incorrect because depreciation expense can serve as the basis for maintenance
+capital expenditures, as it is management's estimate of the cost of fixed assets expensed on
+the income statement in a manner that tracks its use. Growth capital expenditure forecasts
+are more discretionary and are tied to management's expansion plans and revenue
+growth. Therefore, it is unlikely that depreciation expense will be used when forecasting
+Correct because depreciation expense can serve as the basis for maintenance
+capital expenditures, as it is management's estimate of the cost of fixed assets expensed on
+the income statement in a manner that tracks its use.
+Incorrect because depreciation expense can serve as the basis for maintenance
+capital expenditures, as it is management's estimate of the cost of fixed assets expensed on
+the income statement in a manner that tracks its use. Growth capital expenditure forecasts
+are more discretionary and are tied to management's expansion plans and revenue
+growth. Therefore, it is unlikely that depreciation expense will be used when forecasting
+this growth capital expenditure.
+Answer 7 of 154
+Answer
+Solution
+Incorrect because examples of bottom-up drivers for revenue forecasts include
+return- or yield-based measures. Forecasts based on account balances and revenue yields on
+them. For example, net interest income for a bank can be calculated as loans multiplied by
+the average interest rate minus the product of deposits and liabilities and their average
+Correct because forecast objects for revenues are typically either top-down or
+bottom-up drivers. Common top-down forecast objects include 'growth relative to
+GDP growth' and 'market growth and market share. The analyst first forecasts a growth
+rate for a company's product market, and then considers the company's current market
+share and how that share is likely to change over time.
+33
+--- PAGE 38 ---
+C.
+Incorrect because examples of bottom-up drivers for revenue forecasts include
+capacity-based measures. Forecasts, for example, in retailing, based on the number of stores
+and sales per store. In the banking context, the number of branches, and the growth
+thereof, may be considered a capacity-based measure.
+Answer 8 of 154
+Answer
+Solution
+Incorrect because rather than develop single point estimate forecasts, analysts make
+several forecast scenarios that vary based on different outcomes with respect of key risk
+B.
+Correct because investors compare these scenarios with other analysts' (e.g., sell-
+side analysts) forecasts for a company, as well as forecasts implied by current valuations, to
+make investment decisions.
+Incorrect because the final step in forecasting involves incorporating the possibility
+of different outcomes based on key risk factors as well as judging their likelihood of
+occurrence. Generic risk factors that affect all companies—but to varying degrees-include
+changes in the business cycle, competition, inflation and deflation, and technological
+developments.
+Answer 9 of 154
+Answer
+Solution
+A.
+Incorrect because historical results are best suited for companies' relative
+insensitivity to changes in macroeconomic factors. Using historical results may be
+appropriate for companies operating in industries where the analyst does not expect the
+industry structure (e.g., Porter's Five Forces, PESTLE influences) to change, as well as for
+companies that have a low sensitivity to changes in the business cycle.
+B.
+Incorrect because management does not have an informational advantage over
+investors at forecasting macroeconomic variables. Using guidance for forecasts is |
+appropriate when it is provided and when management has demonstrated a track record of
+reliable estimates (analysts should analyze past guidance versus actuals). We caution
+against the use of guidance for companies that are highly sensitive to the business cycle, as
+management does not have an informational advantage over investors at forecasting
+macroeconomic variables like GDP or the prices of commodities.
+Correct because analyst's discretionary forecasts include those based on surveys,
+quantitative models, probability distributions, analogies to historical precedents that differ
+from comparable companies or industry averages, and other unobservable inputs. This |
+approach is most common for companies in cyclical industries, companies that have no or
+few comparables, those that do not provide management guidance, and/or those
+undergoing a fundamental change like a shift in the competitive or regulatory environment.
+Answer 10 of 154
+Answer
+Solution
+Incorrect because downside and upside risk factors are part of the company
+research report element "Risks" which is not only part of the initial company research
+report elements but also listed amongst the five elements for the subsequent company
+research report: 1. Front Matter, 2. Recommendation, 3. Analysis of New Information,
+4. Valuation and 5. Risks.
+B.
+Incorrect because downside and upside risk factors are part of the company
+research report element "Risks" which is in fact part of the initial company research report
+elements as well as listed amongst the five elements for the subsequent company research
+34
+--- PAGE 39 ---
+report: 1. Front Matter, 2. Recommendation, 3. Analysis of New Information, 4. Valuation
+and 5. Risks.
+Correct because downside and upside risk factors are part of the company researc
+report element "Risks" which is not only part of the initial company research report
+elements but also listed amongst the five elements for the subsequent company researcl
+'eport: 1. Front Matter, 2. Recommendation, 3. Analysis of New Information, 4. Valuatio
+and 5. Risks.
+Answer 11 of 154
+Answer
+Solution
+Correct because in the most competitive markets, where firms are selling nearly
+identical products, firms are price takers—that is, price is dictated by the forces of supply
+and demand—and all firms generally sell at the same price, i.e. the prevailing market price.
+Other attributes of highly competitive markets include little to no product differentiation,
+low barriers to firm entry, available substitutes, a lack of customer loyalty, and low
+switching costs for customers. Many markets fit this description, including retail, oil and
+gas and other natural resources.
+Incorrect because in the most competitive markets, where firms are selling nearly
+identical products, firms are price takers—that is, price is dictated by the forces of supply
+and demand—and all firms generally sell at the same price, i.e. the prevailing market price.
+Other attributes of highly competitive markets include little to no product differentiation,
+low barriers to firm entry, available substitutes, a lack of customer loyalty, and low
+switching costs for customers. Many markets fit this description, including retail, oil and
+gas and other natural resources.
+Incorrect because this would apply to a company with pricing power which a
+natural resources company does not have.
+Answer 12 of 154
+Answer
+Solution
+A.
+Correct because issuing debt will raise money for a company and so is a source of
+capital, not a use.
+Incorrect because share repurchases are a use, not a source, of capital. In other
+words, a company will need to use its resources (capital) to repurchase the shares.
+Incorrect because a positive net working capital is a use, not a source, of capital. If
+the net working capital was negative then it would be a source, however a positive net
+working capital means that a company's resources (capital) will be used to support a level
+of current assets higher than current liabilities.
+Answer 13 of 154
+Answer
+Solution
+A.
+C.
+Incorrect because execution instructions indicate how to fill the order.
+B. Incorrect because validity instructions indicate when the order may be filled.
+Correct because clearing instructions indicate how to arrange the final settlement
+of the trade.
+35
+--- PAGE 40 ---
+Answer 14 of 154
+Answer
+Solution
+Incorrect because general corporate costs are more fixed costs and might be better
+modeled using a fixed growth rate based on expected wage inflation.
+Correct because selling and distribution expenses often have a large variable
+component and can be modeled as a percentage of sales.
+Incorrect because cost of sales (cost of goods sold, or COGS) is typically the single
+largest cost for companies that make and/or sell products. Because it has a direct link with
+sales, forecasting this item as a percentage of sales (or as a gross margin) is usually a good
+approach. SG&A expenses often have a less direct relationship with revenues. Although
+SG&A expenses overall are generally less closely linked to revenue than is cost of sales,
+certain SG&A expenses could be more variable than others.
+Answer 15 of 154
+Answer
+Solution
+A.
+Incorrect because preference shares do not have any voting rights, unless explicitly
+allowed for at issuance.
+B.
+Incorrect because preference shareholders generally do not share in the operating
+Performance of the company.
+Correct because preference shares (or preferred stock) rank above common
+shares with respect to the payment of dividends and the distribution of the company's net
+assets upon liquidation.
+Answer 16 of 154
+Answer
+Solution
+A.
+Incorrect because a FCFE model is an example of a present value model,
+while multiplier models are based chiefly on share price multiples or enterprise value
+Correct because present value models include free-cash-flow-to-equity models.
+Incorrect because a FCFE model is an example of a present value model,
+while asset-based valuation models estimate intrinsic value of a common share from the
+estimated value of the assets of a corporation minus the estimated value of its liabilities
+and preferred shares.
+Answer 17 of 154
+Answer
+Solution
+A.
+B.
+Incorrect because 20% is the price return for a price-weighted index.
+Summation of end of period price for the three securities =
+(18+15+21) = 54.
+Summation of beginning of period price for the three securities =
+(20+10+15) = 45.
+Price return = (54/45) - 1 = 0.2 = 20%.
+Correct because 26.67% is the price return for an equal-weighted index.
+Price return for security A is (End of Period Price / Beginning of
+Period Price) - 1 = 18/20 - 1 = - 0.1 = - 10%.
+36
+--- PAGE 41 ---
+Price return for security B is (End of Period Price / Beginning of
+Period Price) -1 = 15/10 - 1 = 0.5 = 50% |
+Price return for security C is (End of Period Price / Beginning of
+Period Price) -1 = 21/15 - 1 = 0.4 = 40% |
+Equal weighting = average of the security's returns = (- 10% + 50% +
+40%)/3 = 26.667% = 26.67%. /
+C.
+Incorrect because 38.33% is the total return [not price return] for an equal-
+weighted index.
+Total return for security A is ((End of Period Price + Dividend) /
+Beginning of Period Price)) - 1 = (18+1)/20 - 1 = - 0.05 = - 5%.
+Price return for security B is ((End of Period Price + Dividend) /
+Beginning of Period Price)) -1 = (15+3)/10 - 1 = 0.8 = 80%
+Price return for security C is ((End of Period Price + Dividend) /
+Beginning of Period Price)) -1 = (21+0)/15 - 1 = 0.4 = 40%
+Equal weighting = average of the security's returns = (- 5% + 80% +
+40%)/3 = 38.333% = 38.33%.
+Answer 18 of 154
+Answer
+Solution
+Incorrect because a sell order at 47.70 would not be described as behind the market.
+Instead it would be the best offer at the market. A buy order at 47.70 would be described as
+Incorrect because the lowest ask in the market is the best offer. A sell order at 48.00
+would be the best offer (ask) at the market, not behind the market.
+Correct because a buy order placed below the best bid is behind the market.
+Similarly, a sell order that is above the best offer (ask) is said to be behind the market. So
+any sell order higher than 48.00 is behind the market.
+Answer 19 of 154
+Answer
+Solution
+Incorrect because from an investor's point of view, putable common or preference
+shares are less risky than their callable or non-callable counterparts. They do not expose
+the investor to the greatest potential risk. Also, dividends on cumulative preference shares
+accrue so that if the company decides not to pay a dividend in one or more periods, the
+unpaid dividends accrue. This feature provides the investor with a greater certainty of
+future cash flows. The non-cumulative feature provides the investor with greater
+uncertainty of future cash flows.
+Incorrect because callable common or preference shares are riskier than their non-
+callable counterparts because the issuer has the option to redeem the shares at a pre-
+determined price. Non-callable shares do not expose the investor to the greatest potential
+risk. Also, dividends on cumulative preference shares accrue so that if the company decides
+not to pay a dividend in one or more periods, the unpaid dividends accrue. This feature
+provides the investor with a certainty of future cash flows.
+C.
+Correct because a callable preference share with non-cumulative dividends has
+greater uncertainty of cash flows than a putable preference share with non-cumulative
+dividends. From an investor's point of view, putable common or preference shares are less
+risky than their callable or non-callable counterparts. The callable preference share with
+non-cumulative dividends has greater uncertainty of cash flows than the non-callable |
+preference share with cumulative dividends on the basis of both its callable feature, as
+previously described, and its non-cumulative feature. Cumulative preference shares have
+lower risk than non-cumulative preference shares.
+37
+--- PAGE 42 ---
+Answer 20 of 154
+Answer
+Solution
+A.
+Incorrect because the value of the price-weighted index is determined by dividing
+the sum of the security values by the divisor, which is typically set at inception to equal the
+initial number of securities in the index. The constituent that has the highest price, also has
+the highest weighting and thus will have the greatest impact on the return of the index. All
+else being equal, this weighting method would not underrepresent securities that
+constitute the largest fraction of the target market. The main disadvantage of price
+weighting is that it results in arbitrary weights for each security. In particular, a stock split
+in any one security causes arbitrary changes in the weights of all the constituents'
+securities. A stock split on a security that represents the largest fraction of the target
+market (pre-split) could cause it to be underrepresented (post-split), but such occurrences
+are random. Moreover, the weighting method does not determine which constituents, large
+or small, will split their stock price.
+Correct because a disadvantage of an equal-weighted index is that securities that
+constitute the largest fraction of the target market value are underrepresented, and
+securities that constitute a small fraction of the target market value are overrepresented.
+Incorrect because the primary advantage of market-capitalization-weighting is that
+constituent securities are held in proportion to their value in the target market.
+Answer 21 of 154
+Answer
+Solution
+A. Correct because P./E1= p/(r - g), where g = b × ROE
+Restating the equation we arrive at: Po/E1 = p/(r - (b × ROE)) where:
+p = dividend payout ratio = (1 - retention rate) = (1 - b)
+r = required rate of return on the stock
+g = dividend growth rate = retention rate × ROE
+Therefore, P./E1 = p/(r - (b × ROE)) is rearranged as: P./E1 = (1 - b)/(r - (b ×
+ROE))
+Rearranging this equation we arrive at: ROE = (((1 -b)/(P./E.)) - r)/-b
+ROE = (((1 - 45%)/8) - 10%)/-45% ~ 6.9%.
+Incorrect because the retention rate and the dividend payout ratio have been
+interchanged. That is, arriving at this answer incorrectly applies 45% as the dividend
+payout ratio and applies 55% as the retention rate in the rearranged ROE calculation of:
+ROE = (C(1 - b)/(P./E.)) - r)/-b. That is, ROE is incorrectly calculated as: ROE = (((1 -
+55%)/8) - 10%)/-55% = 8.0%.
+Incorrect because instead of applying p, the dividend payout ratio, or (1 - b) in the
+numerator, the return ratio has been used in the numerator. That is, ROE was erroneously
+applied as, ROE = (((b)/(P./E.)) - r)/-b. That is, ROE is mistakenly calculated as: ROE =
+C((45%)/8) - 10%)/-45% ~ 9.7%.
+Answer 22 of 154
+Answer
+Solution
+A.
+Incorrect because changes in a company's net income directly affect the book value
+of the company.
+Incorrect because purchases by the company of its own shares directly affect the
+book value of the company.
+38
+--- PAGE 43 ---
+C.
+Correct because a company's book value is not directly affected by investor
+estimates.
+Answer 23 of 154
+Answer
+Solution
+Correct because conservative investors tend to be slow to react to new
+information and continue to maintain their prior views or forecasts.
+Incorrect because herding behavior has been advanced as a possible explanation of
+under reaction and overreaction in financial markets when investors ignore their own
+private information and/or analysis and act as other investors do.
+Incorrect because representative investors assess new information and
+probabilities of outcomes based on similarity to the current state or to a familiar
+Answer 24 of 154
+Answer
+Solution
+Incorrect because a total return index reflects not only the prices of the constituent
+securities but also the reinvestment of all income received since inception. As the
+constituents securities received no income (e.g. dividends or other distributions), the value
+of the price version equals the value of the total return version of the index.
+Correct because a total return index reflects not only the prices of the constituent
+securities but also the reinvestment of all income received since inception. As the
+constituents securities received no income (e.g. dividends or other distributions), the value
+of the price version equals the value of the total return version of the index.
+Incorrect because a total return index reflects not only the prices of the constituent
+securities but also the reinvestment of all income received since inception. As the |
+constituents securities received no income (e.g. dividends or other distributions), the value
+of the price version equals the value of the total return version of the index.
+Answer 25 of 154
+Answer
+Solution
+Incorrect because this would mistake a bid and an offer by
+incorrectly concluding that a size/order of 20 corresponds to $75.80.
+Correct because a limit order conveys almost the same instruction: Obtain the best
+price immediately available, but in no event accept a price higher than a specified limit
+price ($76.00) when buying. Furthermore, immediate or cancel orders (IOC) are good only
+upon receipt by the broker or exchange. If they cannot be filled in part or in whole, they
+cancel immediately. In some markets these orders are also known as fill or kill orders. That
+is, 15 units of the stock would trade or execute immediately at: 5 units at $75.90 and 10
+units at $76.00. The average trade price per unit = ((5 × $75.90) + (10 × $76.00)) /15 ~
+Incorrect because this would neglect that the order is a limit order and calculates
+the average trade price per unit based on 20 units: (($75.90 × 5) + ($76.00 × 10) + ($76.10
+39
+--- PAGE 44 ---
+Answer 26 of 154
+Answer
+Solution
+Correct because validity instructions indicate when the order may be filled.
+Incorrect because clearing instructions indicate how to arrange the final
+settlement of the trade, not when the order may be filled
+Incorrect because execution instructions indicate how to fill the order, not when
+the order may be filled.
+Answer 27 of 154
+Answer
+Solution
+A. Incorrect because stock dividends are not relevant for valuation.
+Incorrect because a stock dividend is a type of dividend in which a company
+distributes additional shares of its common stock (typically, 2%-10% of the shares then
+outstanding) to shareholders instead of cash. This results in an increase, not a reduction in
+the number of shares outstanding.
+Correct because a stock dividend divides the "pie" (the market value of
+shareholders' equity) into smaller pieces without affecting the value of the pie or any
+shareholder's proportional ownership in the company.
+Answer 28 of 154
+Answer
+Solution
+Correct because a global registered share (GRS) is a common share that is traded on
+different stock exchanges around the world in different currencies.
+Incorrect because a GDR is traded in the specified local stock exchange only.
+A depository receipt (DR) is a security that trades like an ordinary share on a local exchange
+and represents an economic interest in a foreign company. There are two types of
+depository receipts including Global depository receipts (GDRs).
+Incorrect because a basket of listed depository receipts (BLDR), which is an
+exchange-traded fund (ETF) that represents a portfolio of depository receipts.
+Answer 29 of 154
+Answer
+Solution
+Incorrect because a stop order is an order in which a trader has specified a stop
+price condition. The stop order may not be filled until the stop price condition has been
+satisfied. Stop-sell orders become valid when prices are falling and stop-buy orders become
+valid when prices are rising, in contrast with market orders which execute at the best price
+immediately available.
+Incorrect because in the case of a limit order, its execution depends on where the
+order is placed relative to the market price, as the broker will obtain the best price
+immediately available, but in no event accept a price higher than a specified limit price
+when buying or accept a price lower than a specified limit price when selling.
+40
+--- PAGE 45 ---
+Correct because a market order instructs the broker or exchange to obtain the
+best price immediately available when filling the order.
+Answer 30 of 154
+Answer
+Solution
+Correct because a reverse stock split involves a reduction in the number of shares
+outstanding with a corresponding increase in share price.
+Incorrect because this describes a stock split, not a reverse stock split. A stock
+split involves an increase in the number of shares outstanding with a consequent decrease
+in share price. A reverse stock split involves a reduction in the number of shares
+outstanding with a corresponding increase in share price.
+Incorrect because a reverse stock split involves a reduction in the number of
+shares outstanding with a corresponding increase in share price
+Answer 31 of 154
+Answer
+Solution
+Incorrect because in contrast to stock dividends and stock splits, share repurchases
+are an alternative to cash dividend payments.
+Incorrect because in contrast to stock dividends and stock splits, share repurchases
+are an alternative to cash dividend payments.
+Correct because a share repurchase is viewed as equivalent to the payment of cash
+dividends of equal value in terms of the effect on shareholders' wealth, all other things
+being equal.
+Answer 32 of 154
+Answer
+Solution
+A.
+Correct because a sponsored DR is when the foreign company whose shares are
+held by the depository has a direct involvement in the issuance of the receipts. Investors in
+sponsored DRs have the same rights as the direct owners of the common shares (e.g., the
+right to vote and the right to receive dividends). In contrast, with an unsponsored DR, the
+underlying foreign company has no involvement with the issuance of the receipts. Instead,
+the depository purchases the foreign company's shares in its domestic market and then
+issues the receipts through brokerage firms in the depository's local market. In this case,
+the depository bank, not the investors in the DR, retains the voting rights.
+Incorrect because a depository receipt (DR) (sponsored or unsponsored) is a
+security that trades like an ordinary share on a local exchange and represents an economic
+interest in a foreign company.
+C.
+Incorrect because a depository receipt (DR) (sponsored or unsponsored) is a
+security that trades like an ordinary share on a local exchange and represents an economic
+interest in a foreign company. The price of each DR will be affected by factors that affect the
+price of the underlying shares, such as company fundamentals, market conditions, analysts'
+recommendations, and exchange rate movements.
+41
+--- PAGE 46 ---
+Answer 33 of 154
+Answer
+Solution
+Correct because a stock dividend divides the "pie" (the market value of
+shareholders' equity) into smaller pieces without affecting the value of the pie or any
+shareholder's proportional ownership in the company. Thus, stock dividends are not
+relevant for valuation. Stock splits and reverse stock splits are similar to stock dividends in
+that they have no economic effect on the company or shareholders.
+Incorrect because a cash dividend is a cash distribution made to a company's
+shareholders. No cash flow from the company to the shareholders happen in case of a stock
+dividend. A stock dividend divides the "pie" (the market value of shareholders' equity) into
+smaller pieces without affecting the value of the pie or any shareholder's proportional
+ownership in the company. Thus, stock dividends are not relevant for valuation.
+Incorrect because a share repurchase (or buyback) is a transaction in which a
+company uses cash to buy back its own shares. A share repurchase is viewed as equivalent
+to the payment of cash dividends of equal value in terms of the effect on shareholders'
+wealth, all other things being equal
+Answer 34 of 154
+Answer
+Solution
+Incorrect because an asset-based valuation of a company uses estimates of the
+market or fair value of the company's assets and liabilities.
+Correct because an asset-based valuation of a company uses estimates of the
+market or fair value of the company's assets and liabilities.
+Incorrect because an asset-based valuation of a company uses estimates of the
+market or fair value of the company's assets and liabilities.
+Answer 35 of 154
+Answer
+Solution
+Incorrect because according to the dividend discount model, each year's dividend, is
+the expected dividend in year t, assumed to be paid at the end of the year, not at the
+beginning of each year.
+Incorrect because according to the dividend discount model, each year's dividend is
+the expected dividend in year t, assumed to be paid at the end of the year, not at the
+midpoint of each year.
+Correct because according to the dividend discount model, each year's dividend is
+the expected dividend in year t, assumed to be paid at the end of the year.
+Answer 36 of 154
+Answer
+Solution
+Incorrect because it confuses the dividend payout ratio with the dividend yield in
+the Gordon growth model equation resulting in: D./Po = r - g = 0.12 - 0.04 = 0.08 = 8%.
+42
+--- PAGE 47 ---
+Incorrect because it confuses the dividend payout ratio as the dividend growth rate
+divided by the required rate of return, resulting in p = 0.04/0.12 ~ 0.333 = 33%. This is also
+closest to the product of the forward P/E and the dividend growth rate: 8.0 × 0.04 = 0.32 =
+Correct because according to the Gordon growth model equations =2
+mato, over a dead, required rate return and a divided grove are one
+dividend payout ratio p = 8.0 × (0.12 - 0.04) = 0.64 = 64%.
+Answer 37 of 154
+Answer
+Solution
+Incorrect because illiquid assets would not have easily determinable market (fair)
+values and would be very difficult to analyze using asset valuation methods.
+Correct because asset-based valuations work well for companies that do have a
+high proportion of current assets and current liabilities.
+Incorrect because asset-based valuations work well for companies that do not have
+a high proportion of intangible or 'off the books' assets.
+Answer 38 of 154
+Answer
+Solution
+B. Incorrect because this feature is specific to fixed income indexes.
+Correct because both equity and fixed income indexes can be constructed according
+to sector. Similar to equities, fixed-income securities can be categorized according to the
+issuer's economic sector, the issuer's geographic region, or the economic development of
+the issuer's geographic region.
+Incorrect because this feature is specific to fixed income indexes.
+Answer 39 of 154
+Answer
+Solution
+Incorrect because arbitrageurs provide liquidity to buyers and sellers who arrive at
+different markets at the same time. They move liquidity across markets. Arbitrageurs
+provide liquidity to the markets because they make it easier for buyers and sellers to trade
+when and where they want to trade.
+Incorrect because the presence of arbitrageurs helps pricing discrepancies
+C.
+Correct because arbitrageurs are traders who engage in such trades to benefit from
+pricing discrepancies (inefficiencies) in markets. Such trading activity contributes to
+market efficiency. The presence of these arbitrageurs helps pricing discrepancies disappear
+quickly. (
+43
+--- PAGE 48 ---
+Answer 40 of 154
+Answer
+Solution
+A.
+Correct because an efficient market is thus a market in which asset prices reflect all
+past and present information.
+Incorrect because in an efficient market, prices should be expected to react only to
+the elements of information releases that are not anticipated fully by investors—-that is, to
+the "unexpected" or "surprise" element of such releases.
+Incorrect because consistent, superior, risk-adjusted returns (net of all expenses)
+are not achievable in an efficient market.
+Answer 41 of 154
+Answer
+Solution
+Correct because an increase in transaction costs will increase the price discrepancy
+between market price and efficient price. Higher transaction costs make it more expensive
+for traders to exploit market inefficiencies, thereby decreasing market efficiency.
+Inefficiencies may also be unexploitable if the amount of the transaction cost offsets the
+amount of the price discrepancy. A price discrepancy must be sufficiently large to leave the
+investor with a profit (adjusted for risk) after taking account of the transaction costs and
+information-acquisition costs to reach the conclusion that the discrepancy may represent a
+Incorrect because rules and regulations that promote fairness and efficiency in a
+market include those pertaining to the disclosure of information and illegal insider trading.
+Incorrect because an increase in the number of market participants increases
+efficiency. If a large number of investors (individual and institutional follow the major
+financial markets closely on a daily basis, and if mispricings exist in these markets,
+investors will act so that these mispricings disappear quickly.
+Answer 42 of 154
+Answer
+Solution
+Incorrect because changes in the lifestyle of people happen due to societal
+influences. Societal changes involving how people work, spend their money, enjoy their
+leisure time, and conduct other aspects of their lives can have significant effects on the
+sales of various industries.
+Correct because changes in distribution of age happen due to demographic
+influence. Changes in population size, in the distributions of age and gender, and in other
+demographic characteristics may have significant effects on economic growth and on the
+amounts and types of goods and services consumed.
+Incorrect because changes in spending behavior of the customers happen due to
+societal influences. Societal changes involving how people work, spend their money, enjoy
+their leisure time, and conduct other aspects of their lives can have significant effects on
+the sales of various industries.
+44
+--- PAGE 49 ---
+Answer 43 of 154
+Answer
+Solution
+Incorrect because it is difficult, compared with equity indexes, for investors to
+replicate fixed-income indexes and duplicate their performance.
+Correct because compared to equity indexes, fixed-income index providers must
+contact dealers to obtain current prices on constituent securities to update the index or
+they must estimate the prices of constituent securities using the prices of traded fixed-
+income securities with similar characteristics.
+Incorrect because the number of fixed-income securities is many times larger than
+the number of equity securities.
+Answer 44 of 154
+Answer
+Solution
+A.
+Correct because at inception, the values of the price and total return versions of an
+index are equal. As time passes, however, the value of the total return index will exceed the
+value of the price return index. (
+Incorrect because at inception, the values of the price and total return versions of an
+index are equal. As time passes, however, the value of the total return index will exceed the
+value of the price return index.
+C.
+Incorrect because at inception, the values of the price and total return versions of an
+index are equal. As time passes, however, the value of the total return index will exceed the
+value of the price return index.
+Answer 45 of 154
+Answer
+Solution
+A.
+Correct because behavioral finance allows for the possibility that the dislike for risk
+is not symmetrical, in contrast to the more general models where researchers assume that
+investors do not like risk (risk aversion), whether the risk is that returns are higher than
+expected or lower than expected. (
+B.
+Incorrect because behavioral finance research supports the phenomenon that
+investors are loss averse. Behavioral finance allows for the possibility that the
+dissatisfaction resulting from a loss exceeds the satisfaction resulting from a gain of the
+same magnitude. Some argue that behavioral theories of loss aversion can explain observed
+overreaction in markets.
+C.
+Incorrect because behavioral finance research supports the phenomenon that
+investors are overconfident. Evidence has suggested that overconfidence results in
+mispricing for US, UK, German, French, and Japanese markets.
+Answer 46 of 154
+Answer
+Solution
+A.
+Incorrect because companies issue equity to both make acquisitions and ensure that
+debt covenants are met.
+B.
+Incorrect because companies issue equity to both make acquisitions and ensure that
+debt covenants are met.
+C.
+Correct because companies issue equity to both make acquisitions and ensure that
+debt covenants are met.
+45
+--- PAGE 50 ---
+Answer 47 of 154|
+Answer
+Solution
+Incorrect because proxy voting is defined as shareholders may vote by proxy, which
+allows a designated party—such as another shareholder, a shareholder representative, or
+management-to vote on the shareholders' behalf.
+Incorrect because cumulative voting allows shareholders to direct their total voting
+'ights to specific candidates, as opposed to [statutory voting] having to allocate their votins
+rights evenly among all candidates.
+Correct because cumulative voting allows shareholders to direct their total voting
+rights to specific candidates, as opposed to [statutory voting] having to allocate their voting
+rights evenly among all candidates.
+Answer 48 of 154
+Answer
+Solution
+Incorrect because preference shares (or preferred stock) rank above common
+shares with respect to the payment of dividends and the distribution of the company's net
+assets upon liquidation. Their [convertible preference shares'] price is less volatile than the
+underlying common shares because the dividend payments are known and more stable.
+Correct because convertible preference shares allow investors to benefit from a rise
+in the price of the common shares through the conversion option.
+Incorrect because the use of convertible preference shares is a popular financing
+option in venture capital and private equity transactions in which the issuing companies
+are considered to be of higher risk and when it may be years before the issuing company
+'goes public' (i.e., issues common shares to the public).
+Answer 49 of 154
+Answer
+Solution
+Incorrect because growth industries would include industries with specific demand
+dynamics that are so strong that they override the significance of broad economic or other
+external factors and generate growth regardless of overall economic conditions, although
+their rates of growth may slow during an economic downturn.
+Incorrect because a cyclical industry is one whose profits are strongly correlated
+with the strength of the overall economy. Such companies experience wider-than-average
+fluctuations in demand—high demand during periods of economic expansion and low
+demand during periods of economic contraction—and/or are subject to greater-than-
+average profit variability related to high operating leverage (i.e., high fixed costs).
+C.
+Correct because defensive industries and companies are those whose revenues and
+profits are least affected by fluctuations in overall economic activity. These
+industries/companies tend to produce staple consumer goods (e.g., bread), to provide basic
+services (grocery stores, drug stores, fast food outlets).
+Answer 50 of 154
+Answer
+Solution
+Correct because brokered markets are markets in which brokers arrange trades
+among their clients. Brokers organize markets for instruments for which finding a buyer or
+seller willing to trade is difficult because the instruments are unique.
+Incorrect because organizing order-driven markets for these instruments (assets for
+which finding a buyer or seller is difficult) is not sensible because too few traders would
+submit orders for them.
+46
+--- PAGE 51 ---
+Incorrect because dealers generally are unable or unwilling to hold these assets in
+their inventories, they will not make markets in them.
+Answer 51 of 154
+Answer
+Solution
+A.
+Incorrect because price multiples are popular with investors because the multiples
+can be calculated easily.
+B.
+ncorrect because the major advantage of using price multiples is that they allow fo
+elative comparisons, both cross-sectional (versus the market or another comparable) an
+in time series.
+that are not easily comparable.
+Answer 52 of 154
+Answer
+Solution
+A.
+Incorrect because enterprise value is most frequently determined as market
+capitalization plus market value of preferred stock plus market value of debt minus cash
+and investments (cash equivalents and short-term investments). Enterprise value
+increases with an increase in the market value, not book value, of debt.
+B.
+Incorrect because enterprise value is most frequently determined as market
+capitalization plus market value of preferred stock plus market value of debt minus cash
+and investments (cash equivalents and short-term investments). Enterprise value
+increases with a decrease, not increase, in the market value of cash and investments.
+Correct because enterprise value is most frequently determined as market |
+capitalization plus market value of preferred stock plus market value of debt minus cash
+and investments (cash equivalents and short-term investments). Therefore, enterprise
+value increases with an increase in the market value of preferred stock.
+Answer 53 of 154
+Answer
+Solution
+Incorrect because examples of classification systems based on products and/or
+services include the commercial classification systems ... namely, the Global Industry
+Classification Standard (GICS).
+Incorrect because examples of classification systems based on products and/or
+services include the commercial classification systems ... namely, the Global Industry
+Classification Standard (GICS).
+Correct because examples of classification systems based on products and/or
+services include the commercial classification systems ... namely, the Global Industry
+Classification Standard (GICS).
+Answer 54 of 154
+Answer
+Solution
+A.
+Correct because commodity indexes consist of futures contracts on one or more
+commodities.
+Incorrect because hedge fund indexes reflect the returns on hedge funds. Hedge
+funds are private investment vehicles that typically use leverage and long and short
+47
+--- PAGE 52 ---
+investment strategies. A number of research organizations maintain databases of hedge
+fund returns and summarize these returns into indexes. Although the underlying hedge
+funds may contain futures contracts, the indexes are not comprised of futures contracts.
+Incorrect because a broad equity market index, as its name suggests, represents an
+entire given equity market and typically includes securities representing more than 90
+percent of the selected market. Although the underlying securities may include contracts,
+the index is not comprised of futures contracts.
+Answer 55 of 154
+Answer
+Solution
+Incorrect because external factors affecting an industry's growth include
+contrast, cost structures (or cost conditions) are internal factors.
+Incorrect because external factors affecting an industry's growth include
+macroeconomic, technological, demographic, governmental, and social influences. In
+contrast, economies of scale is an internal factor.
+Correct because external factors affecting an industry's growth include
+macroeconomic, technological, demographic, governmental, and social influences.
+Answer 56 of 154
+Answer
+Solution
+A.
+Correct because companies often raise money for projects by selling (issuing)
+ownership interests (e.g., corporate common stock or partnership interests). Although
+these equity instruments legally represent ownership in companies rather than loans to the
+companies, selling equity to raise capital is simply another mechanism for moving money
+from the future to the present.
+Incorrect because issuing a stock dividend would not be an activity the company
+would do to fund a capital project. Stock dividends are a non-cash form of dividends and
+the company distributes additional shares of its common stock to shareholders instead of
+cash. Thus stock dividends will flow to shareholders, not the capital project.
+Incorrect because issuing a stock dividend would not be an activity the company
+would do to fund a capital project. Stock dividends are a non-cash form of dividends and
+the company distributes additional shares of its common stock to shareholders instead of
+cash. Thus stock dividends will flow to shareholders, not the capital project.
+Answer 57 of 154
+Answer
+Solution
+A.
+Incorrect because ex-dividend date is followed closely (one or two business days
+later) by the holder-of-record date (also called the owner-of-record date, shareholder-of-
+record date, record date, date of record, or date of book closure), the date that a
+shareholder listed on the company's books will be deemed to have ownership of the shares
+Incorrect because the final milestone [in the dividend payment chronology] is the
+payment date (or payable date), which is the day that the company actually mails out (or
+electronically transfers) a dividend payment to shareholders.
+Correct because first is the declaration date, the day that the company issues a
+statement declaring a specific dividend. Next comes the ex-dividend date (or ex- date), the
+first date that a share trades without (i.e., "ex") the dividend.
+48
+--- PAGE 53 ---
+Answer 58 of 154
+Answer
+Solution
+Correct because Company 1's P/S and P/B are both the highest compared to those
+of its two peers and the industry average. All else being equal, high P/S and P/B multiples
+point to relatively expensive valuations. Therefore, in the absence of conflict between the
+indications given by P/S and P/B (as both measures are the highest for the same company),
+the company most likely to be overvalued is Company 1.
+Incorrect because the P/S and P/B of Company 2 are lower than those of both
+Company 1 and the industry average.
+Incorrect because the P/S and P/B of Company 3 are lower than those of both
+Company 1 and the industry average.
+Answer 59 of 154
+Answer
+Solution
+Incorrect because utilities are classified as non-cyclical. Examples of non-cyclical
+industries are food and beverage, household and personal care products, health care, and
+utilities.
+B.
+Correct because examples of cyclical industries and broader sectors are autos,
+housing, basic materials, industrials, and technology.
+C.
+Incorrect because health care is classified as non-cyclical. Examples of non-cyclical
+industries are food and beverage, household and personal care products, health care, and
+utilities.
+Answer 60 of 154
+Answer
+Solution
+A.
+Incorrect because in price weighting, the weight on each constituent security is
+determined by dividing its price by the sum of all the prices of the constituent securities,
+which means the lower free float (due to increased weight of controlling shareholders) has
+no impact on constituent weights.
+B.
+Incorrect because the equal weighting assigns an equal weight to each constituent
+security at inception, which means the lower free float (due to increased number of shares
+held by controlling shareholders) has no impact on constituent weights.
+Correct because float-adjusted market-capitalization-weighted indexes reflect the
+shares available for public trading [excluding the ones held by controlling shareholders] by
+multiplying the market price per share by the number of shares available to the investing
+public (ie., the float-adjusted market capitalization), which means constituent weights are
+Answer 61 of 154
+Answer
+Solution
+Incorrect because free-cash-flow-to-equity (FCFE) can be expressed as FCFE = CFO -
+FCInv + Net borrowing [not minus net borrowing] where CFO is cash flow from operations
+and FCInv is fixed capital investment.
+Correct because free-cash-flow-to-equity (FCFE) can be expressed as FCFE = CFO -
+FCInv + Net borrowing where CFO is cash flow from operations and FCInv is fixed capital
+49
+--- PAGE 54 ---
+Incorrect because free-cash-flow-to-equity (FCFE) can be expressed as FCFE = CFO -
+FCInv [not +FCInv] + Net borrowing [not minus net borrowing] where CFO is cash flow
+from operations and FCInv is fixed capital investment.
+Answer 62 of 154
+Answer
+Solution
+Incorrect because the main disadvantage of price weighting is that it results in
+arbitrary weights for each security. It does not have a contrarian effect.
+Correct because fundamentally weighted indexes generally will have a contrarian
+'effect' in that the portfolio weights will shift away from securities that have increased in
+relative value and toward securities that have fallen in relative value whenever the
+portfolio is rebalanced,
+Incorrect because a market capitalization weighting method leads to overweighting
+stocks that have risen in price (and may be overvalued) and underweighting stocks that
+have declined in price (and may be undervalued). The effect of this weighting method is
+similar to a momentum investment strategy in that over time, the securities that have risen
+in price the most will have the largest weights in the index.
+Answer 63 of 154
+Answer
+Solution
+A.
+Correct because EV is often viewed as the cost of a takeover and EBITDA is a proxy
+for operating cash flow. Companies with relatively low EV/EBITDA multiples are likely to
+be undervalued. Company 1 has the lowest EV/EBITDA multiple among the three.
+Company 1: EV/EBITDA = 100,000,000 / 8,000,000 = 12.5;
+Company 2: EV/EBITDA = 150,000,000 / 10,000,000 = 15.0;
+Company 3: EV/EBITDA = 200,000,000 / 15,000,000 = 13.3.
+Incorrect because Company 1's EV/EBITDA multiple is lower than either Company
+2's or Company 3's multiple which indicates that Company 1 is likely the most undervalued
+Incorrect because Company 1's EV/EBITDA multiple is lower than either Company
+2's or Company 3's multiple which indicates that Company 1 is likely the most undervalued
+Answer 64 of 154
+Answer
+Solution
+Incorrect because as unregulated entities hedge funds are not required to report
+their performance. This means a hedge fund index is unlikely to be composed of regulated
+entities.
+Incorrect because a consequence of the voluntary performance reporting is the
+potential forestrivarship bias.
+Correct because frequently, a hedge fund reports its performance to only one
+database. The result is little overlap of funds covered by the different indices. With little
+overlap between their constituents, different global hedge funds indices may reflect very
+different performance for the hedge fund industry over the same period of time.
+50
+--- PAGE 55 ---
+Answer 65 of 154
+Answer
+Solution
+A. Incorrect because in the weak-form efficient market hypothesis, security prices
+fully reflect all past market data. It does not include all publicly known and available
+information.
+Correct because in a semi-strong-form efficient market, prices reflect all publicly
+known and available information.
+C.
+Incorrect because in a strong-form efficient market, security prices fully reflect
+both public and private information.
+Answer 66 of 154
+Answer
+Solution
+A.
+Incorrect because in a highly efficient market, a passive investment strategy is
+preferred to an active investment strategy because of lower costs (for example, transaction
+and information-seeking costs).
+B.
+Correct because in a highly efficient market, a passive investment strategy (i.e.,
+buying and holding a broad market portfolio) that does not seek superior risk-adjusted
+returns is preferred to an active investment strategy because of lower costs (for example,
+transaction and information-seeking costs).
+Incorrect because since there are no inefficiencies to exploit in a highly efficient
+market, an active investment strategy would most likely generate the same risk-adjusted
+returns as a passive investment strategy if expenses are not considered. Consistent,
+superior, risk- adjusted returns (net [not before] of all expenses) are not achievable in an
+efficient market. In a highly efficient market, a passive investment strategy (i.e., buying and
+holding a broad market portfolio) that does not seek superior risk-adjusted returns is
+preferred to an active investment strategy.
+Answer 67 of 154
+Answer
+Solution
+A.
+Incorrect because fundamental analysis involves the estimation of an asset's value
+using company data, such as earnings and sales forecasts and not stock price patterns.
+Instead, technical analysis is the use of price patterns in attempt to profit from them.
+B.
+Incorrect because fundamental analysis is an attempt to make active portfolio
+management decisions, not passive management. Passive management focuses on
+replicating indexes as investment vehicles.
+C.
+Correct because fundamental analysis is necessary in a well-functioning market
+because this analysis helps the market participants understand the value implications of
+information.
+51
+--- PAGE 56 ---
+Answer 68 of 154
+Answer
+Solution
+Correct because external factors affecting an industry's growth include
+macroeconomic, technological, demographic, governmental, and social influences.
+Incorrect because barriers to entry are considered internal factors affecting an
+industry, while external factors affecting an industry's growth include macroeconomic,
+technological, demographic, governmental, and social influences.
+Incorrect because industry concentration is considered an internal factor affecting
+an industry, while external factors affecting an industry's growth include macroeconomic,
+technological, demographic, governmental, and social influences.
+Answer 69 of 154
+Answer
+Solution
+Incorrect because in the weak-form efficient market hypothesis, security prices
+fully reflect all past market data, which refers to all historical price and trading volume |
+information. This answer is incomplete as it does not include trading volume information.
+Correct because in the weak-form efficient market hypothesis, security prices
+fully reflect all past market data, which refers to all historical price and trading volume
+Incorrect because in the weak-form efficient market hypothesis, security prices
+fully reflect all past market data, which refers to all historical price and trading volume
+information but does not refer to current earnings information.
+Answer 70 of 154
+Answer
+Solution
+A.
+Incorrect because security market indices do not serve as proxies for measuring
+nonsystematic risk. Nonsystematic risk is risk that is local or limited to a particular asset
+or industry that need not affect assets outside of that asset class. Investors are capable of
+avoiding nonsystematic risk through diversification by forming a portfolio of assets that
+are not highly correlated with one another. Security market indices are usually broad and
+well diversified. They do serve as market proxies when measuring risk-adjusted
+performance. The beta of an actively managed portfolio allows investors to form a passive
+alternative with the same level of systematic risk.
+Correct because indices play a critical role as proxies for asset classes in asset
+allocation models.
+Incorrect because asset-based valuation is a method for valuing individual
+companies, so a broad security market indices is not a useful proxy. Asset-based valuation
+of a company uses estimates of the market or fair value of the company's assets and
+liabilities. Asset-based valuation models are frequently used together with multiplier
+models to value private companies. As public companies increase reporting or disclosure of
+fair values, asset-based valuation may be increasingly used to supplement present value
+and multiplier models of valuation.
+52
+--- PAGE 57 ---
+Answer 71 of 154
+Answer
+Solution
+Incorrect because in price weighting, the weight on each constituent security is
+determined by dividing its price by the sum of all the prices of the constituent
+securities and not by market cap, which is price multiplied by shares outstanding.
+Incorrect because this method assigns an equal weight to each constituent security
+at inception and therefore the weight is not determined by market cap, which is price
+multiplied by shares outstanding.
+Correct because in market-capitalization weighting, or value weighting, the
+weight on each constituent security is determined by dividing its market capitalization by
+the total market capitalization (the sum of the market capitalization) of all the securities in
+the index. Market capitalization or value is calculated by multiplying the number of shares
+outstanding by the market price per share.
+Answer 72 of 154
+Answer
+Solution
+A.
+Correct because from an investor's point of view, putable common or preference
+shares are less risky than their callable or non-callable counterparts because they give the
+investor the option to sell the shares to the issuer at a pre-determined price. As a result,
+putable shares generally pay a lower dividend than non-putable shares.
+Incorrect because callable common or preference shares are riskier than their non-
+callable counterparts because the issuer has the option to redeem the shares at a pre-
+determined price. Callable shares generally pay a higher dividend to compensate investors
+for the risk that the shares could be called in the future.
+Incorrect because from an investor's point of view, putable common or preference
+shares are less risky than their callable or non-callable counterparts because they give the
+investor the option to sell the shares to the issuer at a pre-determined price. The lower risk
+of putables shares results in a lower dividend than non-callable share
+Answer 73 of 154
+Answer
+Solution
+A.
+Incorrect because corporations can issue new stock via a rights offering. In a rights
+offering, the corporation distributes rights to buy stock at a fixed price to existing
+shareholders in proportion to their holdings.
+Incorrect because in a best effort offering, the investment bank acts only as broker.
+They do not guarantee the sale of the entire issue at a negotiated offering price.
+Correct because in an underwritten offering—-the most common type of
+offering—-the investment bank guarantees the sale of the issue at an offering price that it
+negotiates with the issuer.
+Answer 74 of 154
+Answer
+Solution
+A.
+Incorrect because by going private, management can adopt a more long-term focus
+and can eliminate certain costs that are necessary to operate a publicly traded company.
+Whereas in operating a publicly traded company, management often feels pressured to
+focus on short-term results (e.g., meeting quarterly sales and earnings targets from
+analysts biased toward near-term price performance) instead of operating the company to
+53
+--- PAGE 58 ---
+obtain long-term sustainable revenue and earnings growth. There are three primary types
+of private equity investments: venture capital, leveraged buyouts, and private investment
+in public equity (or PIPE).
+Incorrect because by going private, management can adopt a more long-term focus
+and can eliminate certain costs that are necessary to operate a publicly traded
+company. Whereas in operating a publicly traded company, management often feels
+pressured to focus on short-term results (e.g., meeting quarterly sales and earnings targets
+from analysts biased toward near-term price performance) instead of operating the
+company to obtain long-term sustainable revenue and earnings growth. There are three
+primary types of private equity investments: venture capital, leveraged buyouts, and
+private investment in public equity (or PIPE).
+Correct because in operating a publicly traded company, management often feels
+pressured to focus on short-term results (e.g., meeting quarterly sales and earnings targets
+from analysts biased toward near-term price performance) instead of operating the
+company to obtain long-term sustainable revenue and earnings growth.
+Answer 75 of 154
+Answer
+Solution
+Incorrect because the value of the index at the end of period 2, not Period 3 =
+Beginning value × (1 + Period 1 return) × (1 + Period 2 return) = 100 × (100 + 12%) × (100
+- 8%) = 103.04, which is closest to 103.
+Correct because it is the value of the index at the end of period 3 = Beginning value
+× (1+Period 1 return) × (1 + Period 2 return) × (1 + Period 3 return) = 100 × (100 + 12%) ×
+(100 - 8%) × (1 + 2%) = 105.10, which is closest to 105. |
+Incorrect because returns for the three periods are added, not compounded:
+Beginning value + (100 × Period 1 return) + (100 × Period 2 return) + (100 × Period 3
+return) = 100 + (100 × 12%) + (100 × - 8%) + (100 × 2%) = 100 + 12 - 8 + 2 = 106.
+Answer 76 of 154
+Answer
+Solution
+Correct because how accurately prices reflect fundamental information depends on
+the costs of obtaining fundamental information and on the liquidity available to well-
+informed traders. If filling orders is very costly, informed trading may not be profitable. In
+that case, information-motivated traders will not commit resources to collect and analyze
+data and they will not trade. Without their research and their associated trading, prices
+would be less informative.
+Incorrect because trading costs do impact informational efficiency: higher costs
+result in less informed trading and thereby a decrease in efficiency.
+Incorrect because higher trading costs result in less informed trading and thereby a
+decrease in efficiency.
+Answer 77 of 154
+Answer
+Solution
+A. Incorrect because it uses the retention rate instead of the payout ratio;
+22 0.60 / (0.085 - g) and g = 0.0577 or 5.8%.
+Correct because justified forward P/E = p / (r- g), where p = payout ratio = (1 -
+retention rate) and r = required rate of return = nominal risk-free rate + risk premium.
+54
+--- PAGE 59 ---
+22 = (1 - 0.60) / ((0.025 + 0.06) - g).
+22 0.40 / (0.085 - g) and g = 0.0668 = 6.7%.
+C.
+Incorrect because it uses the current stock price instead of the P/E ratio to solve
+for g: 36 = 0.40 / (0.085 - g) and g = 0.0739 = 7.4%.
+Answer 78 of 154
+Answer
+Solution
+Correct because investment banks provide advice to their mostly corporate clients
+offering (sometimes called a secondary offering).
+Incorrect because depository institutions include commercial banks, savings and
+loan banks, credit unions, and similar institutions that raise funds from depositors and
+other investors and lend it to borrowers. The banks give their depositors interest and
+transaction services, such as check writing and check cashing, in exchange for using their
+Incorrect because multilateral trading facilities (MTFs) are trading venues that
+function like exchanges but that do not exercise regulatory authority over their subscribers
+except with respect to the conduct of their trading in their trading systems.
+Answer 79 of 154
+Answer
+Solution
+Correct because if securities markets are weak-form and semi-strong-form efficient,
+the implication is that active trading, whether attempting to exploit price patterns or public
+information, is not likely to generate abnormal returns. In other words, portfolio managers
+cannot beat the market on a consistent basis, so therefore, passive portfolio management
+should outperform active portfolio management.
+B.
+implication is that active trading attempting to exploit price patterns is not likely to
+generate abnormal returns. In other words, portfolio managers cannot beat the market on
+a consistent basis, so therefore, passive portfolio management should outperform active
+portfolio management.
+Incorrect because if securities markets are semi-strong-form efficient, the
+implication is that active trading attempting to exploit public information is not likely to
+generate abnormal returns. In other words, portfolio managers cannot beat the market on
+a consistent basis, so therefore, passive portfolio management should outperform active
+portfolio management.
+Answer 80 of 154
+Answer
+Solution
+Incorrect because multi-market indexes usually comprise indexes from different
+countries and are designed to represent multiple security markets. Multi-market indexes
+may represent multiple national markets, geographic regions, economic development
+groups, and, in some cases, the entire world. A multi-market index would not be used as a
+benchmark for a single country ETF.
+55
+--- PAGE 60 ---
+B.
+index.
+Incorrect because a small cap growth index is a style index, not a multi-market
+Correct because indexes also serve as market proxies when measuring risk-
+adjusted performance. The beta of an actively managed portfolio allows investors to form
+passive alternative with the same level of systematic risk. In this case, multi-marke
+indexes usually comprise indexes from different countries would serve as benchmarks to
+calculate beta for the portfolios of global stock managers.
+Answer 81 of 154
+Answer
+Solution
+A.
+Incorrect because industry classification systems are developed and used by both
+commercial entities and various governmental agencies.
+B.
+Incorrect because industry classification systems are developed and used by both
+commercial entities and various governmental agencies.
+Correct because industry classification systems are developed and used by both
+commercial entities and various governmental agencies.
+Answer 82 of 154
+Answer
+Solution
+Incorrect because, if ROE is used instead of the required rate of return, the intrinsic
+value = $1.048/(0.12 - 0.048) = $1.048/0.072 ~$14.56.
+Incorrect because, if Do is used instead of D., the intrinsic value = $1.00/(0.10 -
+0.048) = $1.00/0.052 = $19.23.
+Correct because intrinsic value = Vo= Di/(r - g). Therefore, Vo = $1.048/(0.10 -
+0.048) = $1.048/0.052 = $20.15, where:
+g = ROE × retention rate = 0.12 × (1 - 0.60) = 0.048;
+D, = Do × (1 + g) = $1.00 × 1.048 = $1.048.
+Answer 83 of 154
+Answer
+Solution
+A. Correct because in the case of a strong-form efficient market, insiders would not be
+able to earn abnormal returns from trading on the basis of private information. Market
+prices reflect private information under strong form market efficiency.
+Incorrect because it is possible to earn abnormal profits from trading on private
+information when the market is weak-form efficient only. Market prices do not reflect
+private information under weak form market efficiency.
+Incorrect because it is possible to earn abnormal profits from trading on private
+information when the market is semi-strong-form efficient only. Market prices do not
+reflect private information under semi-strong form market efficiency.
+Answer 84 of 154
+Answer
+Solution
+A. Correct because in the GICS each company is assigned to a sub-industry according
+to its principal business activity. Each sub-industry belongs to a particular industry; each
+industry belongs to an industry group; and each group belongs to a sector. In June 2009,
+56
+--- PAGE 61 ---
+the GICS classification structure comprised four levels of detail consisting of 154 sub-
+industries, 68 industries, 24 industry groups, and 10 sectors. Therefore, a sector is the
+broadest level of classification.
+Incorrect because a sector is the broadest level of classification. Each industry
+belongs to an industry group; and each group belongs to a sector.
+Incorrect because a sector is the broadest level of classification. Each industry
+belongs to an industry group; and each group belongs to a sector.
+Answer 85 of 154
+Answer
+Solution
+Correct because in the weak form of market efficiency, market prices reflect all past
+market data; however, it does not incorporate all public information. Therefore, investors
+may use fundamental analysis to outperform the market.
+Incorrect because in a semi-strong market, all public information - past and present
+- is available making fundamental analysis less effective.
+Incorrect because in a strong-form efficient market, security prices fully reflect both
+public and private information. In the case of a strong-form efficient market, insiders would
+not be able to earn abnormal returns from trading (even) on the basis of private
+information. Therefore, they cannot outperform the market using fundamental analysis.
+Answer 86 of 154
+Answer
+Solution
+A.
+Incorrect because price-weighted indexes are not rebalanced because the weight of
+each constituent security is determined by its price.
+B.
+Correct because rebalancing is necessary because the weights of the constituent
+securities change as their market prices change. The weights of the securities in the equal-
+weighted index at the end of the period are no longer equal. Therefore equal-weighted
+indexes are regularly rebalanced.
+Incorrect because price-weighted indexes are not rebalanced because the weight of
+each constituent security is determined by its price.
+Answer 87 of 154
+Answer
+Solution
+Correct because industry-level forces driving industry competition include: threat
+of new entrants, substitution threats, customer and supplier bargaining forces, the
+competitive forces in the industry (rivalry), life-cycle issues, and business-cycle
+considerations.
+B.
+Incorrect because macro forces (rather than industry forces) include
+macroeconomic, demographic, environmental, governmental, social, and technological
+influences affecting the industry.
+Incorrect because macro forces (rather than industry forces) include
+macroeconomic, demographic, environmental, governmental, social, and technological
+influences affecting the industry.
+--- PAGE 62 ---
+Answer 88 of 154
+Answer
+Solution
+Correct because it is the price return for the price-weighted index of the three
+stocks and is computed as follows:
+The price return of an index is expressed asPR, = VeRY PRIe = VERIA - 1
+where:
+VPRI: = value of the price return index at the end of the period (EOP) = sum of prices
+at EOP
+Vera = value of the price return index at the beginning of the period (BOP) = sum of
+prices at BOP
+Price return = (20.00 + 13.50 + 14.00) / (25.00 + 10.00 + 10.00) - 1 =
+(47.50/45.00 - 1) = 0.0556
+= 5.56% = 5.6%.
+Incorrect because it is the total return for a price-weighted index of the three stocks
+computed as follows:
+The total return for the index is expressed asTR, = *PRIs- YeRo time,
+InC, = the total income (dividends and/or interest) from all securities in the index
+held over the period.
+Total return = (20.00 +2.00 + 13.50 +0.50 + 14.00 + 0.00) / (25.00 + 10.00 +
+10.00) - 1
+= (50.00 / 45.00) - 1 = 0.1111 = 11.11% = 11.1%.
+Incorrect because it is the price return for a market-capitalization weighted index of
+the three stocks computed as follows:
+Market-Cap price return = { w, × (Pn/Pio)|
+where:
+Pu = end-of-period price of the in security
+Po = begin-of-period price of the in security
+Total portfolio market capitalization at beginning of period = 250 + 400 ÷500 =
+1150
+w, = fraction of the portfolio allocated to the iu security; W, + W2 + W3 = 1.00
+W, = 250 / 1,150 = 0.2174, W½ = 400 / 1,150 = 0.3478, W, = 500 / 1,150 = 0.4348.
+Price return = 0.2174 × (-20%) + 0.3478 × (35%) + 0.4348 × (40%).
+Price return = -4.348 + 12.174 + 17.391 = 25.22% = 25.2%.
+58
+--- PAGE 63 ---
+Answer 89 of 154
+Answer
+Solution
+A.
+Incorrect because most government and commercial classification systems are
+reviewed and, if necessary, updated from time to time. Generally, commercial classification
+systems are adjusted more frequently than government classification systems, which may
+be updated only every five years or so.
+B.
+Incorrect because most government and commercial classification systems are
+reviewed and, if necessary, updated from time to time. Generally, commercial classification
+systems are adjusted more frequently than government classification systems, which may
+be updated only every five years or so.
+C.
+Correct because most government and commercial classification systems are
+reviewed and, if necessary, updated from time to time. Generally, commercial classification
+systems are adjusted more frequently than government classification systems, which may
+be updated only every five years or so.
+Answer 90 of 154
+Answer
+Solution
+A.
+Incorrect because intrinsic value refers to the true value of an asset. And a primary
+means to estimate a company's true or intrinsic value is the present value of its future
+projected cash flows.
+orrect because return on equity (ROE) is computed as net income available t
+rdinary shareholders (i.e., after preferred dividends have been deducted) divided by th
+average total book value of equity (BVE).
+Incorrect because companies try to raise capital at the lowest possible cost, [and]
+the company's cost of equity is often used as a proxy for the investors' minimum required
+rate of return.
+Answer 91 of 154
+Answer
+Solution
+Incorrect because style indexes represent groups of securities classified according
+to market capitalization, value, growth, or a combination of these characteristics. They are
+intended to reflect the investing styles of certain investors, such as the growth investor,
+value investor, and small-cap investor.
+B.
+Incorrect because sector indexes represent and track different economic sectors—
+such as consumer goods, energy, finance, health care, and technology—on either a national,
+regional, or global basis. A world equity index most likely does not represent a specific
+economic sector.
+Correct because multi-market indexes usually comprise indexes from different
+countries and regions and are designed to represent multiple security markets. Multi-
+market indexes may represent multiple national markets, geographic regions, economic
+development groups, and, in some cases, the entire world. World indexes are of importance
+to investors who take a global approach to equity investing without any particular bias
+toward a particular country or region.
+59
+--- PAGE 64 ---
+Answer 92 of 154
+Answer
+Solution
+A. Incorrect because the callable feature is not relevant in liquidation because it gives
+the company the right but not the obligation to buy back shares from investors. A
+buyback is not likely in liquidation.
+B Incorrect because the cumulative feature only requires dividends to be paid for
+preference shares before common dividends are paid. The payment of common dividends
+is not likely in liquidation and thus the cumulative characteristic is not likely to be
+C Correct because of the three characteristics, only the participating characteristic is most
+directly affected by liquidation of the company. Participating preference shares can also
+contain provisions that entitle shareholders to an additional distribution of the company's
+assets upon liquidation, above the par (or face) value of the preference shares.
+Answer 93 of 154
+Answer
+Solution
+A.
+Incorrect because one can make the case that a three-stage DDM would be most
+appropriate for a fairly young company, one that is just entering the growth phase, which
+would not be characteristic of a mature company.
+B.
+Incorrect because one can make the case that a three-stage DDM would be most
+appropriate for a fairly young company, one that is just entering the growth phase, which
+would not be characteristic of a company that was transitioning to maturity.
+Correct because one can make the case that a three-stage DDM would be most
+appropriate for a fairly young company, one that is just entering the growth phase.
+Answer 94 of 154
+Answer
+Solution
+A.
+Correct because management's decisions directly influence a company's net
+income, they also directly influence its book value of equity.
+B.
+Incorrect because management actions can only indirectly affect the market value of
+its equity. The market value of the company's equity reflects the collective and differing
+expectations of investors concerning the amount, timing, and uncertainty of the company's
+future cash flows.
+Incorrect because a company's intrinsic value can only be estimated because it is
+impossible to predict the amount and timing of its future cash flows. As such, this is not a
+value that management has direct control over.
+Answer 95 of 154
+Answer
+Solution
+Correct because market value is the price at which an asset can currently be bought
+or sold. Intrinsic value (sometimes called fundamental value) is, broadly speaking, the
+value that would be placed on it by investors if they had a complete understanding of the
+asset's investment characteristics. Intrinsic value can be estimated but is not known for
+certain.
+60
+--- PAGE 65 ---
+Incorrect because information relevant to valuation flows continually to investors,
+estimates of intrinsic value change, and hence, market values change. Neither market value
+or intrinsic value are constant.
+Incorrect because the market value of an asset represents the intersection of supply
+and demand—-the point that is low enough to induce at least one investor to buy while
+being high enough to induce at least one investor to sell. Intrinsic value is the present value
+of future cash flows as opposed to the intersection of supply and demand.
+Answer 96 of 154
+Answer
+Solution
+Incorrect because the potential gains on a short position are limited to no more than
+100 percent whereas the potential losses are unbounded.
+Correct because short sellers create short positions in securities by borrowing
+securities from security lenders who are long holders. The short sellers then sell the
+borrowed securities to other traders. The potential gains on a short position are limited to
+no more than 100 percent whereas the potential losses are unbounded.
+Incorrect because the potential gains on a short position are limited to no more than
+100 percent whereas the potential losses are unbounded.
+Answer 97 of 154
+Answer
+Solution
+Correct because money markets trade debt instruments maturing in one year or
+less. The most common such instruments are repurchase agreements, negotiable
+certificates of deposit, government bills.
+Incorrect because capital markets trade instruments of longer duration, such as
+bonds and equities. Whereas government bills are a short-term debt instrument.
+Incorrect because alternative investments include hedge funds, private equities
+(including venture capital), commodities, real estate securities and real estate properties,
+securitized debts, operating leases, machinery, collectibles, and precious gems.
+Answer 98 of 154
+Answer
+Solution
+A.
+Correct because multiplier models are based chiefly on share price multiples or
+enterprise value multiples. Enterprise value (EV) multiples have the form (Enterprise
+value)/(Value of a fundamental variable). Two possible choices for the denominator are
+earnings before interest, taxes, depreciation, and amortization (EBITDA) and total revenue.
+Incorrect because present value models estimate the intrinsic value of a security as
+the present value of the future benefits expected to be received from the security. In
+present value models, benefits are often defined in terms of cash expected to be distributed
+to shareholders (dividend discount models) or in terms of cash flows available to be
+distributed to shareholders after meeting capital expenditure and working capital needs
+(free-cash-flow-to-equity models).
+Incorrect because asset-based valuation models estimate intrinsic value of a
+common share from the estimated value of the assets of a corporation minus the estimated
+value of its liabilities and preferred shares. The estimated market value of the assets is
+often determined by making adjustments to the book value (synonym: carrying value) of
+assets and liabilities. The theory underlying the asset-based approach is that the value of a
+business is equal to the sum of the value of the business's assets.
+61
+--- PAGE 66 ---
+Answer 99 of 154
+Answer
+Solution
+Incorrect because real assets tend to trade in very illiquid markets.
+Incorrect because investments in real assets generally require substantial
+Correct because real assets are unique properties in the sense that no two
+properties are alike.
+Answer 100 of 154
+Answer
+Solution
+Correct because option holders generally will exercise call options if the strike
+price is below the market price of the underlying instrument, in which case, they will be
+able to buy at a lower price than the market price. Similarly, they will exercise put options
+if the strike price is above the underlying instrument price so that they will sell at a higher
+price than the market price. Therefore, if the investor purchases a put option and the US
+market declines, they will profit by buying at the lower market price and selling at the
+higher strike price.
+Incorrect because option holders generally will exercise call options if the strike
+price is below the market price of the underlying instrument, in which case, they will be
+able to buy at a lower price than the market price. Similarly, they will exercise put options
+if the strike price is above the underlying instrument price so that they will sell at a higher
+price than the market price.
+Incorrect because a currency swap is a swap in which parties exchange payments
+denominated in different currencies. A currency swap will most likely not allow a European
+investor to profit from the decline in the US equity market.
+Answer 101 of 154
+Answer
+Solution
+Correct because regulation would not be necessary if customers could identify
+competent agents and effectively measure their performance. Therefore an increase in
+client ability to identify competent agents would reduce the need for regulation.
+Incorrect because the clients' difficulty in identifying competent agents results in a
+regulatory need. An increase in their ability to select competent agents would reduce this
+regulatory need.
+Incorrect because the clients' difficulty in identifying competent agents results in a
+regulatory need. An increase in their ability to select competent agents would reduce, not
+increase, this regulatory need.
+Answer 102 of 154
+Answer
+Solution
+than the market price:
+Incorrect because the unadjusted, not adjusted, asset-based value per share is less
+(Total assets - total liabilities) / shares outstanding = (150 - 90) / 4 = 15.00.
+62
+--- PAGE 67 ---
+Correct because the asset-based per share value is: market value of assets less
+market value of liabilities = (Total assets + increase in net fixed assets - decrease in
+inventories - total liabilities) / shares outstanding = [(150 + ((80 × 1.25) - 80) + ((20 x
+0.90) - 20) - 90)] / 4 = (150 + 20 - 2 - 90) / 4 = 19.50. This is the same as the market price.
+Incorrect because it double counts net fixed assets and inventories by adding the
+adjusted net fixed assets and subtracts the adjusted inventories without removing the
+unadjusted values from total assets:
+(Total assets + adjusted net fixed assets - adjusted inventories - total liabilities) /
+shares outstanding = (150 + (80 × 1.25) - (0.90 × 20) - 90) / 4 = (150 + 100 - 18-
+90) / 4 = 35.50. 35.50 is greater than the market price of 19.50.
+Answer 103 of 154
+Answer
+Solution
+Incorrect because intrinsic value is often defined as the present value of all expected
+future cash flows of the asset.
+Correct because the book value of a company's equity is the difference between its
+total assets and total liabilities.
+Incorrect because this the total market value of equity (or market capitalization)
+computed as the number of shares outstanding multiplied by the market price per share.
+Answer 104 of 154
+Answer
+Solution
+Incorrect because ROE can increase if net income increases at a faster rate than
+shareholders' equity or if net income decreases at a slower rate than shareholders'
+equity. If shareholder equity increases at a faster rate than net income increases, then ROE
+will decrease, not increase.
+Incorrect because ROE can increase if net income increases at a faster rate than
+shareholders' equity or if net income decreases at a slower rate than shareholders'
+equity. If shareholder equity increases at the same rate as net income, then ROE will remain
+the same and not increase.
+Correct because ROE can increase if net income increases at a faster rate than
+shareholders' equity or if net income decreases at a slower rate than shareholders' equity.
+Answer 105 of 154
+Answer
+Solution
+A.
+Correct because style indexes represent groups of securities classified according to
+market capitalization, value, growth, or a combination of these characteristics. They are
+intended to reflect the investing styles of certain investors, such as the growth investor,
+value investor, or small-cap investor.
+B.
+Incorrect because sector indexes represent and track different economic sectors—
+such as consumer goods, energy, finance health care, and technology—on either a national,
+regional, or global basis.
+Incorrect because multi-market indexes may represent multiple national markets,
+geographic regions, economic development groups, and, in some cases, the entire world.
+63
+--- PAGE 68 ---
+Answer 106 of 154
+Answer
+Solution
+Incorrect because the company's justified forward P/E is not less than the peer
+group's justified forward P/E, but is the same. The company's justified forward P/E = p / (r
+- g) = 0.40 / (0.09 - 0.05) = 10.0. The peer group's justified forward P/E = 0.50 / (0.09 -
+0.04) = 10.0. The candidate may select this response if they believe the company's lower
+payout ratio results in a lower P/E.
+Correct because the company's justified forward P/E is the same as the peer
+group's justified forward P/E. The company's justified forward P/E = p / (r - g) = 0.40 /
+(0.09 - 0.05) = 10.0. The peer group's justified forward P/E = 0.50 / (0.09 - 0.04) = 10.0.
+Incorrect because the company's justified forward P/E is not greater than the peer
+group's justified forward P/E, but is the same. The company's justified forward P/E = p / (r
+- g) = 0.40 / (0.09 - 0.05) = 10.00. The peer group's justified forward P/E = 0.50 / (0.09 -
+0.04) = 10.00. The candidate may select this response if they believe that the company's
+higher future dividend growth rate results in a higher P/E.
+Answer 107 of 154
+Answer
+Solution
+Correct because the ex-dividend date (or ex-date) is the first date that a share
+trades without (i.e., 'ex') the dividend. Because buyers of a company's shares on the ex-
+dividend date are no longer eligible to receive the upcoming dividend, all else being equal,
+on that day the company's share price immediately decreases by the amount of the
+foregone dividend. If the share trades at $29.00 on 19 August (the day before ex-date) and
+the upcoming dividend is $0.50, then all else being equal, the shares would trade at $28.50
+($29.00 - $0.50) on the ex-date.
+Incorrect because $29.00 is the price of the share before the ex-date which is the last
+day purchasers will receive the upcoming dividend. All else being equal, the share price
+should trade below $29.00 and not at or above $29.00.
+Incorrect because purchasers of shares on the ex-date or after the ex-date will not
+be entitled to the upcoming dividend and the share price should trade below $29.00 and
+not above $29.00. An uninformed candidate may confuse the dates and think that the share
+price on the ex-date should include dividends declared and inadvertently think that the 19
+August share price doesn't include the dividend. Therefore the uninformed candidate adds
+$0.50 to the share price to arrive at $29.50.
+Answer 108 of 154
+Answer
+Solution
+Correct because the ex-dividend date (or ex-date) is the first date that a share
+trades without (i.e., 'ex') the dividend. Thus, an investor will be able to receive the
+company's dividend if he purchases shares no later than on 1 August, one business day
+before ex-date of 2 August.
+Incorrect because in order to receive the dividend, the last day to purchase shares is
+the business day before the ex-date. An uninformed candidate may incorrectly assume that
+ex-date is the last date when shares are traded with the dividend.
+Incorrect because in order to receive the dividend, the last day to purchase shares is
+the business day before the ex-date. An uninformed candidate may incorrectly assume that
+if an investor purchases the stock before the holder-of-record date, they can still receive
+the dividend.
+64
+--- PAGE 69 ---
+Answer 109 of 154
+Answer
+Solution
+Incorrect because loss aversion refers to the tendency of people to dislike losses
+more than they like comparable gains. Some argue that behavioral theories of loss aversion
+can explain observed overreaction in markets. Thus loss aversion is related to behavioral
+finance and is not a market anomaly.
+Incorrect because earnings surprise, is the portion of earnings that is
+unanticipated by investors and, according to the efficient market hypothesis, merits a price
+adjustment. Earnings surprise is a type of market anomaly but is not the January effect.
+Correct because the January effect, has been observed in most equity markets
+around the world. This anomaly is also known as the "turn-of-the-year" effect. The
+January effect is a time series anomaly and is an observed pricing
+Answer 110 of 154
+Answer
+Solution
+Incorrect because the expected rate of return for Stock 1 is equal to the investor's
+required rate of return. If investors require a higher rate of return on equity than the
+company's cost of equity, they would sell their shares and invest their funds elsewhere
+resulting in a decline in the company's share price.
+Correct because the expected rate of return for Stock 2 exceeds the investor's
+required rate of return. In other words, the cost of equity can be thought of as the minimum
+expected rate of return that a company must offer its investors to purchase its shares in the
+primary market and to maintain its share price in the secondary market. If this expected
+rate of return is not maintained in the secondary market, then the share price will adjust so
+that it meets the minimum required rate of return demanded by investors. For example, if
+investors require a higher rate of return on equity than the company's cost of equity, they
+would sell their shares and invest their funds elsewhere resulting in a decline in the
+company's share price.
+Incorrect because the expected rate of return for Stock 3 is below the investor's
+required rate of return. If investors require a higher rate of return on equity than the
+company's cost of equity, they would sell their shares and invest their funds elsewhere
+resulting in a decline in the company's share price.
+Answer 111 of 154
+Answer
+Solution
+Incorrect because behavioral biases can affect all market participants, from the
+novice investor to the most experienced investment manager.
+Correct because the focus of much of the work in this area is on the behavioral
+biases that affect investment decisions. The behavior of individuals, in particular their
+behavioral biases, has been offered as a possible explanation for a number of pricing
+Incorrect because behavioral finance does not assume that people consider all
+available information in decision-making.
+65
+--- PAGE 70 ---
+Answer 112 of 154
+Answer
+Solution
+A. Incorrect because it incorrectly uses D. instead of Di:
+r = $4 / $92 + 4% = 8.348%, which is closest to 8.35%.
+B. Correct because the Gordon growth model is V. = D, / (r- g), where Vo is current
+value, D, is next year's dividend (D. × (1 + g)), r is required return and g is growth rate.
+Solving this equation for ris r = D, / Vo+ g = (Do x (1 + g)) / V. + g.
+r = ($4 × (1+4%)) / $92 + 4% = ($4.16) / $92 + 4% = 8.522%, which is closest to
+Incorrect because it incorrectly uses E. instead of Dr:
+r = E. / $92 + 4% = $5 / $92 + 4% = 9.435%, which is closest to 9.44%.
+Additionally, if the candidate incorrectly uses Er: (Eo × (1 + g)) = $5 × (1 + 4%)
+=$5.20, they will get $5.20 / $92 + 4% = 9.652%, which is also closest to 9.44%.
+Answer 113 of 154
+Answer
+Solution
+Correct because the ex-dividend date (or ex-date), the first date that a share trades
+without (i.e., "ex") the dividend.
+Incorrect because payment date (or payable date), which is the day that the
+company actually mails out (or electronically transfers) a dividend payment to
+shareholders.
+declaring a specific dividend.
+Incorrect because the declaration date, the day that the company issues a statement
+Answer 114 of 154
+Answer
+Solution
+Incorrect because it is equal to the par value + 1% (the difference between the 5%
+dividend and the 4% required return). 25 × (1 + (0.05 - 0.04)) = $25.25. Also, if a candidate
+mistakenly calculates Vo= (25 × 0.04) / 0.05 = $20.00, which is closest to this answer
+choice.
+Incorrect because it is the par value multiplied by the required return = 25 × (1 +
+0.04) = $26.
+Correct because the estimated intrinsic value (Vai% = le
+r, where Do = dividend,
+and r = the required rate of return. The Do = par value × annual dividend rate Vo= $25 × 0.05
+= $1.25. = $1.25 / 0.04 = $31.25.
+Answer 115 of 154
+Answer
+Solution
+66
+--- PAGE 71 ---
+A.
+Incorrect because 2 is the starting leverage before the price change, 1/0.5 = 2.
+67
+--- PAGE 72 ---
+B.
+Correct because the leverage ratio is defined as the ratio of the value of the position
+to the value of the equity investment in it. The leverage ratio indicates how many times
+larger a position is than the equity that supports it.
+The starting leverage = value/equity = 1/0.5 = 2
+The change in market value is given as 25% decline, implying a new market value
+of 75%.
+With leverage of 2, new equity reduces by 2 × 25% = 50%, 50% × 50% =
+remaining equity of 25%.
+New leverage = new value/new equity = 0.75/0.25 = 3.
+Expressed alternatively: New leverage = (1 - 0.25)/(0.5 - 0.25) = 3.
+C.
+Incorrect because the amount of the price decline is used instead of the margin to
+calculate the leverage ratio, 1/0.25 = 4.
+Answer 116 of 154
+Answer
+Solution
+Incorrect because the fundamental variable may be stated on a forward basis (e.g.,
+forecasted EPS for the next year) or a trailing basis (e.g., EPS for the past year), as long as
+the usage is consistent across companies being examined.
+Incorrect because the fundamental variable may be stated on a forward basis
+(e.g., forecasted EPS for the next year) or a trailing basis (e.g., EPS for the past
+year), as long as the usage is consistent across companies being examined.
+Correct because the fundamental variable may be stated on a forward basis
+(e.g., forecasted EPS for the next year) or a trailing basis (e.g., EPS for the past
+year), as long as the usage is consistent across companies being examined.
+Answer 117 of 154
+Answer
+Solution
+Correct because the leverage ratio is the ratio of the value of the position to the
+value of the equity investment in it.
+Incorrect because the leverage ratio is the ratio of the value of the position to the
+value of the equity investment in it.
+Incorrect because the leverage ratio is the ratio of the value of the position to the
+value of the equity investment in it.
+Answer 118 of 154
+Answer
+Solution
+Incorrect because the market price equals the calculated intrinsic value, implying
+the shares are not undervalued.
+Correct because the market price is equal to the calculated value based on the
+stated rate of return. Since the preferred share pays a perpetual level dividend, its value
+68
+--- PAGE 73 ---
+is = Do/r = $1.20/0.06 = $20. If the estimated value equals the market price, the analyst
+infers the security is fairly valued.
+Incorrect because the market price equals the calculated intrinsic value, implying
+the shares are not overvalued
+Answer 119 of 154
+Ar swer
+Solution
+A.
+Incorrect because the leverage ratios with the two brokers are the same at both
+firms given Broker 1's margin requirement and Broker 2's maximum leverage ratio.
+Leverage Ratio = 100% / margin requirement: Broker 1 leverage ratio = 100% / 62.5% =
+1.6 = Broker 2's leverage ratio.
+Correct because the maximum financial leverage is the same at both firms given
+Broker 1's margin requirement and Broker 2's maximum leverage ratio. Leverage Ratio =
+100% / margin requirement: Broker 1 leverage ratio = 100% / 62.5% = 1.6 = Broker 2's
+leverage ratio.
+Incorrect because the leverage ratios with the two brokers are the same at both
+firms given Broker 1's margin requirement and Broker 2's maximum leverage ratio.
+Leverage Ratio = 100% / margin requirement: Broker 1 leverage ratio = 100% / 62.5% =
+1.5 = Broker 2's leverage ratio.
+Answer 120 of 154
+Answer
+Solution
+A. Incorrect because it is (1 - the minimum margin requirement): 1 - (1 / 1.75) = 43%.
+Correct because the maximum leverage ratio associated with a position financed by
+the minimum margin requirement is one divided by the minimum margin requirement. Or,
+MLR = 1 / MMR and MMR = 1 / MLR. In this case: the minimum margin requirement
+(MMK) = 1/1.75 = 57%
+Incorrect because it is (the maximum leverage ratio - 1) = 1.75 - 1 = 75%.
+Answer 121 of 154
+Answer
+Solution
+Incorrect because the size effect is a cross-sectional anomaly, not a time-series
+anomaly. Two of the most researched cross-sectional anomalies in financial markets are
+the size effect and the value effect. The size effect results from the observation that equities
+of small-cap companies tend to outperform equities of large-cap companies on a risk-
+Correct because the momentum anomaly is best described as a time-series
+anomaly. Momentum anomalies relate to short-term share price patterns where past price
+moves continued through time to move in the same direction.
+Incorrect because the Initial Public Offering (IPO) anomaly is best described as an
+"other" anomaly.
+69
+--- PAGE 74 ---
+Answer 122 of 154
+Answer
+Solution
+Incorrect because dividend payout ratio instead of retention ratio is used to
+calculate g = 0.40 × 20% = 8%, so the P/E ratio = 0.40 / (0.15 - 0.08) = 5.7.
+Incorrect because the denominator is calculated as return on equity - required rate
+of return on equity, hence the P/E ratio = 0.40 / (0.20 - 0.15) = 8.0.
+Correct because the justified forward P/E ratio = Po / Er = p / (r-g), where p is the
+dividend payout ratio, r is the required rate of return, g is the sustainable dividend growth
+rate; g = b × ROE where b is the earning retention rate = (1 - dividend payout ratio) and
+ROE is return on equity. Given g = (1 - 0.40) × 20% = 12%, then the justified forward P/E
+ratio = 0.40 / (0.15 - 0.12) = 13.3.
+Answer 123 of 154
+Answer
+Solution
+Incorrect because it uses the relative change in stock price as the margin
+requirement. Margin requirement = (50 - 43.75) / 50 = 12.5% ~ 13%.
+Incorrect because it divides by the initial price instead of the last price. (Initial
+equity + actual price - initial price)/ (initial price) = (15 + 43.75 - 50)/50 = 17.5% ~ 18%.
+Correct because the margin requirement is equity per share / price per share: =
+Initial equity + actual price - initial price) / (actual price) = (15+43.75 - 50) / 43.75 =
+Answer 124 of 154
+Answer
+Solution
+Incorrect because at a share price of $12.50 and a margin loan of $25, equity will be
+negative. $12.50 is 25% of the current price of $50 per share.
+Correct because the original equity of $25 indicates a margin loan of $25 ($50 -
+$25). At a stock price of $33.33, equity will equal $33.33 less the $25 margin loan, or $8.33,
+which is 25% of the equity per share. $8.33 / $33.33 ~ 25%. To reach this answer through
+calculation, determine where the equity per share equals the 25% margin requirement:
+Equity / Share = (P - L) / P = maintenance margin;
+Where P = Share price and L = Loan amount;
+C. l
+0.25 (P - $25) / P; P ~ $33.33.
+Incorrect because (1 - maintenance margin) × price = (1 - 0.25) × $50 = $37.50.
+Answer 125 of 154
+Answer
+Solution
+Incorrect because the value effect is a market anomaly that value stocks, which are
+generally referred to as stocks that have below-average price-to-earnings (P/E) and
+market-to-book (M/B) ratios, and above-average dividend yields, have consistently
+outperformed growth stocks over long periods of time. This is a cross-sectional anomaly
+and is not related to an information release.
+Correct because the overreaction effect or anomaly is described as the propensity
+for investors to overreact to the release of unexpected public information. Therefore, stock
+70
+--- PAGE 75 ---
+prices will be inflated (depressed) for those companies releasing good (bad) information.
+In other words, inflated (depressed) here means the change of value that is overshooting
+(undershooting) the fair (intrinsic) value after incorporating the new information, rather
+than the price action that goes up (down) itself.
+Incorrect because the turn-of-the-year effect is a calendar anomaly that stock
+market returns in January were significantly higher compared to the rest of the months of
+the year, with most of the abnormal returns reported during the first five trading days in
+January. This is a time-series anomaly related to the calendar but not an information
+Answer 126 of 154
+Answer
+Solution
+A. Correct because the order matching rules match buy orders to sell orders.
+Incorrect because the trade pricing rules (not the order matching rules) determine
+the prices at which the matched trades take place, regardless of who submits the order, the
+Incorrect because the trade pricing rules (not the order matching rules) determine
+the prices at which the matched trades take place, regardless of who submits the order, the
+customer or the dealer.
+Answer 127 of 154
+Answer
+Solution
+Incorrect because the objectives of market regulation are to control agency
+problems and ensure that long-term liabilities are funded. Therefore, an objective of
+market regulation is not to control agency problems only.
+Incorrect because the objectives of market regulation are to control agency
+problems and ensure that long-term liabilities are funded. Therefore, an objective of
+market regulation is not to ensure that long-term liabilities are funded only.
+Correct because the objectives of market regulation include both controlling agency
+problems and ensuring that long-term liabilities are funded. In total, the obiectives of
+market regulation are:
+1 control fraud;
+2 control agency problems;
+3 promote fairness;
+4 set mutually beneficial standards;
+5 prevent undercapitalized financial firms from exploiting their investors by making
+excessively risky investments; and
+6 ensure that long-term liabilities are funded.
+Answer 128 of 154
+Answer
+Solution
+Correct because the P/B value for the company is $30 / $40 = 0.75, which is above
+the benchmark ratio of 0.6, indicating the shares are overvalued based on P/B (i.e. the ratio
+is higher than the benchmark). Both the P/E and P/CF ratios for the company are below
+71
+--- PAGE 76 ---
+their benchmarks, and therefore are not overvalued on that basis (see calculations options
+B and Incorrect because the P/E value for the company is $30 / $3 = 10, which is below
+the benchmark ratio of 12, indicating the shares are undervalued based on P/E (i.e. the
+ratio is lower than the benchmark).
+Incorrect because the P/CF value for the company is $30 / $4 = 7.5, which is below
+the benchmark ratio of 8, indicating the shares are undervalued based on P/CF (i.e. the
+ratio is lower than the benchmark).
+Answer 129 of 154
+Answer
+Solution
+Incorrect because power of buyers is part of the five forces.
+Incorrect because threat of substitutes is part of the five forces.
+Correct because the position of a company in its life-cycle stage is not part of
+orter'S five forces. The five forces are: threat of entry, power of suppliers, power o
+uyers, threat of substitutes, and rivalry among existing competitors
+Answer 130 of 154
+Answer
+Solution
+Incorrect because it uses the leverage ratio debt / equity invested instead of
+dividing the total equity investment by the leverage ratio.
+The incorrect answer is calculated as follows:
+Proceeds on sale - payoff amount borrowed - payoff loan interest
+Amount paid to purchase shares = $12 × 2,000 = $24,000
+Equity investment = $24,000/4 = $6,000
+Amount borrowed = $24,000 - $6,000 = $18,000
+Interest on loan = $18,000 × 3% = $540
+B.
+Therefore, remaining equity = 2,000 × $9.5 - $18,000 - 3% × $18,000 = $19,000 -
+$18,000 - $540 = $460.
+Correct because the remaining equity can be calculated as:
+Proceeds on sale - payoff amount borrowed - payoff loan interest
+Amount paid to purchase shares = $12 × 2,000 = $24,000
+Equity investment = $24,000/3 = $8,000
+Amount borrowed = $24,000 - $8,000 = $16,000
+Interest on loan = $16,000 × 3% = $480
+Therefore, remaining equity = 2,000 × $9.5 - $16,000 - 3% × $16,000 = $19,000 -
+$16,000 - $480 = $2,520.
+C.
+Incorrect because payoff loan interest is omitted from the calculation of the trader's
+remaining equity.
+72
+--- PAGE 77 ---
+Incorrect answer is calculated as follows:
+Proceeds on sale - payoff amount borrowed
+Amount paid to purchase shares = $12 × 2,000 = $24,000
+Equity investment = $24,000/3 = $8,000
+Amount borrowed = $24,000 - $8,000 = $16,000
+Therefore, remaining equity = 2,000 × $9.5 - $16,000 = $19,000 - $16,000 =
+$3,000.
+Answer 131 of 154
+Answer
+Solution
+Correct because the security's market price is less than its intrinsic value, indicating
+that it is undervalued. The dividend discount model can be used to estimate an asset's
+Incorrect because the security's market price is less than its intrinsic value,
+indicating that it is undervalued. The dividend discount model can be used to estimate an
+Incorrect because the security's market price is less than its intrinsic value,
+indicating that it is undervalued. The dividend discount model can be used to estimate an
+asset's intrinsic value.
+Answer 132 of 154
+Answer
+Solution
+Correct because the use of convertible preference shares is a popular financing
+option in venture capital and private equity transactions in which the issuing companies
+are considered to be of higher risk and when it may be years before the issuing company
+'goes public' (i.e., issues common shares to the public).
+Incorrect because the convertible preference shares' price is less volatile than the
+underlying common shares because the dividend payments are known and more stable.
+C.
+Incorrect because convertible preference shares allow investors to benefit from a
+rise in the price of the common shares through the conversion option
+Answer 133 of 154
+Answer
+Solution
+Incorrect because it calculates return on equity as unleveraged return × (1 +
+margin) = 40% × (1 + 30%) = 52%.
+Incorrect because it calculates return on equity as margin / return = 30%/40% =
+75%. In other words, it incorrectly swaps the numerator and denominator in the correct
+solution (40%/30% becomes 30%/40%).
+C.
+Correct because the return on equity to a margin position is calculated by
+multiplying the unleveraged return by the financial leverage ratio. The financial leverage
+ratio is equal to 1/margin. In this case, financial leverage is 1/0.30 = 3.3333, so the return
+on equity = 40% × 3.3333 = 133.33%, which is closest to 133%.
+73
+--- PAGE 78 ---
+Answer 134 of 154
+Answer
+Solution
+A.
+Incorrect because the size effect results from the observation that equities of small-
+cap companies tend to outperform equities of large-cap companies on a risk-adjusted basis.
+Incorrect because the size effect results from the observation that equities of small-
+Answer 135 of 154
+Answer
+Solution
+A.
+Incorrect because the degree of industry concentration most likely explains the
+bargaining power of suppliers, which is a different Porter force.
+Incorrect because the availability of lower priced alternative brands most likely
+explains the threat of substitution, a different Porter force.
+Correct because the smaller the number of buyers, the more likely buyer power will
+increase. Bargaining Power of Customers. Affected by: size and concentration of customers,
+costs of switching to other suppliers, customers' ability to produce the product or service
+themselves. Are customers able to force price reductions or better payment terms? This
+can affect the intensity of competition by exerting influence on suppliers regarding prices
+(and possibly other factors such as product quality). For example, auto parts companies
+generally sell to a small number of auto manufacturers, which allows those customers, the
+auto manufacturers, to be tough negotiators when it comes to setting prices.
+Answer 136 of 154
+Answer
+Solution
+A. Correct because this is the return on investment to the investor.
+Total purchase price = $25/share × 1,000 shares = $25,000
+Leverage ratio of 2 indicates buyer's equity of 1/2
+Buyer's equity = 1/2 × $25,000 = $12,500
+Borrowed money = $25,000 - $12,500 = $12,500
+Interest on borrowed money = 5% × $12,500 = $625
+Sale proceeds = $20/share × 1,000 shares = $20,000
+Net return to buyer = Sale proceeds - purchase price - interest payment =
+$20.000 - $25,000 - $625 = -$5,625
+Return on investment to the buyer = -$5,625 / $12,500 = -45%
+Incorrect because in determining the return to the investor, cost of borrowing is not
+taken into account.
+C.
+($20,000 - $25,000)/$12,500 = -40%
+Incorrect because this is the return on purchase value ignoring leverage.
+($20,000 - $625 - $25,000)/$25,000 = -22.5%
+74
+--- PAGE 79 ---
+Answer 137 of 154
+Answer
+Solution
+A.
+Incorrect because 25% is the stock's weight using equal-weighted method: 1 stock /
+4 stocks = 25%.
+Incorrect because this is the stock's weight using the price-weighted method: stock's
+price indee alecause the stock o
+Correct because the stock's weight in a market-capitalization-weighted index =
+market capitalization of stock / market capitalization of index = $20 billion / $57 billion =
+35.08%, which is closest to 35%.
+Answer 138 of 154
+Answer
+Solution
+A.
+calculation:
+Incorrect because the beginning and ending index values were reversed in the
+- 1575 + 55) / 1575 = 20 / 1575 = 1.3%.
+Incorrect because the income is not taken into account:
+(1575-1540) / 1540 = 35 / 1540 = 2.2%.
+C. Correct because the total return of an index is the price appreciation, or change in the
+value of the price return index, plus income (dividends and/or interest) over the period,
+expressed as a percentage of the beginning value of the price return index. Total return =
+(ending index value - beginning index value + income) / beginning index value = (1575 -
+1540 + 55) / 1540 = 90 / 1540 = 5.8%.
+Answer 139 of 154
+Answer
+Solution
+Correct because under all forms of market efficiency past trading data are already
+reflected in current prices and investors cannot predict future price changes by
+extrapolating prices or patterns of prices from the past. Therefore, if investors can predict
+future asset prices based on past prices, markets are inefficient.
+Incorrect because in the weak-form efficient market hypothesis, security prices
+fully reflect all past market data, which refers to all historical prices and trading volume
+information. If markets are weak-form efficient, past trading data are already reflected in
+current prices and investors cannot predict future price changes by extrapolating prices or
+patterns of prices from the past.
+Incorrect because under all forms of market efficiency past trading data are already
+reflected in current prices and investors cannot predict future price changes by
+extrapolating prices or patterns of prices from the past.
+Answer 140 of 154
+Answer
+Solution
+Incorrect because it is the present value of the terminal value at the end of Year 3;
+$108.8640/(1.10)› = $81.7911 ~ $81.79.
+75
+--- PAGE 80 ---
+Incorrect because it is the current intrinsic value, which includes the present values
+of the dividends for the first three years, plus the present value of the terminal value at the
+end of Year 3.
+Dividend
+Periods of
+discounting
+Current Year 1 Year2 Year 3 Total
+$3.0000 $3.6000 $4.3200 $5.1840
+1
+2
+3
+...
+Discount factor at --
+0.9091 0.8264 0.7513
+10% per year
+resent value
+ividen
+--
+$3.2727 $3.5702 $3.8948 $10.7378
+Present value of
+terminal value
+$108.8640/(1.10):=
+$81.7911
+(second stage)
+Total
+$92.5289 ~ $92.53
+Correct because the value at the end of Year 3 (same as at the beginning of Year 4)
+will be: V3 = D3(1 + gi)/(r - gi) = D./(r- gi), where g, = long-term growth rate. The Year 4
+dividend equals the initial dividend compounded at 20% for three years, then compounded
+at 5% for another year; D. =$3 × (1.2): × (1.05) = $5.4432. V = $5.4432/(0.10 - 0.05) =
+$108.8640 ~ $108.86.
+Answer 141 of 154
+Answer
+Solution
+Incorrect because an equal weighted index requires frequent rebalancing, not
+reconstitution, when its constituent securities' prices change. Equal weighting has a
+number of disadvantages. After the index is constructed and the prices of constituent
+securities change, the index is no longer equally weighted. Therefore, maintaining equal
+weights requires frequent adjustments (rebalancing) to the index.
+Correct because this is considered a disadvantage of an equal weighted index. Equal
+weighting has a number of disadvantages. Securities that constitute the largest fraction of
+the target market value are underrepresented, and securities that constitute a small
+fraction of the target market value are overrepresented.
+Incorrect because smaller stocks are overrepresented in an equal weighted index.
+Equal weighting has a number of disadvantages. Securities that constitute the largest
+raction of the target market value are underrepresented, and securities that constitute
+mall fraction of the target market value are overrepresented
+Answer 142 of 154
+Answer
+Solution
+A.
+Correct because using the formula:
+Vo = Stock's intrinsic value; F = par value per share; r = required rate of return; n =
+maturity.
+Where: Vo = €125;
+F = €100;
+r = 7.2% divided by 2 to arrive at semi-annual rate of 3.6%;
+76
+--- PAGE 81 ---
+n = 5 years multiplied by 2 to arrive at 10.
+Solving for D (or PMT in a financial calculator) we arrive at D = €6.6212 ~ €6.62.
+Incorrect as this mistakenly calculates the annual required rate of return of 7.2%
+applied to the par value of the share of €100, that is 0.072 × €100, to mistakenly arrive at
+C.
+Incorrect as this mistakenly calculates the annual required rate of return of 7.2%
+applied to the preferred stock's fundamental value of €125, that is 0.072 × €125, to
+mistakenly arrive at €9.00.
+Answer 143 of 154
+Answer
+Solution
+A.
+Incorrect because private companies have lower regulatory costs: by 'going private,'
+management can adopt a more long-term focus and can eliminate certain costs that are
+necessary to operate a publicly traded company — such as the cost of meeting regulatory
+and stock exchange requirements.
+Incorrect because private companies focus more on long-term results: the move to
+longer holding periods has given private equity investors the opportunity to more
+effectively and patiently address any underlying operational issues facing the company and
+to better manage it for long-term value creation.
+Correct because there is no active secondary market for equity of private
+companies and the shares require negotiations between investors in order to be
+traded. This is in contrast to public companies, which have secondary markets for trading
+their equity.
+Answer 144 of 154
+Answer
+Solution
+Incorrect because dividends are not accounted for. It is simply the price return of
+the index. Price return for Stock 1 = ($8 - $10) / $10 = -0.20 = -20%. Price return for Stock
+2 = ($24 - $20) / $20 = 0.20 = 20%. Price return for Stock 3 = ($30 - $30) / $30 = 0.00 =
+0%. The price return of the index = -20% + 20% + 0% = 0% / 3 = 0%.
+Correct because total return measures price appreciation plus interest, dividends,
+and other distributions. Thus, the total return of an index is the price appreciation, or
+change in the value of the price return index, plus income (dividends and/or interest) over
+the period, expressed as a percentage of the beginning value of the price return index. Price
+return for Stock 1 = ($8 - $10) / $10 = -0.20 = -20%. Total return = price return +
+dividends = -20% + 2% = -18%. Price return for Stock 2 = ($24 - $20) / $20 = 0.20 = 20%.
+Total return = 20% + 2% = 22%. Price return for Stock 3 = ($30 - $30) / $30 = 0.00 = 0%.
+Total return = 0% + 2% = 2%. The total return of the index = (-18% + 22% + 2%) / 3 = 6%
+Incorrect because dividends are not accounted for. It is simply the price return of
+the index. Price return for Stock 1 = ($8 - $10) / $10 = -0.20 = -20%. Price return for Stock
+2 = ($24 - $20) / $20 = 0.20 = 20%. Price return for Stock 3 = ($30 - $30) / $30 = 0.00 =
+0%. The price return of the index = -20% + 20% + 0% = 0% / 3 = 0%.
+77
+--- PAGE 82 ---
+Answer 145 of 154
+Answer
+Solution
+A.
+Incorrect because restrictions on short selling limit arbitrage trading, which
+impedes market efficiency.
+Correct because transaction costs are incurred in trading to exploit any perceived
+market inefficiency. If there are limits on transaction costs, more investors would be
+encouraged to trade. This brings about increased number of market participants which in
+turn contributes to market efficiency. One of the most critical factors contributing to the
+degree of efficiency in a market is the number of market participants.
+Incorrect because a lack of trading activity can cause or accentuate other market
+imperfections that impede market efficiency. In fact, in many of these markets, such as
+China, trading in many of the listed stocks is restricted for foreigners. By nature, this
+limitation reduces the number of market participants, restricts the potential for trading
+activity, and hence reduces market efficiency.
+Answer 146 of 154
+Answer
+Solution
+A.
+Correct because when a company's shares split, their price declines and their
+weight in a price-weighted index is reduced, regardless of the importance of the stock.
+B.
+Incorrect because each stock's percentage price change has equal weight in an
+equal-weighted index, and a split has no influence on the result.
+C.
+Incorrect because there is an automatic adjustment for stock splits and other capital
+changes in a value-weighted index.
+Answer 147 of 154
+Answer
+Solution
+Correct because when investors sell securities to others, they trade in
+the secondary market. In the secondary market, funds flow between traders.
+Incorrect because in the secondary market, funds flow between traders, while in the
+primary market, funds flow to the issuer of the security from the purchaser (not vice
+Incorrect because in the primary (not secondary) market, funds flow to the issuer of
+the security from the purchaser (investors).
+Answer 148 of 154
+Answer
+Solution
+A.
+Correct because when issuers sell securities to investors, practitioners say that they
+trade in the primary market.
+Incorrect because when issuers sell securities to investors, practitioners say that
+they trade in the primary market. When investors sell those securities to others, they
+trade in the secondary market.
+Incorrect because when issuers sell securities to investors, practitioners say that
+they trade in the primary market. When investors sell those securities to others, they
+trade in the secondary market. In the primary market, funds flow to the issuer of the
+security from the purchaser. In the secondary market, funds flow between traders.
+78
+--- PAGE 83 ---
+Answer 149 of 154
+Answer
+Solution
+Incorrect because well functioning financial systems are characterized by liquid
+markets in which the costs of trading are low (operationally efficient markets) and
+therefore execution costs would not impact asset prices.
+Incorrect because well functioning financial systems are characterized by prices that
+reflect fundamental values so that prices vary primarily in response to changes in
+fundamental values and not to demands for liquidity made by uninformed traders
+(informationally efficient markets).
+Correct because well functioning financial systems are characterized by prices that
+reflect fundamental values so that prices vary primarily in response to changes in
+fundamental values and not to demands for liquidity made by uninformed traders
+(informationally efficient markets).
+Answer 150 of 154
+Answer
+Solution
+A.
+Incorrect because companies often raise money for projects by selling (issuing)
+ownership interests (e.g., corporate common stock or partnership interests). Although
+these equity instruments legally represent ownership in companies rather than loans to the
+companies, selling equity to raise capital is simply another mechanism for moving money
+from the future to the present.
+B.
+Incorrect because when shareholders or partners contribute capital to a company,
+the company obtains money in the present in exchange for equity instruments that will be
+entitled to distributions in the future.The repayment of the money is not scheduled as it
+would be for loans.
+C.
+Correct because when a company sells common stock to raise capital, regulatory
+reporting requirements and accounting standards attempt to ensure the production of
+meaningful financial disclosures.
+Answer 151 of 154
+Answer
+Solution
+A.
+Correct because dividends on preference shares are known and fixed, and they
+account for a large portion of the preference shares' total return. Therefore, there is less
+uncertainty about future cash flows.
+B.
+Incorrect because the amount preference shareholders will receive if the company
+is liquidated is known and fixed as the par (or face) value of their shares. However, there is
+no guarantee that investors will receive that amount if the company experiences financial
+Incorrect because dividends account for a large portion of the preference shares'
+total return. With common shares, however, a larger portion of shareholders' total return
+(or all of their total return for non-dividend shares) is based on future price appreciation.
+Answer 152 of 154
+Answer
+Solution
+Correct because the Gordon growth model assumes that the growth rate cannot be
+greater than the required rate of return. Also, the dividend growth rate is strictly less than
+the required rate of return.
+Incorrect because the Gordon growth model assumes that the growth rate cannot be
+greater than the required rate of return.
+79
+--- PAGE 84 ---
+Incorrect because the Gordon growth model assumes that the growth rate cannot be
+greater than the required rate of return.
+Answer 153 of 154 Answer
+Solution
+Incorrect because private equity securities are issued primarily to institutional
+investors via non-public offerings, such as private placements. Because they are not listed
+on public exchanges, there is no active secondary market for these securities.
+Correct because private equity securities do not have "market determined" quoted
+prices, are highly illiquid, and require negotiations between investors in order to be traded.
+Incorrect because financial statements and other important information needed to
+determine the fair value of private equity securities may be difficult to obtain because the
+issuing companies are typically not required by regulatory authorities to publish this
+information.
+Answer 154 of 154 Answer
+Solution
+Correct because of its assumption of a constant growth rate, the Gordon growth
+model is particularly appropriate for valuing the equity of dividend-paying companies that
+are relatively insensitive to the business cycle and in a mature growth phase. Examples
+might include an electric utility.
+Incorrect because a technology firm is a cyclical company whose earnings are
+sensitive to the business cycle. Examples of cyclical industries are autos, housing, basic
+materials, industrials, and technology. Because of its assumption of a constant growth rate,
+the Gordon growth model is particularly appropriate for valuing the equity of dividend-
+paying companies that are relatively insensitive to the business cycle and in a mature
+growth phase.
+C.
+Incorrect because an automobile manufacturer is a cyclical company whose
+earnings are sensitive to the business cycle. Examples of cyclical industries are autos,
+housing, basic materials, industrials, and technology. Because of its assumption of a
+constant growth rate, the Gordon growth model is particularly appropriate for valuing the
+equity of dividend-paying companies that are relatively insensitive to the business cycle
+and in a mature growth phase.
+80

@@ -1,0 +1,910 @@
+
+--- PAGE 5 ---
+Portfolio Management: Practice Pack- Question
+Question 1 of 100
+Which of the following statements about pension plans is most accurate?
+Defined benefit plans typically have a low risk tolerance.
+Defined contribution plans typically have a low risk tolerance.
+The sponsor of a defined benefit plan specifies the obligation owed to participants.
+Question 2 of 100
+Question
+The process of risk management is best described as the set of decisions that maximizes a
+company's value while:
+minimizing the risk taken.
+B. bearing a tolerable level of risk.
+predicting the potential risk correctly.
+Question 3 of 100
+Question
+Which of the following is least consistent with effective risk governance?
+Taking an enterprise-wide view
+B. Defining the enterprise's risk tolerance
+C.
+Following a bottom-up process to direct risk management activities
+Question 4 of 100
+With regard to an investment policy statement, which of the following statements aboutreturn
+objectives is most accurate?
+A return objective cannot be a required rate of return.
+Return objectives must be set independent of risk objectives.
+c. When setting a relative return objective, a good benchmark should be investable.
+Question 5 of 100
+Question
+The correlation between the risk-free asset and the optimal risky portfolio is expected to
+A.
+C.
+negative.
+zero.
+positive.
+Question 6 of 100
+Question
+An investor who can lend and borrow at the risk-free rate builds a portfolio using the risk-
+ree asset and the market portfolio. The risk-free rate is 3% and the expected market returr
+s 15%. If the expected portfolio return is 18%, the investor's portfolio is:
+A.
+B.
+C.
+a lending portfolio.
+a leveraged portfolic
+the optimal risky portfolio
+--- PAGE 6 ---
+Question 7 of 100
+Question
+An analyst gathers the following information about a company:
+Payables turnover
+Inventory turnover
+Receivables turnover
+8
+2
+10
+If all purchases and sales were made on credit, the cash conversion cycle (based on a 360-
+day year) is:
+A.
+B.
+C.
+less than the utility generated for a risk-averse investor.
+equal to the utility generated for a risk-averse investor.
+greater than the utility generated for a risk-averse investor.
+Question 8 of 100
+Question
+A risk-neutral investor most likely seeks to maximize:
+both risk and return.
+return irrespective of risk.
+return for a given level of risk.
+Question 9 of 100
+Question
+The market has a return of 8% and a standard deviation of returns of 12%. The risk-free
+rate is 2%. If a portfolio has a Sharpe ratio of 0.8, the portfolio's Mr alpha is closest to:
+A.
+3.6%.
+B.
+5.6%.
+C.
+11.6%.
+Question 10 of 100
+Which of the following is most likely a consequence of overconfidence bias? Investors:
+holding poorly diversified portfolios.
+B. continuing to hold classes of assets with which they are familiar.
+holding investments in a loss position longer than justified, in the hope that they will
+Question 11 of 100
+Question
+Failing to act in pursuit of long-term goals in favor of short-term satisfaction best describes
+which of the following emotional biases?
+A.
+Self-control bias
+B.
+Endowment bias
+C.
+Loss-aversion bias
+Question 12 of 100
+Question
+When creating a long-only portfolio, which of the following correlation coefficients
+between assets would be most effective at reducing portfolio risk?
+A.
+B.
+C.
+0.5.
+2
+--- PAGE 7 ---
+Question 13 of 100
+Question
+Which of the following can best be explained by overconfidence when predicting
+companies earnings growth rates?
+Base-rate neglect
+B. The value anomaly
+C.
+The disposition effect
+Question 14 of 100
+Question
+Which of the following is most likely developed by combining a client's investment
+objectives and constraints with long-term capital market expectations?
+A.
+Risk budget
+B.
+Strategic asset allocation
+C. Investment policy statement
+Question 15 of 100
+Question
+The diversification ratio of a portfolio is best described as the ratio of the:
+standard deviation of the equally weighted portfolio's returns to the average
+standard deviation of the individual securities' returns.
+standard deviation of the market-capitalization-weighted portfolio's returns to the
+standard deviation of the equally weighted portfolio's returns.
+average standard deviation of the individual securities' returns to the standard
+deviation of the market-capitalization-weighted portfolio's returns.
+Question 16 of 100
+Question
+In regard to the asset allocation process, a top-down analysis most likely begins with an
+examination of:
+A.
+macroeconomic growth.
+B.
+a company's board of directors.
+the expected growth of a company's competitors
+Question 17 of 100
+Question
+Which of the following is most likely a consequence of the illusion of control bias?
+A.
+An investor's portfolio turnover is too low.
+B.
+The investor's portfolio contains concentrated positions in companies.
+C.
+An investor uses a simple forecasting model for portfolio construction.
+Question 18 of 100
+Question
+Which of the following is best classified as a non-financial risk?
+Credit risk
+B. Liquidity risk
+C.
+Accounting risk
+Question 19 of 100
+Question
+Portfolio rebalancing is best described as a process aimed at:
+A.
+generating alpha.
+B.
+aligning portfolio weights with the tactical asset allocation decision.
+C.
+restoring the portfolio's original exposures to systematic risk factors.
+3
+--- PAGE 8 ---
+Question 20 of 100
+The risk-return trade-off of a portfolio of only risky assets most likely improves when a
+risk-free asset is added to the portfolio because:
+the risk-free asset is uncorrelated with the other assets in the portfolio.
+the lower return on the risk-free asset provides a diversification effect
+the correlations among the risky assets decrease, providing a diversification effect
+Question 21 of 100
+Question
+Which of the following best describes a potential consequence of the regret-aversion bias
+for financial market participants?
+A.
+Engaging in herding behaviour
+B. Borrowing excessively to finance present consumption
+Misidentifying risk tolerances because of how questions about risk tolerance were
+framed
+Question 22 of 100|
+Question
+Cognitive errors:
+A.
+stem from impulses and intuition.
+B.
+result in the same decision as assumed by traditional finance theory.
+C.
+can often be corrected or eliminated through better information, education, and
+advice.
+Question 23 of 100
+Question
+Exchange-traded funds (ETFs):
+A.
+B.
+C.
+are priced once a trading day.
+usually pay out dividends to shareholders.
+are generally structured as closed-end funds.
+Question 24 of 100
+Question
+Two assets have the following characteristics:
+Variance of returns for Asset 1
+0.05
+Variance of returns for Asset 2
+0.06
+Correlation of returns between Asset 1 and Asset 2 0.75
+The variance of returns for an equally weighted portfolio of the two assets is closest to:A.
+C.
+Question 25 of 100
+Question
+With respect to return-generating models, statistical factor models:
+A.
+B.
+C.
+only include factors that have economic meaning.
+identify factors that explain the covariance in observed returns.
+only include factors that have a fundamental connection to returns.
+4
+--- PAGE 9 ---
+Question 26 of 100
+Question
+Which of the following statements about asset allocation is most accurate?
+A.
+Investors should diversify their wealth between asset classes in order to eliminate
+systematic risk.
+B.
+Investors with a below-average risk tolerance should have an above-average
+weight in alternative investments.
+C.
+Adding asset classes with a low correlation to existing asset classes improves an
+investor's risk-return trade-off.
+Question 27 of 100
+Question
+An analyst gathers the following information about a portfolio and the market:
+Portfolio return 7.0%
+Market return
+5.0%
+Risk-free return
+1.0%
+Portfolio beta
+1.2
+Jensen's alpha for the portfolio is:
+A.
+B.
+C.
+0.0%.
+1.2%.>
+2.2%.
+Question 28 of 100
+Question
+Which of the following behavioral biases is most likely the hardest to correct?
+A.
+Hindsight bias
+B.
+Loss-aversion bia:
+C.
+Representativeness bias
+Question 29 of 100
+Momentum, defined as relative past stock returns, is most likely a factor in:
+fundamental factor models.
+B.
+C.
+the Carhart four-factor model.
+the Fama-French three-factor model.
+Question 30 of 100
+Octo e flowing mers e ony year is crate ortai
+A.
+B.
+C.
+Question 31 of 100
+Question
+When evaluating the return distribution of an asset class, the probability of extremereturns
+is best assessed by the distribution's:
+A.
+kurtosis.
+B.
+variance.
+C.
+skewness.
+5
+--- PAGE 10 ---
+Question 32 of 100
+Question
+Robo-advisers most likely:
+face high barriers to entry.
+B.
+C.
+cater to the demand from investors with lower levels of investable assets.
+prefer actively managed funds to index funds when constructing client portfolios.
+Question 33 of 100
+Question
+Which of the following is most closely associated with representativeness bias?
+A.
+Momentum
+B.
+The halo effect
+C.
+Bubbles and crashes
+Question 34 of 100
+Question
+Which of the following statements about different types of investors is most accurate?
+For banks, the liquidity of their investments is a paramount concern.
+For endowments, investment horizons are short due to their short-term spending
+For insurance companies, the risk tolerance of their general and surplus accounts is
+typically the same.
+Question 35 of 100
+Question
+Which of the following is most likely undertaken during the risk budgeting process?
+A.
+Assessing risk appetite
+Setting a limit for value at risk (VaR)
+Establishing a reserve to cover potential future losses
+Question 36 of 100
+Question
+The portfolio approach to investing most likely:
+prevents portfolio losses during market downturns.
+B.
+reduces the systematic risk of individual assets in a portfolio.
+helps avoid disastrous investment outcomes during normal market conditions.
+Question 37 of 100
+Question
+A client's time horizon is most appropriately used by an investment adviser to determine
+the client's:
+A.
+risk attitude.
+B. ability to take risk.
+willingness to take risk.
+Question 38 of 100
+Which of the following sections of an investment policy statement most likely provides
+guidance on obtaining feedback on investment results?
+Investment Guidelines
+Evaluation and Review
+Statement of Duties and Responsibilities
+6
+--- PAGE 11 ---
+Question 39 of 100
+Question
+The security market line plots the expected return of a portfolio against a measure of the
+portfolio's:
+A.
+B.
+C.
+total risk.
+systematic risk
+unsystematic risk.
+Question 40 of 100
+Question
+An analyst estimates the standard deviation of returns for the market portfolio to be 15%
+and the standard deviation of returns for a stock to be 25%. If the correlation of returns
+between the stock and the market portfolio is 0.6, the stock has:
+A.
+B.
+C.
+less systematic risk than the market portfolio.
+the same systematic risk as the market portfolio.
+more systematic risk than the market portfolio.
+Question 41 of 100
+Question
+Risk-averse investors make investment decisions that maximize:
+A.
+B.
+C.
+both return and risk.
+return irrespective of risk.
+return for the same amount of risk.
+Question 42 of 100
+Question
+sovereign wealth funds are best described as investment funds:
+owned by governments.
+B.
+traded as closed-end country funds.
+restricted from investing in foreign securities.
+Question 43 of 100
+Question
+Which of the following lines is plotted on a graph with the excess return of a security onthe
+y-axis and the excess return of the market on the x-axis?
+Capital market line
+Security market line
+C.
+Security characteristic line
+Question 44 of 100
+Question
+According to capital market theory, the only type of risk that is priced is:
+A.
+systematic risk.
+diversifiable risk.
+C. idiosyncratic risk.
+Which of the following is most accurate regarding an investment policy statement (IPS)?
+Policies on sustainable investing require a separate IPS.
+B. Investment constraints can be determined by the client or by the law.
+Clients can specify different spending goals, but each goal must have the same risk
+tolerance and return objective.
+7
+--- PAGE 12 ---
+Question 46 of 100
+Question
+An investor's ability to take risk:
+A. is a function of risk tolerance.
+B.
+is typically assessed by a psychometric questionnaire.
+C. increases with the length of the investment horizon, all else being equal.
+Question 47 of 100|
+Question
+The capital market line most likely consists of portfolios that:
+are fully diversified.
+B. have zero systematic risk.
+C.
+have nonsystematic risk equal to beta.
+Question 48 of 100
+Question
+The Markowitz efficient frontier is best described as a curve that:
+Question 49 of 100
+Question
+Which of the following most likely affects a client's ability to take risk? The client's:
+utility function
+B.
+degree of risk aversion
+level of wealth relative to liabilities
+Question 50 of 100
+Question
+"he expected return for a security is equal to the market's risk premium. If the risk-fre
+ate is positive and the CAPM holds, the beta of the security is
+B.
+C.
+less than 1.
+equal to 1.
+greater than 1.
+Question 51 of 100
+Question
+Which of the following characteristics is most likely used to determine an investor's abilityto
+take risk? The investor's:
+risk attitude.
+B. self-confidence.
+C.
+years until retirement.
+Question 52 of 100
+Question
+An analyst gathers the following information:
+Risk-free rate
+Expected return of the market portfolio
+Standard deviation of the market portfolio
+Standard deviation of the security
+Correlation between the security and the market
+2%
+10%
+20%
+35%
+0.8
+8
+--- PAGE 13 ---
+Accordin 5. 9 the CAPM, the expected return of the security is closest to: 4.
+B.
+13.2%.
+c. 16.0%.
+Question 53 of 100
+Question
+The correlation of returns between two securities with equal standard deviation of returnsi
+.75. If the covariance of returns is 5.5%?, the standard deviation of returns for each securit
+is closest to:
+A.
+2.7%.
+B.
+3.7%.
+C.
+7.3%.
+Question 54 of 100
+Question
+An analyst gathers the following information about an asset and the market:
+Risk-free rate
+1%
+Market risk premium
+5%
+Asset's expected return
+5%
+Based on the CAPM, the asset's beta is closest to:
+A. 0.80.
+B.
+C.
+1.00.
+1.25.
+Question 55 of 100
+Question
+Long-term historical data on the risk-return trade-off of securities show that investors
+are most likely:
+A.
+risk averse.
+B. risk neutral.
+C.
+risk seeking.
+Question 56 of 100
+Question
+Information regarding the permissible use of derivatives in a portfolio is most likely foundin
+which of the following sections of an investment policy statement?
+A.
+B.
+Investment Guidelines
+C. Statement of Duties and Responsibilities
+Question 57 of 100
+Question
+In the portfolio management process, the feedback step most likely involves:
+A.
+rebalancing the portfolio.
+B.
+deciding on an asset allocation.
+C.
+understanding the client's constraints.
+Question 58 of 100
+Question
+Which of the following investment principles best explains the use of strategic asset
+allocation in portfolio construction?
+A. Returns on similar assets reflect exposures to certain sets of systematic factors.
+Nonsystematic risk accounts for most of the change in portfolio value over the long
+term.
+9
+--- PAGE 14 ---
+C.
+Deviating from policy exposures to systematic risk factors may add value to the
+portfolio.
+Question 59 of 100
+Question
+In the investment policy statement of a pension fund, a countrywide limit on the
+proportion of high-risk assets that can be held in long-term pension portfolios is most
+likely a:
+liquidity constraint.
+B. legal and regulatory constraint.
+time horizon constraint.
+Question 60 of 100
+Question
+The global minimum-variance portfolio is a portfolio that lies:
+anywhere along the minimum-variance frontier.
+at the left-most point of the minimum-variance frontier.
+C. at the upper right-most point of the minimum-variance frontier.
+Question 61 of 100
+Which of the following principles best explains the focus on a strategic asset allocation
+when constructing a client's IPS?
+B. Aiyassets with accounts farion stora pes the sk-return trade over the long
+term. The returns to groups of similar assets predictably reflect exposures to certain
+systematic factors.
+Question 62 of 100
+Question
+how and when the IPS should be reviewed?
+A. Procedures
+B.
+Investment Guidelines
+C. Statement of Duties and Responsibilities
+Question 63 of 100
+Question
+Which of the following best describes a characteristic of defined contribution pension
+The employee accepts the investment and inflation risk.
+B. The employer is responsible for adequately funding the plan.
+Defined contribution plans typically have a higher cost to the company than defined
+benefit plans.
+Question 64 of 100
+Question
+The market model is most likely used to predict:
+market returns in a future period.
+economic growth in a future period.
+C. company-specific returns in a future period.
+10
+--- PAGE 15 ---
+Question 65 of 100
+Question
+Open-end mutual funds typically
+A.
+C.
+averice irader of shares outstanding.
+have a larger required minimum investment than ETFs.
+Question 66 of 100
+A portfolio consists of two securities with the following characteristics:
+Expected ReturnStandard Deviation of Returns
+Security 1
+17%
+24%
+6%
+12%
+Question 67 of 100
+Question
+An equally weighted portfolio is composed of two risky assets. If the correlation of asset
+returns is equal to zero, the portfolio standard deviation is:
+C.
+equal to zero.
+B. equal to the weighted average of the assets' standard deviations.
+less than the weighted average of the assets' standard deviations.
+Question 68 of 100
+Question
+If all investors have homogeneous expectations, the total risk and expected return of
+portfolios consisting of the risk-free asset and the optimal risky portfolio are plotted onthe:
+B.
+capital market line.
+security market line.
+C. security characteristic line.
+Question 69 of 100
+Question
+The risk-return profile of a portfolio's strategic asset allocation is most likely determined
+by the expected returns and risks of the individual asset classes and the
+correlations between those asset classes.
+use of security selection for each of those asset classes.
+allowable deviation of portfolio weights from policy weights for those asset classes.
+Question 70 of 100
+Question
+A portfolio has an annual return of 15.2% and a standard deviation of returns of 11.7%. If
+the risk-free rate is 3.1%, the portfolio's Sharpe ratio is closest to:
+A. 1.03.
+B.
+1.30.
+1.56.
+11
+--- PAGE 16 ---
+Question 71 of 100
+Question
+Which of the following is best classified as a financial risk?
+A.
+Tax risk
+B. Credit risk
+C.
+Accounting risk
+Question 72 of 100
+Question
+The risk management measure that captures the sensitivity of a derivative's delta to a
+change in the value of the underlying best describes:
+A.
+rho.
+B.
+vega.
+C. gamma.
+Question 73 of 100
+Question
+The intercept on the y-axis of the security characteristic line is:
+beta.
+Jensen's alpha.
+c.
+the risk-free rate of return.
+Question 74 of 100
+Question
+Nith respect to an investment policy statement, which of the following is most closel
+inked to the client's distinctive needs?
+A. The evaluation and review section
+B.
+The objectives and constraints sections
+C. The statement of duties and responsibilities
+Question 75 of 100
+Question
+The slope of the security market line is most likely the:
+A.
+security's beta.
+B. market risk premium.
+C.
+market risk premium divided by the market standard deviation.
+Question 76 of 100
+Question
+Which of the following performance measures is equal to the slope of the capital allocation
+line?
+A.
+B.
+Sharpe ratio
+C. Treynor ratio
+Question 77 of 100
+Question
+Which of the following sections of an investment policy statement for a pension plan most
+likely specifies the discretion that portfolio managers have with respect to executing the
+investment strategy?
+Procedures
+B.
+C.
+Investment Constraints
+Statement of Duties and Responsibilities
+12
+--- PAGE 17 ---
+Question 78 of 100
+Question
+Which of the following measures is most appropriate to evaluate the performance of a
+portfolio that is not fully diversified?
+A. Sharpe ratio
+B.
+C.
+Treynor ratio
+Jensen's alpha
+Question 79 of 100
+Question
+An analyst gathers the following information about three stocks:
+BetaStandard Deviation of Returns
+Stock 1 0.9
+17%
+Stock 2 1.1
+18%
+Stock 3 1.2
+16%
+If the standard deviation of market returns is equal to 10%, the stock with the highest
+nonsystematic risk is:
+A.
+C.
+Stock 1.
+B. Stock 2.
+Stock 3.
+Question 80 of 100
+Quich of the following metrics is most appropriate to estimate a bond' average extreme
+loss?
+A.
+B.
+VaR of loss
+Standard deviation of loss
+C. Expected loss given default
+Question 81 of 100
+On analyst gathers the following information about the security market line (SML) and a
+Intercept of the SML
+2%
+Slope of the SML
+5%
+Stock's beta
+1.3
+1%orhe stoo capital market theory, if the analyst believes the stock will have a return of
+A.
+undervalued
+B.
+C.
+properly valued
+overvalued.
+Question 82 of 100
+Question
+Relative to passive market-cap-weighted strategies, smart beta strategies typically have:
+A. lower management fees and higher portfolio turnover.
+higher management fees and lower portfolio turnover.
+higher management fees and higher portfolio turnover.
+13
+--- PAGE 18 ---
+Question 83 of 100
+When defining asset classes for a strategic asset allocation, which of the following pairwise
+correlations between asset class returns is most preferable?
+C.
+B. 0.5
+1.0
+Question 84 of 100
+A.
+B.
+market risk.
+stematic ris
+idiosyncratic ris
+Which of the following is most likely a legal and regulatory constraint in an investment
+A pension fund's decision to limit investments in real estate
+A taxable investor's requirement to avoid investments in securities generating
+interest income
+C.
+A public company director's restriction on trading the company's stock shortly
+before the publication of financial results
+Question 86 of 100
+Question
+When defining asset classes, the paired correlations of assets within an asset class should
+be:
+B.
+C.
+negative.
+zero.
+positive.
+Question 87 of 100
+Question
+An investor gathers the following information about a security and the market:
+Security's beta
+0.35
+Standard deviation of the security's returns 12%
+Standard deviation of market returns
+18%
+The correlation between the security's returns and the market's returns is closest to:A.
+C.
+Question 88 of 100
+A bank determines that its value at risk (VaR) is £5 million at 5% for one day. The bank is
+expecting a minimum loss of £5 million once every:
+5 business days.
+13 business days.
+C. 20 business days.
+14
+--- PAGE 19 ---
+Question 89 of 100
+Question
+A good risk management process should:
+A.
+B.
+C.
+predict when a crisis will occur.
+consider the balance between expected returns and losses.
+only consider losses occurring from events that have a high likelihood.
+Question 90 of 100
+Question
+A portfolio consisting of two securities has the following characteristics:
+SecurityPortfolio WeightStandard Deviation
+1
+40%
+15%
+2
+60%
+18%
+If the correlation of returns between the two securities is 0.20, the portfolio's standard
+deviation of returns is closest to:
+A. 1.8%.
+B.
+9.1%.
+C.
+13.4%.
+Question 91 of 100
+Question
+An investor has a 15-year time horizon but needs to withdraw funds from her portfolio in
+one year's time to pay for tuition fees. Which of the following investments is most suitableto
+cover the investor's liquidity requirement due to the tuition fees?
+A.
+Commercial paper
+B. Private equity securities
+Large-capitalization stocks
+Question 92 of 100
+Question
+With respect to capital market theory, which of the following statements is most accurate?
+A.
+The optimal risky portfolio is dependent on the risk-free rate.
+B.
+The optimal risky portfolio is dependent on the investor's risk profile.
+C. The investor's optimal portfolio must lie on the Markowitz efficient frontier.
+Question 93 of 100
+Question
+An analyst gathers the following information:
+Standard Deviation of Returns Beta
+Asset
+70%
+Market portfolio
+35%
+1.8
+1.0
+The covariance between the returns of the asset and the market is closest to:A.
+0.22.
+B.
+C.
+0.40.
+0.90.
+Question 94 of 100
+Question
+A security with a beta of 1.5 has an expected return of 11% according to the CAPM. If the
+risk-free rate is 2%, the market risk premium is closest to:
+A. 4.0%.
+B.
+C.
+6.0%.
+7.3%.
+15
+--- PAGE 20 ---
+Question 95 of 100
+Question
+An analyst gathers the following information about a portfolio and the market:
+Portfolio's Sharpe ratio
+Volatility of portfolio returns
+Volatility of market returns
+Correlation between portfolio returns and market returns
+The portfolio's Treynor ratio is closest to:
+A.
+0.060.
+B. 0.114.
+C.
+0.413.
+0.8
+19%
+10%
+0.7
+Question 96 of 100
+Question
+For an equally weighted portfolio, an increase in the correlations between asset
+returns most likely decreases the:
+R portfolio's expected return.
+portfolio's standard deviation of returns.
+C. level of risk reduction provided by the portfolio.
+Question 97 of 100
+Question
+An adviser gathers the following information about a client's retirement income needs:
+• The current balance of the client's retirement fund is $150,000.
+• $500,000 in today's money is needed to fund retirement
+• No further retirement fund contributions will be made
+Inflation is expected to average 2% per year over the next 15 years. Based only on the above
+information and ignoring taxes, the minimum annual rate of return required to meetthe
+client's retirement income objective is closest to:
+A.
+6.2%.
+B.
+8.4%.
+C. 10.5%.
+Question 98 of 100
+Question
+As the number of assets in an equally weighted portfolio becomes large, the portfolio's
+variance of returns most likely approaches:
+A.
+B.
+C.
+the average variance of the individual assets' returns.
+the average covariance between the individual assets' returns.
+Question 99 of 100
+Question
+In risk management, which of the following should be taken into account whendetermining
+an enterprise's risk tolerance?
+A. Management compensation
+B.
+The enterprise's value at risk (VaR)
+C. The government and regulatory landscape
+16
+--- PAGE 21 ---
+Question 100 of 100
+Question
+Two investors have indifference curves that are tangent to the same capital allocation line
+(CAL). If Investor 1 is more risk averse than Investor 2, Investor 1's optimal portfolio is:
+to the left of Investor 2's optimal portfolio on the CAL.
+B. at the same point on the CAL as Investor 2's optimal portfolio.
+to the right of Investor 2's optimal portfolio on the CAL.
+17

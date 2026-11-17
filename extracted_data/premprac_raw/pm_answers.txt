@@ -1,0 +1,1766 @@
+
+--- PAGE 22 ---
+Portfolio Management: Practice Pack- Answers
+Answer 1 of 100
+Answer
+Solution
+A.
+Incorrect because the risk tolerance for defined benefit pension plans will vary with
+the maturity of the plan, but is typically quite high.
+B. Incorrect because defined contribution pension plans are managed for
+individual investors, therefore the risk tolerance of each plan varies with the
+individual. Some individuals will be investing for growth and will therefore seek
+assets that have the potential for capital gains. Others, such as retirees, may need
+to draw an income from their assets and may therefore choose to invest more in
+fixed-income and dividend-paying shares. The investment needs of individuals
+will depend in part on their broader financial circumstances, such as their
+employment prospects and whether or not they own their own residence. They
+may also need to consider such issues as building up a cash reserve and the
+purchase of appropriate insurance policies before undertaking longer-term
+investments. The risk tolerance of an individual investor varies by individual.
+Correct because defined benefit pension plans (DB plans) are company-
+sponsored plans that offer employees a predefined benefit on retirement. The future
+benefit is defined because the DB plan requires the plan sponsor to specify the obligation
+stated in terms of the retirement income benefits owed to participants.
+Answer 2 of 100
+Answer
+Solution
+A.
+Incorrect because risk management is not about minimizing risk; it is about actively
+understanding and embracing those risks that best balance the achievement of goals with
+an acceptable chance of failure, quantifying the exposure, and continually monitoring and
+modifying it.
+B. Correct because risk management is the process by which an organization or
+individual defines the level of risk to be taken, measures the level of risk being
+taken, and adjusts the latter toward the former, with the goal of maximizing the
+company's or portfolio's value. Said differently, risk management comprises all
+the decisions and actions needed to best achieve organizational or personal
+objectives while bearing a tolerable level of risk.
+C.
+Incorrect because risk management is not even about predicting risks. "The Doctrine
+of No Surprises' is a key mantra among many risk managers, but it does not mean they are
+expected to predict what will happen.
+Answer 3 of 100
+Answer
+Solution
+Incorrect because to achieve the best results for an organization, risk governance
+should take an enterprise-wide view.
+B. Incorrect because good governance should include defining an organization's
+risk tolerance and providing risk oversight.
+Correct because risk governance is the top-down (not bottom-up) process and
+guidance that directs risk management activities to align with and support the overall
+18
+--- PAGE 23 ---
+Answer 4 of 100
+Answer
+Solution
+Incorrect because a return objective can be a required rate of return. The return
+obiective could be a required return--that is, the amount the investor needs to earn to
+meet a particular future goal—such as a certain level of retirement income.
+B.
+Incorrect because the return objective must be consistent with the client's
+risk objective (high expected returns are unlikely to be possible without high
+levels of risk).
+C.
+Correct because a benchmark is used as a relative return objective and a good
+benchmark should be investable.
+Answer 5 of 100
+Answer
+Solution
+Incorrect because a combination of the risk-free asset and a risky asset can result in
+a better risk-return trade-off than an investment in only one type of asset because the risk-
+free asset has zero correlation with the risky asset. The optimal risky portfolio is a risky
+asset, and thus has zero correlation with the risk-free asset.
+B. Correct because a combination of the risk-free asset and a risky asset can
+result in a better risk-return trade-off than an investment in only one type of
+asset because the risk-free asset has zero correlation with the risky asset. The
+optimal risky portfolio is a risky asset, and thus has zero correlation with the risk
+free asset.
+C.
+incorrect because a combination of the risk-free asset and a risky asset can result i
+i better risk-return trade-off than an investment in only one type of asset because the risk
+free asset has zero correlation with the risky asset. The optimal risky portfolio is a risky
+asset, and thus has zero correlation with the risk-free asset.
+Answer 6 of 100
+Answer
+Solution
+the risk-free asset.
+Incorrect because a lending portfolio is a portfolio that has a positive investment in
+A portfolio's expected return, E(R,), is calculated as: E(R,) = w,R, + (1 - w,)E(R-),
+where w, is the proportion invested in the risk-free asset, returning R, and E(R=) is
+the expected return on the market portfolio.
+Thus, 0.18 = W, × 0.03 + (1 - w.) × 0.15
+0.18 - 0.15 = W. × (0.03 - 0.15)
+0.03 = W, × (-0.12)
+w. = 0.03/(-0.12)
+W: =-0.25
+A negative proportion invested in the risk-free rate implies a leveraged, not a
+lending, portfolio.
+B.
+Correct because a leveraged portfolio is a portfolio that has a negative
+investment in the risk-free asset.
+A portfolio's expected return, E(R,), is calculated as: E(R,) = w,R, + (1 - w.)E(R=),
+where w, is the proportion invested in the risk-free asset, returning R, and E(R=) is
+the expected return on the market portfolio.
+Thus, 0.18 = W, × 0.03 + (1 - W:) × 0.15
+0.18 - 0.15 = W. × (0.03 - 0.15)
+0.03 = w, × (-0.12)
+W. = 0.03/(-0.12)
+W. =-0.25
+A negative proportion invested in the risk-free rate implies a leveraged portfolio.
+19
+--- PAGE 24 ---
+C.
+Incorrect because the expected market return is 15%, while the expected portfolio
+return is 18%. Since the two returns are different, the investor's portfolio is different from
+the optimal risky (market) portfolio.
+Answer 7 of 100
+Answer
+Solution
+Incorrect because a risk-free asset (or = 0) generates the same utility for all
+individuals.
+End orrect because i (0) 0) erates the same tity for all.
+C.
+Incorrect because a risk-free asset (or = 0) generates the same utility for all
+individuals.
+Answer 8 of 100
+Answer
+Solution
+A.
+Incorrect because a risk-seeking investor would maximize both risk and return. A
+risk-neutral investor maximizes return irrespective of risk. That is, a risk-neutral investor
+deliberately seeks to maximize only return, not risk. It is possible that a risk-neutral
+investor could end up maximizing risk by maximizing return, but he only seeks to
+maximize return and risk is not a consideration.
+Correct because a risk-neutral investor would maximize return irrespective
+of risk. This is because such an investor cares only about return and not about
+risk, so higher return investments are more desirable even if they come with
+higher risk.
+Incorrect because only risk-averse investors want to minimize their risk for the
+same amount of return, and maximize their return for the same amount of risk. A risk-
+neutral investor seeks to maximize return irrespective of risk, not for a given level of risk.
+Answer 9 of 100
+Answer
+Solution
+A.
+Correct because Mr provides a measure of portfolio return that is adjusted for the
+total risk of the portfolio and is computed as M2 = [E(R,) - R](o=/0,) + R, = SR × 0m + Rs,
+where SR = Sharpe ratio, on= market standard deviation of returns, and R,= risk-free rate.
+Thus, M2 = 0.8 × 0.12 + 0.02 = 0.116. The difference between the risk-adjusted performance of
+the portfolio and the performance of the market is frequently referred to as Mr alpha.
+Thus, Mr alpha = 0.116 - 0.08 = 0.036 = 3.6%.
+B. Incorrect because it computes M2 = 0.02 + 0.8 × 0.12 = 0.116. M: alpha is
+wrongly calculated as 0.116 - (0.08 - 0.02) = 0.056 = 5.6%.
+Incorrect because it computes Mr instead of M'alpha, which is an intermediate step
+in the correct calculation; Mr = 0.02 + 0.8 × 0.12 = 0.116 = 11.6%.
+Answer 10 of 100
+Answer
+Solution
+A.
+Correct because overconfidence bias is a bias in which people demonstrate
+unwarranted faith in their own abilities. As a result of overconfidence bias, FMPs [financial
+market participants] may hold poorly diversified portfolios, which may result in significant
+downside risk.
+Incorrect because this is a potential consequence of endowment bias, not
+overconfidence bias. Endowment bias is an emotional bias in which people value
+an asset more when they own it than when they do not. Endowment bias may lead
+FMPs [financial market participants] to continue to hold classes of assets with
+which they are familiar. FMPs may believe they understand the characteristics of
+20
+--- PAGE 25 ---
+the investments they already own and may be reluctant to purchase assets with
+which they have less experience. Familiarity adds to owners' perceived value of a
+Incorrect because this is a potential consequence of loss-aversion bias, not
+overconfidence. As a result of loss-aversion bias, FMPs [financial market participants] may
+hold investments in a loss position longer than justified by fundamental analysis, in the
+hope that they will return to breakeven.
+Answer 11 of 100
+Answer
+Solution
+Correct because self-control bias is a bias in which people fail to act in pursuit of
+their long-term, overarching goals in favor of short-term satisfaction.
+B. Incorrect because endowment bias is an emotional bias in which people
+value an asset more when they own it than when they do not, and is not about
+acting in favor of short-term satisfaction the cost of long-term goals.
+Incorrect because loss-aversion bias refers to the tendency to strongly prefer
+avoiding losses to achieving gains, and is not about acting in favor of short-term
+satisfaction at the cost of long-term goals.
+Answer 12 of 100
+Answer
+Solution
+Correct because -0.5 is the smallest of the three correlations and the closer the
+correlation coefficient is to - 1, the greater the reduction in portfolio risk. The correlation
+coefficient between two assets determines the effect on portfolio risk when the two assets
+are combined. You will find that portfolio risk is unaffected when the two assets are
+perfectly correlated (P12 = +1). In other words, the portfolio's standard deviation is simply a
+weighted average of the standard deviations of the two assets and as such a portfolio's risk is
+unchanged with the addition of assets with the same risk parameters. Portfolio risk falls,
+however, when the two assets are not perfectly correlated (P12 < +1). Sufficiently low values of
+the correlation coefficient can make the portfolio riskless under certain conditions. For an
+extreme case in which p1z = -1 (that is, the two asset returns move in opposite directions), the
+portfolio can be made risk free. Analytically, the standard deviation risk of atwo asset
+portfolio is given by the square root of the portfolio's variance: Op =
+(W120,2 + W20, + 2W.W2p120102)12, which is a strictly increasing function of piz. Hence, -0.5, the
+smallest of the three correlations, has the lowest risk.
+Incorrect because the correlation coefficient is not the lowest of the three
+options. The closer the correlation coefficient is to - 1, the greater the reduction in
+portfolio risk. Portfolio risk falls when the two assets are not perfectly correlated
+(puz < +1). Sufficiently low values of the correlation coefficient can make the
+portfolio riskless under certain conditions. For an extreme case in which pu = -1
+(that is, the two asset returns move in opposite directions), the portfolio can be
+Incorrect because the correlation coefficient is not the lowest of the three options.
+The closer the correlation coefficient is to -1, the greater the reduction in portfolio risk.
+"Portfolio risk falls when the two assets are not perfectly correlated (p: < +1). Sufficiently
+low values of the correlation coefficient can make the portfolio riskless under certain
+conditions. For an extreme case in which pu = -1 (that is, the two asset returns move in
+opposite directions), the portfolio can be made risk free.
+21
+--- PAGE 26 ---
+Answer 13 of 100
+Answer
+Solution
+A.
+Incorrect because, in base-rate neglect, a phenomenon's rate of incidence in a
+larger population—its base rate-is neglected in favor of specific information. The specific,
+individual information may be misleading relative to the more appropriate base rate or
+general information. Base-rate neglect is connected to representativeness bias and not
+overconfidence, nor does it relate to earnings growth rates.
+B. Correct because a number of other studies have offered behavioral
+explanations for value anomalies, presenting the anomalies as mispricing rather
+than compensation for increased risk. These studies recognize the emotional
+factors involved in appraising stocks. Overconfidence can also be involved in
+predicting growth rates, potentially leading growth stocks to be
+overvalued, leading to the value anomaly.
+Incorrect because an important concept embedded in this utility representation is
+what has been termed the disposition effect: the holding of investments that have
+experienced losses too long, and the selling of investments that have experienced gains too
+quickly (i.e., holding on to losers and selling winners). The disposition effect does not relate
+to prediction errors, nor to earnings growth rates.
+Answer 14 of 100
+Answer
+Solution
+A.
+Incorrect because risk budgeting is the process of deciding on the amount of risk to
+assume in a portfolio (the overall risk budget), and subdividing that risk over the sources of
+investment return (e.g., strategic asset allocation, tactical asset allocation, and security
+selection). Because the decision about the amount of risk to be taken is made in
+constructing the IPS, at this stage we are concerned about the subdivision of that risk.
+B.
+Correct because a strategic asset allocation results from combining the
+constraints and objectives articulated in the IPS [investment policy statement]
+and long-term capital market expectations regarding the asset classes.
+C.
+Incorrect because long-term capital market expectations are not commonly stated in
+the IPS, which in addition to Investment Objectives and Investment Constraints typically
+includes the following sections: Introduction, Statement of Purpose, Statement of Duties
+and Responsibilities, Procedures, Investment Guidelines, Evaluation and Review,
+Appendices. Therefore, combining investment objectives and constraints with long-term
+capital market expectations does not result in a client's IPS.
+Answer 15 of 100
+Answer
+Solution
+Correct because a simple measure of the value of diversification is calculated as the
+ratio of the standard deviation of the equally weighted portfolio to the standard deviation
+of the randomly selected security. This ratio may be referred to as the diversification
+ratio. In the example of the 5-stock portfolio given, the equally weighted portfolio's
+standard deviation is approximately 71 percent of the average standard deviation of the 5
+stocks (24.9%); i.e., the denominator is the average standard deviation of all individual
+securities in the portfolio and the numerator is the standard deviation of the equally
+weighted portfolio.
+Incorrect because the standard deviation of the equally weighted portfolio
+should be the numerator (not the denominator) and the denominator should be
+the average standard deviation of all individual securities in the portfolio.
+Incorrect because the average standard deviation of all individual securities in the
+portfolio should be the denominator (not the numerator) and the numerator should be the
+standard deviation of the equally weighted portfolio.
+22
+--- PAGE 27 ---
+Answer 16 of 100
+Answer
+Solution
+Correct because a top-down analysis begins with consideration of macroeconomic
+conditions. Based on the current and forecasted economic environment, analysts evaluate
+markets and industries with the purpose of investing in those that are expected to perform
+well. Finally, specific companies within these industries are considered for investment.
+B.
+Incorrect because a top-down analysis begins with consideration of
+macroeconomic conditions. Bottom-up analysis focuses on company specifics.
+Rather than emphasizing economic cycles or industry analysis, a bottom-up
+analysis focuses on company-specific circumstances, such as management quality
+and business prospects.
+Incorrect because a top-down analysis begins with consideration of
+macroeconomic conditions. Bottom-up analysis focuses on company specifics. Rather than
+emphasizing economic cycles or industry analysis, a bottom-up analysis focuses on
+company-specific circumstances, such as management quality and business prospects.
+Answer 17 of 100
+Answer
+Solution
+A.
+Incorrect because as a result of illusion of control bias, FMPs [financial market
+participants] may trade more than is prudent. Researchers have found that portfolio
+turnover is negatively correlated with investment returns.
+B. Correct because as a result of illusion of control bias, FMPs [financial market
+participants] may inadequately diversify portfolios. Research has found that some
+investors prefer to invest in companies that they feel they have control over, such
+as the companies they work for, leading them to hold concentrated positions.
+C.
+Incorrect because as a result of illusion of control bias, FMPs [financial market
+participants] may construct financial models and forecasts that are overly detailed. FMPs
+may require detailed models before making an investment decision, believing that
+forecasts from these models control uncertainty. Although a greater understanding of an
+investment, issuer, or industry is often useful, increased model complexity does not control
+Answer 18 of 100
+Answer
+Solution
+A. Incorrect because the second primary financial risk is credit risk. Credit risk is the
+risk of loss if one party fails to pay an amount owed on an obligation, such as a bond, loan,
+or derivative, to another party.
+Incorrect because liquidity risk is a financial risk and defined as the risk of a
+significant downward valuation adjustment when selling a financial asset.
+Correct because although most risks have monetary consequences, there are a
+number of risks that are typically classified as non-financial in nature. These risks arise
+from a variety of sources, such as the relationship between the entity and counterparties,
+regulators, governments, the environment, suppliers, customers, and employees. The
+following three non-financial risks are related: regulatory risk, accounting risk, and tax risk.
+They could even be collectively referred to as compliance risk because they all deal with
+the matter of conforming to policies, laws, rules, and regulations as set forth by
+governments and authoritative bodies, such as accounting governing boards.
+Answer 19 of 100
+Answer
+Solution
+Incorrect because periodically, or when a certain threshold deviation from the
+policy weight (the bandwidth) has been breached, the portfolio should be rebalanced back
+23
+--- PAGE 28 ---
+to the policy weights. The risk-return profile of the strategic asset allocation depends on
+the expected returns and risks of the individual asset classes, as well as the correlation
+between those asset classes. On the other hand, security selection is an attempt to
+generate higher returns than the asset class benchmark by selecting securities with a
+higher expected return. An "alpha process is a process for adding value through active
+B. Incorrect because periodically, or when a certain threshold deviation from
+the policy weight (the bandwidth) has been breached, the portfolio should be
+rebalanced back to the policy weights. On the other hand, tactical asset
+allocation is the decision to deliberately deviate from the policy exposures to
+systematic risk factors (i.e., the policy weights of asset classes) with the intent to
+add value based on forecasts of the near-term returns of those asset classes.
+C.
+Correct because as the portfolio is constructed and its value changes with the
+returns of the asset classes and securities in which it is invested, the weights of the asset
+classes will gradually deviate from the policy weights in the strategic asset allocation. This
+process is referred to as drift. Periodically, or when a certain threshold deviation from the
+policy weight (the bandwidth) has been breached, the portfolio should be rebalanced back
+to the policy weights. The set of rules that guide the process of restoring the portfolio's
+original exposures to systematic risk factors is known as the rebalancing policy.
+Answer 20 of 100|
+Answer
+Solution
+A.
+Correct because an investor's portfolio improves if a risk-free asset is added to the
+mix. In other words, a combination of the risk-free asset and a risky asset can result in a
+better risk-return trade-off than an investment in only one type of asset because the risk-
+free asset has zero correlation with the risky asset.
+B. Incorrect because the risk-return trade-off is improved by lower risk not a
+lower return. It is the zero correlation of the risk-free asset with the risky assets in
+the portfolio that lowers the risk level.
+Incorrect because the correlations among the risky assets are unaffected by the
+addition of a risk-free asset to the portfolio. The risk-return trade-off is improved by the
+zero correlation of the risk-free asset with the risky assets in the portfolio, not a change in
+correlations among the risky assets.
+Answer 21 of 100
+Answer
+Solution
+A.
+Correct because as a result of regret-aversion bias, FMPs [financial market
+participants] may engage in herding behavior. FMPs may feel safer in popular investments
+in order to limit potential future regret. Regret-aversion bias is an emotional bias in
+which people tend to avoid making decisions out of fear that the decision will turn out
+poorly.
+B.
+Incorrect because it is a likely consequence of the self-control bias, and not
+the regret-aversion bias. As a result of self-control bias, FMPs [financial market
+participants] may borrow excessively to finance present consumption.
+C.
+Incorrect because it is a likely consequence of the framing bias, and not the regret-
+aversion bias. As a result of framing bias, FMPs [financial market participants] may
+misidentify risk tolerances because of how Answers about risk tolerance were framed,
+becoming more risk-averse when presented with a gain frame of reference and more risk-
+seeking when presented with a loss frame of reference.
+24
+--- PAGE 29 ---
+Answer 22 of 100
+Answer
+Solution
+Incorrect because emotional biases [not cognitive errors], on the other hand, are
+harder to correct because they stem from impulses and intuitions.
+Incorrect because both forms of bias [cognitive and emotional], regardless of
+their source, may cause decisions to deviate from what is assumed by traditional
+finance theory.
+C.
+Correct because cognitive errors can often be Correct ed or eliminated through
+better information, education, and advice.
+Answer 23 of 100
+Answer
+Solution
+A.
+Incorrect because ETFs can be transacted (and are priced) intraday.
+Correct because dividends on ETFs are paid out to the shareholders whereas
+mutual funds usually reinvest the dividends.
+C.
+Incorrect because exchange-traded funds (ETFs) are generally structured as open-
+end funds.
+Answer 24 of 100
+Answer
+Solution
+A.
+Incorrect because the last term has not been doubled, leading to:
+ozp = (0.5) (0.05) + (0.5)=(0.06) + (0.5)(0.5)(0.75)(0.05)s (0.06)os= 0.0125 + 0.015
++ 0.0102698 = 0.03777 ≥ 0.038.
+Correct because for a two asset portfolio, the expression for portfolio
+variance simplifies to the following using correlation:
+02p = W2012+₩02+2w:W0120102, where w, is the weight of asset i in the portfolio,
+oir is the variance of asset i, and pij is the correlation between the returns of
+op = (0.5) (0.05) + (0.5) (0.06) + 2(0.5)(0.5)(0.75)(0.05)s(0.06)os= 0.0125 +
+0.015 + 0.0205396 = 0.04804 ~ 0.048.
+Incorrect because it is the weighted average of the asset variances: (0.5)(0.05) +
+(0.5)(0.06) = 0.025 + 0.03 = 0.055. However, a weighted average calculation is only
+appropriate for the portfolio standard deviation (not variance) when the correlation
+among assets is 1.
+Answer 25 of 100
+Answer
+Solution
+A.
+Incorrect because in statistical factor models, the statistical factors, however, may or
+may not have an economic or fundamental connection to returns. Furthermore, in
+statistical factor models data mining may generate many spurious factors that are devoid of
+any economic meaning.
+Correct because in a statistical factor model, historical and cross-sectional
+return data are analyzed to identify factors that explain variance or covariance in
+observed returns.
+Incorrect because in statistical factor models, the statistical factors, however, may or
+may not have an economic or fundamental connection to returns. Furthermore, in
+statistical factor models data mining may generate many spurious factors that are devoid of
+any economic meaning.
+25
+--- PAGE 30 ---
+Answer 26 of 100
+Answer
+Solution
+Incorrect because systematic risk is risk related to the economic system (e.g., risk
+related to business cycle) that cannot be eliminated by holding a diversified portfolio. Thus,
+dividing wealth between asset classes cannot eliminate the systematic risk.
+B. Incorrect because investors with below-average risk tolerance should have
+below-average weights in alternative investments. Typically, the strategic asset
+allocation for risk-averse investors will have a large weight in government bonds
+and cash, whereas those with more willingness and ability to take risk will have
+more of their assets in risky asset classes, such as equities and many types of
+alternative investments.
+C.
+Correct because in general, adding assets classes with low correlation improves the
+risk-return trade-off (more return for similar risk).
+Answer 27 of 100
+Answer
+Solution
+Incorrect because the market return is used instead of the market risk premium.
+Therefore, Jensen's alpha = R, - [R, + (ßp × R.)] = 7% - (1% + 1.2 × 5%) = 0.0%.
+B. Correct because Jensen's alpha is defined as the portfolio return less (the
+risk-free rate plus the portfolio beta times (the market return minus the risk-free
+rate)). Therefore, Jensen's alpha = R, - [R, + ßp(R. - R)] = 7% - (1% + 1.2 × (5% -
+1%)) = 7.0% - 5.8% = 1.2%.
+Incorrect because this omits the initial risk-free rate in the equation. Therefore,
+Jensen's alpha = R, - Bp[R. - R] = 7% - (1.2 × (5% - 1%)) = 7.0% - 4.8% = 2.2%.
+Answer 28 of 100
+Answer
+Solution
+A. Incorrect because hindsight bias is a cognitive error and cognitive errors can often
+be corrected or eliminated through better information, education, and advice. Emotional
+biases, on the other hand, are harder to correct because they stem from impulses and
+intuitions. Thus, it is often possible only to recognize an emotional bias and adapt to
+it. Hindsight bias refers to believing past events as having been predictable and
+reasonable to expect. This behavior results from the obvious fact that outcomes that did
+occur are more readily evident than outcomes that did not.
+B. Correct because loss-aversion bias is an emotional bias, as opposed to a
+cognitive error, and cognitive errors can often be Correct ed or eliminated
+through better information, education, and advice. Emotional biases, on the other
+hand, are harder to Correct because they stem from impulses and intuitions.
+Thus, it is often possible only to recognize an emotional bias and adapt to it. Loss-
+aversion bias refers to the tendency to strongly prefer avoiding losses to
+achieving gains.
+Incorrect because representativeness bias is a cognitive error and cognitive errors
+can often be corrected or eliminated through better information, education, and advice.
+Emotional biases, on the other hand, are harder to correct because they stem from
+impulses and intuitions. Thus, it is often possible only to recognize an emotional bias and
+adapt to it. Representativeness bias refers to the tendency to classify new information
+based on past experiences and classifications.
+26
+--- PAGE 31 ---
+Answer 29 of 100
+Answer
+Solution
+A.
+Incorrect because fundamental factor models analyze and use relationships
+between security returns and the company's underlying fundamentals, for example,
+earnings, earnings growth, cash flow generation, investment in research, advertising, and
+number of patents.
+Correct because Mark Carhart (1997) extended the Fama and French model
+by adding another factor: momentum, defined as relative past stock returns. The
+best example of a practical model is the four-factor model proposed by Fama and
+French (1992) and Carhart (1997).
+Incorrect because Fama and French (1992) proposed that three factors seem to
+explain asset returns better than just systematic risk. Those three factors are relative size,
+relative book-to-market value, and beta of the asset. Mark Carhart (1997) extended the
+Fama and French model by adding another factor: momentum, defined as relative past
+Answer 30 of 100
+Answer
+Solution
+Incorrect because Mr provides a measure of portfolio return that is adjusted for the
+total risk of the portfolio relative to that of some benchmark.
+Incorrect because the Sharpe ratio measure is based on total risk. Total risk
+is relevant for an investor when he or she holds a portfolio that is not fully
+diversified, which is not a desirable portfolio. In such cases, the Sharpe ratio and
+Mr are appropriate performance measures.
+Correct because Jensen's alpha is based on systematic risk. The difference between
+the actual portfolio return and the calculated risk-adjusted return is a measure of the
+portfolio's performance relative to the market portfolio and is called Jensen's alpha.
+Answer 31 of 100
+Answer
+Solution
+Correct because in evaluating investments using only the mean (expected return)
+and variance (risk), we are implicitly making two important assumptions: 1) that the
+returns are normally distributed and can be fully characterized by their means and
+variances and 2) that markets are not only informationally efficient but that they are also
+operationally efficient. To the extent that these assumptions are violated, we need to
+consider additional investment characteristics. One of them is kurtosis. Kurtosis refers to
+fat tails or higher than normal probabilities for extreme returns and has the effect of
+increasing an asset's risk that is not captured in a mean-variance framework. This applies
+to asset returns as several market participants note that the probability and the magnitude
+of extreme events is underappreciated and was a primary contributing factor to the
+financial crisis of 2008.
+Incorrect because using only mean and variance would be appropriate to
+evaluate investments if returns were distributed normally. Returns, however, are
+not normally distributed...because the probability of extreme events is
+significantly greater than what a normal distribution would suggest. The latter
+deviation is referred to as kurtosis.
+Incorrect because skewness refers to asymmetry of the return distribution, that is,
+returns are not symmetric around the mean. Skewness does not refer specifically to the
+probability of extreme events (and does not measure it) even though a negatively skewed
+distribution would have a longer left tail relative to the normal distribution.
+27
+--- PAGE 32 ---
+Answer 32 of 100
+Answer
+Solution
+Incorrect because reflecting low barriers to entry, large wealth management firms
+have introduced robo-adviser solutions to service certain customer segments and appeal to
+a new generation of investors.
+Correct because rapid growth in robo-advisory assets is based on several
+industry trends including growing demand from 'mass affluent' and younger
+investors. Traditional investment advice has often underserved younger and
+'mass affluent' investors with lower relative levels of investable assets.
+Incorrect because robo-advisers often rely on lower fee underlying portfolio
+investment options, such as index funds or ETFs, when constructing portfolios for clients.
+Answer 33 of 100
+Answer
+Solution
+Incorrect because representativeness bias pertains to sample-size neglect, where a
+small sample is believed to represent a population, or base-rate neglect, where specific
+information is seen to supercede an established trend. Momentum is attributable to the
+fear of missing out or recent trends in the market, not a specific piece of
+information. Momentum can be partly explained by availability, hindsight, and lossaversion
+biases.
+B. Correct because representativeness bias attributes one positive trait as
+being representative of an overall positive investment. The halo effect extends a
+favorable evaluation of some characteristics to other characteristics. A company
+with a good growth record and good previous share price performance might be
+seen as a good investment, with higher expected returns than its risk
+characteristics merit. This view is a form of representativeness that can lead
+investors to extrapolate recent past performance into expected returns.
+Incorrect because bubbles and crashes are most closely identified with
+overconfidence, not representativeness bias. In bubbles, investors often exhibit symptoms
+of overconfidence; overtrading, underestimation of risks, failure to diversify, and rejection
+of contradictory information. The overconfidence and excessive trading that contribute to a
+bubble are linked to confirmation bias and self-attribution bias.
+Answer 34 of 100
+Answer
+Solution
+Correct because liquidity is a paramount concern for banks that stand ready to
+meet depositor requests for withdrawals.
+B. Incorrect because most foundations and endowments are established with
+the intent of having perpetual lives. The large allocation to alternative
+investments primarily reflects the typically long time horizon of endowments and
+C.
+Incorrect because an insurance company's general account is typically invested
+conservatively in a diverse allocation of fixed-income securities, while an insurer's surplus
+account typically targets a higher return than the general account and thus often invests in
+less-conservative asset classes.
+28
+--- PAGE 33 ---
+Answer 35 of 100
+Answer
+Solution
+Incorrect because it describes risk tolerance, not risk budgeting. Risk tolerance
+identifies the extent to which the organization is willing to experience losses or
+opportunity costs and to fail in meeting its objectives. Whereas risk tolerance focuses on
+the appetite for risk and what is and is not acceptable, risk budgeting has a more specific
+focus on how that risk is taken.
+Correct because risk budgeting quantifies and allocates the tolerable risk by
+specific metrics. Four well-known single-dimension measures that are often used
+are standard deviation, beta, value at risk (VaR), and scenario loss.
+Incorrect because it describes self-insurance, an example of risk acceptance, not risk
+budgeting. Self-insurance is the notion of bearing a risk that is considered undesirable but
+too costly to eliminate by external means. It may involve the establishment of a reserve to
+cover losses.
+Answer 36 of 100
+Answer
+Solution
+A.
+Incorrect because, although the portfolio approach helps avoid disasters by way of
+diversification, it does not necessarily provide downside protection (prevent losses) during
+market downturns. A major reason that portfolios can effectively reduce risk is that
+combining securities whose returns do not move together provides
+diversification. However, an important issue is that the co-movement or correlation pattern
+of the securities' returns in the portfolio can change in a manner unfavorable to theinvestor.
+Despite diversification, a portfolio is unlikely to preserve its value during market downturns.
+B.
+Incorrect because an asset's risk should be measured in relation to the
+remaining systematic or non-diversifiable risk, which should be the only risk that
+affects the asset's price. Systematic risk is risk that cannot be avoided and is
+inherent in the overall market. It is non-diversifiable because it includes risk
+factors that are innate within the market and affect the market as a whole.
+Therefore, portfolio diversification does not reduce the systematic risk of
+individual assets in a portfolio.
+C.
+Correct because portfolio diversification helps investors avoid disastrous
+investment outcomes. A main tenet of the portfolio approach to investing is diversification.
+A disastrous outcome can result from 'putting all your eggs into one basket' or investing
+everything into one stock whose value could then go to zero. A diversified portfolio holding
+many securities is likely to avoid this outcome. Although diversification may not prevent
+losses during market downturns, it does help avoid disastrous investment outcomes during
+normal market conditions.
+Answer 37 of 100
+Answer
+Solution
+Incorrect because the willingness to take risk, or risk attitude, is a more subjective
+factor based on the client's psychology and perhaps also his or her current circumstances.
+Correct because the ability to bear risk is measured mainly in terms of
+objective factors, such as time horizon, expected income, and the level of wealth
+Incorrect because the willingness to take risk, or risk attitude, is a more subjective
+factor based on the client's psychology and perhaps also his or her current circumstances.
+29
+--- PAGE 34 ---
+Answer 38 of 100
+Answer
+Solution
+Incorrect because the Investment Guidelines sectlon provides information about how
+policy should be executed (e.g., on the permissible use of leverage and derivatives) and on
+specific types of assets excluded from investment, if any.
+Correct because the Evaluation and Review section provides guidance on
+obtaining feedback on investment results.
+Incorrect because the Statement of Duties and Responsibilities details the duties and
+responsibilities of the client, the custodian of the client's assets, and the investment
+managers.
+Answer 39 of 100
+Answer
+Solution
+Incorrect because the security market line (SML) is a graphical representation of
+the capital asset pricing model with beta, reflecting systematic risk (not total risk), on the x-
+axis and expected return on the y-axis. The security market line applies to any security,
+efficient or not. Total risk and systematic risk are equal only for efficient portfolios because
+those portfolios have no diversifiable risk remaining.
+B. Correct because the security market line (SML) is a graphical
+representation of the capital asset pricing model with beta, reflecting systematic
+risk, on the x-axis and expected return on the y-axis.
+Incorrect because the security market line (SML) is a graphical representation of
+the capital asset pricing model with beta, reflecting systematic risk (not unsystematic risk),
+on the x-axis and expected return on the y-axis.
+Answer 40 of 100
+Answer
+Solution
+Incorrect because the company has a beta equal to one, which is the same as the
+beta of the market portfolio.
+Correct because the amount of systematic risk for a company is measured by
+the stock's beta. ß = pum × O, / On = 0.60 × 0.25 / 0.15 = 0.15 / 0.15 = 1. Since the
+company's beta equals the market portfolio's beta (the market portfolio's beta
+with itself equals 1), the company has the same level of systematic risk as the
+market portfolio.
+Incorrect because the company has a beta equal to one, which is the same as the
+beta of the market portfolio.
+Answer 41 of 100
+Answer
+Solution
+A.
+B.
+Incorrect because a risk-seeking investor would maximize both risk and return.
+Incorrect because a risk-neutral investor would maximize return irrespective
+Correct because risk-averse investors make investment decisions based on the
+risk-return trade-off, maximizing return for the same risk, and minimizing risk for the
+30
+--- PAGE 35 ---
+Answer 42 of 100
+Answer
+Solution
+A.
+funds.
+Correct because sovereign wealth funds (SWFs) are government-owned investment
+B. Incorrect because sovereign wealth funds (SWFs) are government-owned
+investment funds. Closed-end funds are mutual funds in which no new investment
+money is accepted into the fund. New investors invest by buying existing shares,
+and investors in the fund liquidate by selling their shares to other investors. A
+mutual fund is a comingled investment pool in which investors in the fund each
+have a pro-rata claim on the income and value of the fund. SWEs do not pool
+investment money from individual investors and institutions, and they are not
+Incorrect because sovereign wealth funds (SWFs) are government-owned
+investment funds or entities that invest in financial or real assets. In order to meet their
+long-term return objectives, SWFs invest in a wide range of real and financial assets or in
+alternative investments. The name "sovereign" wealth funds refers to the funds' ownership
+rather than their permitted investments.
+Answer 43 of 100
+Answer
+Solution
+Incorrect because the capital market line is a special case of the capital allocation
+line, where the risky portfolio is the market portfolio. The capital market line is shown in
+Exhibit 3, where the standard deviation (o,), or total risk, is on the x-axis and expected
+portfolio return, E(R,), is on the y-axis.
+B. Incorrect because the security market line represents a graph of the capital
+asset pricing model. The security market line (SML) is a graphical
+representation of the capital asset pricing model with beta, reflecting systematic
+risk, on the x-axis and expected return on the y-axis. Using the same concept as the
+capital market line, the SML intersects the y-axis at the risk-free rate of return, and
+the slope of this line is the market risk premium, R. - Ry.
+Correct because similar to the SML (security market line), we can draw a security
+characteristic line (SCL) for a security. The SCL is a plot of the excess return of the
+security on the excess return of the market. The security characteristic line can also be
+estimated by regressing the excess security return, Ri - R, on the excess market
+return, Rm - Ry.
+Answer 44 of 100
+Answer
+Solution
+A. Correct because systematic or non-diversifiable risk is priced and investors are
+compensated for holding assets or portfolios based only on that investment's systematic
+risk. Investors do not receive any return for accepting nonsystematic or diversifiable
+risk. Pricing or valuing an asset is equivalent to estimating its expected rate of return.
+Incorrect because systematic or non-diversifiable risk is priced and investors
+are compensated for holding assets or portfolios based only on that investment's
+systematic risk. Investors do not receive any return for accepting nonsystematic
+or diversifiable risk.
+Incorrect because systematic or non-diversifiable risk is priced and investors are
+compensated for holding assets or portfolios based only on that investment's systematic
+risk. Investors do not receive any return for accepting nonsystematic or diversifiable risk.
+Nonsystematic risk is the risk that pertains to a single company or industry and is also
+known as company-specific, industry-specific, diversifiable, or idiosyncratic risk.
+31
+--- PAGE 36 ---
+Answer 45 of 100
+Answer
+Solution
+Incorrect because although the IPS is sometimes complemented by a document
+outlining policy on sustainable investing policies on sustainable investing may also be
+integrated within the IPS itself. In the remainder of this reading, the integration of
+sustainable investing within the IPS will be our working assumption.
+B. Correct because the constraints may be internal (i.e., set by the client), or
+external (i.e., set by law or regulation).
+Incorrect because as part of their financial planning, clients may specify specific
+spending goals, each of which could have different risk tolerance and return objectives.
+Answer 46 of 100
+Answer
+Solution
+A.
+Incorrect because a client's overall risk tolerance is a function of the client's ability
+to bear (accept) risk and his or her 'risk attitude', which might be considered as the client's
+willingness to take risk," not the other way around.
+B.
+Incorrect because a willingness (not ability) to take risk may be gauged by
+discussing risk with the client or by asking the client to complete a psychometric
+Answernaire.
+Correct because the ability to bear risk is measured mainly in terms of objective
+factors, such as time horizon, expected income, and the level of wealth relative to liabilities.
+For example, an investor with a 20-year time horizon can be considered to have a greater
+ability to bear risk, other things being equal, than an investor with a 2-year horizon. This
+difference is because over 20 years there is more scope for losses to be recovered or other
+adjustments to circumstances to be made than there is over two years.
+Answer 47 of 100
+Answer
+Solution
+A.
+Correct because the capital market line (CML) does not apply to all securities or
+assets but only to portfolios on the efficient frontier. The efficient frontier gives optimal
+combinations of expected return and total risk. Total risk and systematic risk are equal
+only for efficient portfolios because those portfolios have no diversifiable risk remaining.
+Thus, the CML holds only for well-diversified portfolios.
+Incorrect because the nonsystematic risk of the market portfolio is zero, but
+not its systematic risk. Because nonsystematic risk is zero for well-diversified
+portfolios, such as the market portfolio, the total risk of a market portfolio and
+other similar portfolios is only systematic risk, which is Bion. Therefore, portfolios
+on the CML have zero nonsystematic (not systematic) risk.
+C.
+Incorrect because the total risk of a market portfolio and other similar portfolios is
+only systematic risk, which is ß,0m. Therefore, portfolios on the CML have nonsystematic
+risk equal to zero, not beta.
+Answer 48 of 100
+Answer
+Solution
+Incorrect because the curve that lies above and to the right of the global minimum-
+variance portfolio is referred to as the Markowitz efficient frontier because it contains all
+portfolios of risky assets that rational, risk-averse investors will choose. The efficient
+frontier is the upper part of the minimum-variance frontier, it does not lie above and to the
+B. Incorrect because the entire collection of minimum-variance portfolios for all
+possible returns is referred to as the minimum-variance frontier, not the efficient
+frontier (which is only the upper arm of the minimum-variance frontier).
+32
+--- PAGE 37 ---
+Compared to the investment opportunity set, the minimum-variance frontier
+defines the smaller set of portfolios in which investors would want to invest. Note
+that no risk-averse investor will choose to invest in a portfolio to the right of the
+minimum-variance frontier because a portfolio on the minimum-variance frontier
+can give the same return but at a lower risk.
+Correct because the Markowitz efficient frontier contains all portfolios of risky
+assets that rational, risk-averse investors will choose.
+Answer 49 of 100
+Answer
+Solution
+Incorrect because the client's utility function affects their willingness, not ability, to
+take risk. Utility is a measure of relative satisfaction from consumption of various goods
+and services or in the case of investments, the satisfaction that an investor derives from
+different portfolios.
+B. Incorrect because the client's degree of risk aversion affects their willingness,
+not ability, to take risk. Risk attitude, or willingness to take risk, is a more
+subjective factor based on the client's psychology.
+Correct because the ability to bear risk is measured mainly in terms of objective
+factors, such as time horizon, expected income, and the level of wealth relative to liabilities.
+Answer 50 of 100
+Answer
+Solution
+Correct because the CAPM equation is E(R.) = R, + B[E(R.) - R;]. Therefore, the beta
+of the security has to be less than 1 in order for the security's return to be the same as the
+market risk premium, given that the risk-free rate is positive.
+B. Incorrect because the CAPM equation is E(R) = R, + B[E(R.) - Rj. Therefore, if
+beta is equal to 1, the security's return will be higher than the market risk
+premium.
+C.
+Incorrect because the CAPM equation is E(R.) = R, + ß[E(R.) - RJ. Therefore, if beta is
+greater than 1, the security's return will be higher than the market risk premium.
+Answer 51 of 100
+Answer
+Solution
+Incorrect because risk attitude, or willingness to take risk, is a more subjective
+circumstances. Risk attitude is an investor's willingness to take risk, not the investor's
+ability to take risk.
+B. Incorrect because risk attitude, or willingness to take risk, is a more
+subjective factor based on the client's psychology and perhaps also his or her
+current circumstances. Although the list of factors that are related to an
+individual's risk attitude remains open to debate, it is believed that some
+psychological factors, such as personality type, self-esteem, and inclination to
+independent thinking, are correlated with risk attitude. Self-confidence is
+therefore associated with an investor's willingness to take risk, not the investor's
+ability to take risk.
+Correct because the ability to bear risk is measured mainly in terms of objective
+factors, such as time horizon, For example, an investor with a 20-year time horizon can be
+considered to have a greater ability to bear risk, other things being equal, than an investor
+with a 2-year horizon.
+33
+--- PAGE 38 ---
+Answer 52 of 100
+Answer
+Solution
+Incorrect because the security beta is wrongly calculated due to the reversal of the
+standard deviations of the security and the market portfolio. Therefore, the beta is
+calculated as ß = (0.8 × 20%)/35% = 0.457. Next, using the CAPM equation, E(R.) = R, +
+B[E(Rm- R)], the expected return of the security is calculated as E(R.) = 2% + 0.457 × (10%
+- 2%) = 5.66% = 5.7%.
+B. Correct because the expected return of the security can be calculated using
+the CAPM equation: E(R) = R, + B[E(R.) - R]. The beta of the security can be
+calculated using the equation ß = (pi,m × ơi)/om. Therefore, B = (0.8 × 35%)/20%
+= 1.4. Beta is the product of the asset's correlation with the market with a ratio of
+standard deviations of return (i.e., the ratio of the asset's standard deviation to the
+market's). Therefore, using the CAPM equation: E(R.) = 2% + 1.4 × (10% - 2%) =
+Incorrect because the risk-free rate is not included in the calculation of the market
+risk premium. Beta is calculated as ß = (0.8 × 35%)/20% = 1.4. Therefore, using the CAPM
+equation: E(R) = 2% + 1.4 × (10%) = 16.0%.
+Answer 53 of 100
+Answer
+Solution
+A.
+Cov,
+Correct because the correlation between the returns of the two securities is
+COvu
+0,03;
+5,0, =
+• Since the two securities have equal risk,
+0 = 0|
+03 = 7.3
+, o. = 2.7%.
+B.
+Incorrect because it is a miscalculation and mistakes 0,0, as 2 × oi;
+5.5
+- = 7.3
+0.75
+; 2 × 01 = 7.33%; ơı = 3.67% = 3.7%.
+C.
+Incorrect because it is an intermediate step in the correct calculation;
+5.5
+0,0;
+=
+= = 7.3
+0.75
+%.
+Answer 54 of 100
+Answer
+Solution
+Correct because the expected return of an asset is E(R) = R, + B.[E(R.) - RJ.
+where R, Rm, and R, denote the return on the asset, the market, and the risk-free asset,
+respectively, ß, is the asset's beta, and [E(R.) - R,] is the market risk premium. Thus, B, =
+[E(R) - R] / [E(R=) - R] = [5% - 1%] / 5% = 4%/5% = 0.8.
+Incorrect because it does not subtract the risk-free rate in the numerator and
+calculates ß, = E(R) / [E(R.) - R] = 5%/5% = 1.0. It is also the answer if the market
+risk premium is confused with the market return, thus ß, = [E> (R) - R] / [market
+risk premium - R] = [5% - 1%] / [5% - 1%] = 4%/4% = 1.0.
+Incorrect because it is the inverse of beta, 1/Bv = [E(R) - R] / [E(R.) - Rj = market
+risk premium / [E(R) - RJ = 5% / [5% - 1%] = 5%/4% = 1.25. It is also the answer if two
+mistakes are made: The risk-free rate is not subtracted from the expected return in the
+numerator and the market risk premium is confused with the market return. Thus,
+B, = E(R) / [market risk premium - R, = 5% / [5% - 1%] = 5%/4% = 1.25.
+34
+--- PAGE 39 ---
+Answer 55 of 100
+Answer
+Solution
+A.
+Correct because the expression 'risk-return trade-off refers to the positive
+relationship between expected risk and return. In other words, a higher return is not
+possible to attain in efficient markets and over long periods of time without accepting
+higher risk. Expected returns should be greater for assets with greater risk. Over long
+periods of time, we observe that higher risk does result in higher mean returns. Thus, it is
+reasonable to claim that, over the long term, market prices reward higher risk with higher
+returns, which is a characteristic of a risk-averse investor.
+B. Incorrect because long-term historical data on securities suggest that
+investors are risk averse, not risk neutral.
+Incorrect because because long-term historical data on securities suggest that
+investors are risk averse, not risk seeking.
+Answer 56 of 100
+Answer
+Solution
+Incorrect because the Procedures section of an Investment Policy Statement (IPS)
+explains the steps to take to keep the IPS current and the procedures to follow to respond
+to various contingencies. Information regarding the permissible use of derivatives is
+included under Investment Guidelines.
+B.
+Correct because the Investment Guidelines section of an Investment Policy
+Statement (IPS) provides information about how policy should be executed (e.g.,
+on the permissible use of leverage and derivatives) and on specific types of assets
+excluded from investment, if any.
+Incorrect because the Statement of Duties and Responsibilities section of an
+Investment Policy Statement (IPS) details the duties and responsibilities of the client, the
+custodian of the client's assets, and the investment managers. Information regarding the
+permissible use of derivatives is included under Investment Guidelines.
+Answer 57 of 100
+Answer
+Solution
+Correct because the feedback step assists the portfolio manager in rebalancing the
+portfolio due to a change in, for example, market conditions or the circumstances of the
+client.
+B. Incorrect because it is part of the execution step, not the feedback step. The
+portfolio execution step consists of first deciding on a target asset allocation,
+which determines the weighting of asset classes to be included in the portfolio.
+Incorrect because it is part of the planning step, not the feedback step. The first step
+(the planning step) in the investment process is to understand the client's needs
+(objectives and constraints) and develop an investment policy statement (IPS).
+Answer 58 of 100
+Answer
+Solution
+Correct because the focus on the SAA [strategic asset allocation] is the result of a
+number of important investment principles. One such principle is that the returns to
+groups of similar assets (e.g., long-term debt claims) predictably reflect exposures to
+certain sets of systematic factors (e.g., for the debt claims, unexpected changes in the
+inflation rate).
+Incorrect because the focus on the SAA [strategic asset allocation] is the
+result of a number of important investment principles. One principle is that a
+35
+--- PAGE 40 ---
+portfolio's systematic risk accounts for most of its change in value over the long
+term.
+Incorrect because the decision to deliberately deviate from the policy exposures to
+systematic risk factors (i.e., the policy weights of asset classes) with the intent to add value
+based on forecasts of the near-term returns of those asset classes is called tactical asset
+allocation. It is not one of the investment principles which strategic asset allocation is
+Answer 59 of 100
+Answer
+Solution
+Incorrect because the countrywide constraint for pension funds that limits the
+proportion of high-risk assets in the portfolio is a regulatory constraint. The fact that the
+constraint is formulated as a limit to invest in high-risk assets does not indicate it is a
+liquidity constraint. Liquidity constraints state what the likely requirements are to
+withdraw funds from the portfolio.
+Correct because the IPS should state any legal and regulatory restrictions
+that constrain how the portfolio is invested. In some countries, such institutional
+investors as pension funds are subject to restrictions on the composition of the
+portfolio. For example, there may be a limit on the proportion of equities or other
+risky assets in the portfolio, or on the proportion of the portfolio that may be
+Incorrect because the countrywide constraint for pension funds that limits the
+proportion of high-risk assets in the portfolio is a regulatory constraint. The constraint
+does not change the broad investment time horizon of the pension fund and is therefore
+not a time horizon constraint. Time horizon constraints state the time horizon over which
+the investor is investing.
+Answer 60 of 100
+Answer
+Solution
+A.
+Incorrect because the entire collection of these minimum-variance portfolios is
+referred to as the minimum-variance frontier. This describes the minimum variance
+portfolio, but not the global minimum-variance portfolio.
+B. Correct because the left-most point on the minimum-variance frontier is the
+portfolio with the minimum variance among all portfolios of risky assets, and is
+referred to as the global minimum-variance portfolio.
+C.
+Incorrect because the upper right-most point of the minimum-variance frontier is
+the opposite position of the global minimum-variance portfolio, it is actually the maximum
+variance on the curve of risky portfolios.
+Answer 61 of 100
+Answer
+Solution
+A.
+Incorrect because this is not one of the two principles which resulted in the focus on
+a strategic asset allocation in portfolio construction. Furthermore, in general, adding assets
+classes with low (not high) correlation improves the risk-return trade-off (more return for
+similar risk).
+Incorrect because a portfolio's systematic (not nonsystematic) risk accounts
+for most of its change in value over the long term.
+Correct because the focus on the SAA (strategic asset allocation) is the result of a
+number of important investment principles. A second principle is that the returns to
+groups of similar assets (e.g., long-term debt claims) predictably reflect exposures to
+certain sets of systematic factors (e.g., for the debt claims, unexpected changes in the
+interest rate).
+36
+--- PAGE 41 ---
+Answer 62 of 100
+Answer
+Solution
+Correct because the IPS should be reviewed on a regular basis to ensure that it
+remains consistent with the client's circumstances and requirements. The IPS should also
+be reviewed if the manager becomes aware of a material change in the client's
+circumstances, or on the initiative of the client when his or her objectives, time horizon, or
+liquidity needs change. The major components of an IPS include the following
+section: Procedures. This section explains the steps to take to keep the IPS current and the
+procedures to follow to respond to various contingencies.
+B. Incorrect because the Investment Guidelines section of the investment policy
+statement (IPS) provides information about how policy should be executed (e.g.,
+on the permissible use of leverage and derivatives) and on specific types of assets
+excluded from investment, if any. Information about how and when the IPS should
+be reviewed can be found in the Procedures section.
+Incorrect because the Statement of Duties and Responsibilities section of the
+investment policy statement (IPS) details the duties and responsibilities of the client, the
+custodian of the client's assets, and the investment managers. While this section may
+outline who is responsible for reviewing the IPS, information about how and when the IPS
+should be reviewed is more likely to be found in the Procedures section.
+Answer 63 of 100
+Answer
+Solution
+A.
+Correct because the key to a defined contribution (DC) plan is that the employee
+accepts the investment and inflation risk and is responsible for ensuring that there are
+enough assets in the plan to meet their needs upon retirement.
+Incorrect because this applies for defined benefit (DB) plans, as generally,
+employers are responsible for the contributions made to a DB plan and bear the
+risk associated with adequately funding the benefits offered to employees.
+Incorrect because defined contribution (DC) plans typically have lower costs/risk to
+the company.
+Answer 64 of 100
+Answer
+Solution
+A.
+Incorrect because the intercept, ai, and slope coefficient, Bi, of the market model can
+be estimated by using historical security and market returns. These parameter estimates
+are then used to predict company-specific returns that a security may earn in a future
+period.
+B. Incorrect because the market model is a return generating model which can
+be used to predict company-specific returns based on market returns.
+Macroeconomic factor models (not the market model) use economic factors that
+are correlated with security returns. These factors may include economic growth.
+Correct because the intercept, ai, and slope coefficient, ßi, of the market model can
+be estimated by using historical security and market returns. These parameter estimates
+are then used to predict company-specific returns that a security may earn in a future
+Answer 65 of 100
+Answer
+Solution
+A.
+Incorrect because it is an ETF that is priced intraday, not a mutual fund. The value of
+a mutual fund is referred to as the 'net asset value'. It is computed daily based on the
+closing price of the securities in the portfolio. Because they are traded on exchanges, ETFs
+37
+--- PAGE 42 ---
+can be transacted (and are priced) intraday. In contrast, mutual funds typically can be
+purchased or sold only once a day.
+Incorrect because closed-end, not open-end, mutual funds have a fixed
+number of shares outstanding. An alternative to setting the fund up as an open-
+end fund would be to create a closed-end fund in which no new investment
+money is accepted into the fund. New investors invest by buying existing shares,
+and investors in the fund liquidate by selling their shares to other investors.
+Hence, the number of outstanding shares does not change. One consequence of
+this fixed share base is that, unlike open-end funds in which new shares are
+created and sold at the current net asset value per share, closed-end funds can sell
+for a premium or discount to net asset value depending on the demand for the
+Correct because the minimum required investment in ETFs is usually smaller than
+that of mutual funds.
+Answer 66 of 100
+Answer
+Solution
+Incorrect because it uses an equally weighted portfolio of securities instead of
+deriving the securities' weights from the portfolio's expected return. Given that the two
+securities' returns are uncorrelated, it follows that the correlation between the two
+securities' returns is 0. Thus, portfolio standard deviation is calculated as:
+0,2 = 0.52 × 0.242 + 0.52 × 0.122
+0. = 0.0144 + 0.0036
+0z = 0.018
+0, = VO.018 = 0.1342 = 13.4%.
+B. Correct because the portfolio's weights are calculated by setting the
+portfolio return equal to 12.6%. The portfolio return of a two-security portfolio is:
+Rp= WIR. + W2Rz
+R.= WIR: + (1 - WI)Rz
+12.6% = W, × 17% + (1 - Wi) × 6%
+W1 = 0.6 and W2 = 1 - 0.6 = 0.4
+The variance of a two-security portfolio is:
+0=(W20? + W20?+ 2ww¿Cov(Ri, R.))>
+Since the two securities' returns are uncorrelated, it follows that Cov(Ri, R.) = 0,
+O,2 = (0.6z × 0.242 + 0.42 x 0.122)
+0,2 = (0.0207 + 0.0023)
+0, = VO.0230 = 0.1518 = 15.2%.
+Incorrect because it assumes that, since the securities' returns are uncorrelated, the
+portfolio standard deviation is the weighted mean of the individual securities' standard
+The portfolio's weights are calculated by setting the portfolio return equal to
+12.6%. The portfolio return of a two-security portfolio is:
+R. = WIRi+ (1 - Wi)Rz
+12.6% = Wxx 17% + (1 - w,) × 6%
+W:= 0.6 and W2 = 1 - 0.6 = 0.4
+Then, o,is incorrectly calculated as:
+O, = 0.6 × 0.24 + 0.4 × 0.12
+0, = 0.192 = 19.2%. This would be the correct portfolio standard deviation if the
+correlation was equal to 1.
+38
+--- PAGE 43 ---
+Answer 67 of 100
+Answer
+Solution
+Incorrect because the portfolio risk is less than the weighted average of risks when
+the correlation of asset returns is less than one. For an equally weighted portfolio, the
+standard deviation can only be equal to zero when the two assets are perfectly negatively
+correlated (p = -1) and the two assets have the same standard deviation. For an extreme
+case in which pu = -1 (that is, the two asset returns move in opposite directions), the
+portfolio can be made risk free.
+B. Incorrect because the portfolio's standard deviation is simply a weighted
+average of the standard deviations of the two assets when the correlation of asset
+returns is equal to one.
+Correct because the portfolio risk is less than the weighted average of risks when
+the correlation of asset returns is less than one.
+Answer 68 of 100
+Answer
+Solution
+Correct because the risk-free asset could be combined with a risky portfolio to
+create a capital allocation line (CAL). A specific CAL that uses the market portfolio as the
+optimal risky portfolio is known as the capital market line. When assuming homogeneous
+expectations, only one optimal portfolio exists. The capital market line is shown in Exhibit
+3, where the standard deviation (op), or total risk, is on the x-axis and expected portfolio
+return, E(R,), is on the y-axis.
+B. Incorrect because the security market line (SML) is a graphical
+representation of the capital asset pricing model with beta, reflecting systematic
+risk, on the x-axis and expected return on the y-axis. Using the same concept as the
+capital market line, the SML intersects the y-axis at the risk-free rate of return, and
+the slope of this line is the market risk premium, Rm - R,.
+Incorrect because a security characteristic line (SCL) for a security is a plot of the
+excess return of the security on the excess return of the market.
+Answer 69 of 100
+Answer
+Solution
+Correct because the risk-return profile of the strategic asset allocation depends on
+the expected returns and risks of the individual asset classes, as well as the correlation
+between those asset classes.
+Incorrect because the risk-return profile of the strategic asset allocation
+depends on the expected returns and risks of the individual asset classes, as well
+as the correlation between those asset classes. Deciding to deviate from policy
+weights or to select securities aiming to beat the benchmark creates additional
+uncertainty about returns. This risk is over and above the risk inherent in the
+policy portfolio. Hence, an investment policy should set risk limits and desired
+payoffs for each of these activities. Risk budgeting implies that the portfolio
+manager has to choose, for every asset class, whether to deploy security selection
+as a return generator. Although security selection could impact the returns of a
+portfolio, the risk-return profile of a portfolio's strategic asset allocation is based
+on expected returns for the asset classes and the correlation between those asset
+classes rather than the additional risk associated with the use of security
+Incorrect because the risk-return profile of the strategic asset allocation depends on
+the expected returns and risks of the individual asset classes, as well as the correlation
+between those asset classes. As the portfolio is constructed and its value changes with the
+returns of the asset classes and securities in which it is invested, the weights of the asset
+classes will gradually deviate from the policy weights in the strategic asset allocation. This
+39
+--- PAGE 44 ---
+process is referred to as drift. Periodically, or when a certain threshold deviation from the
+policy weight (the bandwidth) has been breached, the portfolio should be rebalanced back to
+the policy weights. The set of rules that guide the process of restoring the portfolio's original
+exposures to systematic risk factors is known as the rebalancing policy. Deciding to deviate
+from policy weights or to select securities aiming to beat the benchmark creates additional
+uncertainty about returns. This risk is over and above the risk inherent in the policy
+portfolio. Although the weights of asset classes will deviate over time, the risk- return profile
+of a portfolio's strategic asset allocation is not determined by the rebalancingpolicy.
+Answer 70 of 100
+Answer
+Solution
+Correct because the Sharpe ratio is defined as the portfolio's risk premium divided
+by its risk. Hence, the Sharpe ratio = (R, - Rr) / o, = (15.2% - 3.1%) / 11.7% = 12.1% /
+11.7% = 1.0342 ~ 1.03.
+B. Incorrect because it omits the risk-free rate when determining the portfolio's
+risk premium. Hence, the Sharpe ratio = Mean Annual Return/Standard Deviation
+of Return = 15.2% / 11.7% = 1.2991 ~ 1.30. |
+Incorrect because the risk-free rate is added to (not subtracted from) the portfolio's
+return to determine the risk premium. Hence, the Sharpe ratio = (R, + R.) / 0p = (15.2% +
+3.1%) / 11.7% 18.3% / 11.7% = 1.5641 = 1.56.
+Answer 71 of 100
+Answer
+Solution
+A.
+Incorrect because tax risk is a non-financial risk as the following three non-financial
+risks are related: regulatory risk, accounting risk, and tax risk.
+B. Correct because the risk management industry has come to classify three
+types of risks as primarily financial in nature and the second primary financial
+risk is credit risk.
+Incorrect because accounting risk is a non-financial risk as the following three non-
+financial risks are related: regulatory risk, accounting risk, and tax risk.
+Answer 72 of 100
+Answer
+Solution
+Incorrect because derivatives are also sensitive to changes in interest rates, which
+are reflected in a measure called rho.
+B. Incorrect because vega is a first-order measure of the change in the
+derivative price for a change in the volatility of the underlying.
+Correct because the sensitivity of the derivative price to a small change in the value
+of the underlying asset is called the delta. Large changes are captured by the concept of
+gamma. Whereas delta is a first-order risk, gamma is considered a second-order risk
+because it reflects the risk of changes in delta. Gamma is a numerical measure of how
+sensitive an option's delta is to a change in the value of the underlying.
+Answer 73 of 100
+Answer
+Solution
+A.
+Incorrect because beta is the slope of the security characteristic line (SCL), not the
+intercept.
+40
+--- PAGE 45 ---
+B. Correct because the SCL is a plot of the excess return of the security on the
+excess return of the market. Jensen's alpha is the intercept and the beta is the
+slope.
+C.
+Incorrect because the risk-free rate of return is the intercept on the y-axis of the
+security market line, whereas Jensen's alpha is the intercept on the y-axis of the security
+characteristic line.
+Answer 74 of 100
+Answer
+Solution
+A.
+Incorrect because the Evaluation and Review section provides guidance on obtaining
+feedback on investment results.
+B. Correct because the sections that are most closely linked to the client's
+distinctive needs, and probably the most important from a planning perspective,
+are those dealing with investment objectives and constraints. An IPS [investment
+policy statement] focusing on these two elements has been called an IPS in an
+'objectives and constraints' format.
+C.
+Incorrect because the Statement of Duties and Responsibilities details the duties and
+responsibilities of the client, the custodian of the client's assets, and the investment
+managers.
+Answer 75 of 100
+Answer
+Solution
+Incorrect because the security's beta is the slope of the security characteristic line
+(SCL), not the security market line. The SCL is a plot of the excess return of the security on
+the excess return of the market. The beta is the slope.
+Correct because the security market line (SML) is a graphical representation
+of the capital asset pricing model with beta, reflecting systematic risk, on the x-
+axis and expected return on the y-axis. The slope of this line is the market risk
+premium, Rm - R,
+Incorrect because it is the slope of the capital market line (CML), E(Rm) - R, /Om not
+the security market line. Since the market standard deviation is unlikely to be 1, the slope
+of the CML is most likely not the slope of the SML.
+Answer 76 of 100
+Answer
+Solution
+Incorrect because M= provides a measure of portfolio return that is adjusted for the
+total risk of the portfolio relative to that of some benchmark. While M: is related to the
+Sharpe ratio, it is calculated in a different way and is measured in different units, therefore
+it does not represent the slope of the capital allocation line.
+Correct because the Sharpe ratio, also called the reward-to-variability ratio,
+is simply the slope of the capital allocation line.
+Incorrect because the Treynor ratio corresponds to the slope of the security market
+line, not the capital allocation line. The Treynor ratio is a simple extension of the Sharpe
+ratio and resolves the Sharpe ratio's first limitation by substituting beta (systematic risk)
+411
+--- PAGE 46 ---
+Answer 77 of 100
+Answer
+Solution
+A.
+Incorrect because the Procedures section explains the steps to take to keep the IPS
+current and
+the procedures to follow to respond to various contingencies.
+that constrain the client in seeking to achieve the investment objectives. The
+constraints section covers factors that need to be taken into account when
+constructing a portfolio for the client that meets the objectives. The typical
+categories are liquidity requirements, time horizon, regulatory requirements, tax
+status, and unique needs. The constraints may be internal (i.e., set by the client),
+or external (i.e., set by law or regulation).
+Correct because the Statement of Duties and Responsibilities section details the
+duties and responsibilities of the client, the custodian of the client's assets, and the |
+investment managers. In the case of an institution, such as a pension plan or university
+endowment, the IPS may set out the governance arrangements that apply to the investment
+funds. For example, this information could cover the investment committee's approach to
+appointing and reviewing investment managers for the portfolio, and the discretion that
+those managers have.
+Answer 78 of 100
+Answer
+Solution
+Correct because total risk is relevant for an investor when he or she holds a
+portfolio that is not fully diversified, which is not a desirable portfolio. In such cases, the
+Sharpe ratio and Mr are appropriate performance measures. The Sharpe ratio uses total
+risk as a measure of risk.
+B.
+Incorrect because performance measures relative to beta risk—Treynor ratio
+and Jensen's alpha—-are relevant when the investor holds a well-diversified
+portfolio with negligible diversifiable risk.
+Incorrect because performance measures relative to beta risk—Trevnor ratio and
+Jensen's alpha-are relevant when the investor holds a well-diversified portfolio with
+negligible diversifiable risk.
+Answer 79 of 100
+Answer
+Solution
+Correct because Total variance = Systematic variance + Nonsystematic variance,
+which can be written as oi = ßirom + oer. Thus, oer = oi - ßirom. Thus, nonsystematic
+variance for Stock 1 is equal to (0.17): - (0.9) (0.1): = 0.0208. For Stock 2, this is equal to
+(0.18)2 - (1.1) (0.1)2 = 0.0203. For Stock 3, this is equal to (0.16)2 - (1.2) (0.1): = 0.0112.
+Therefore, Stock 1 has the highest nonsystematic variance and the highest idiosyncratic
+risk. Nonsystematic risk is the risk that pertains to a single company or industry and is also
+known as company-specific, industry-specific, diversifiable, or idiosyncratic risk.
+B. Incorrect because Stock 2 has the highest total risk, not the highest
+nonsystematic risk. Total risk is calculated as the square root of total variance.
+Incorrect because Stock 3 has the highest beta and thus highest systematic risk, not
+the highest nonsystematic risk. Systematic risk is calculated as Biom.
+42
+--- PAGE 47 ---
+Answer 80 of 100
+Answer
+Solution
+A.
+Incorrect because in a VaR measure, there is no ultimate maximum that one can
+state. VaR is thus a minimum extreme loss metric. Thus, the average loss cannot be
+provided by the VaR.
+B. Incorrect because a standard deviation may not exist for return distributions
+with fat tails. Thus, the use of standard deviation is not appropriate when
+estimating extreme losses.
+Correct because the statistics used to estimate VaR can be used to gauge average
+extreme losses. Conditional VaR or CVaR is a common tail loss measure, defined as the
+weighted average of all loss outcomes in the statistical distribution that exceed the VaR
+loss. Another tail risk metric in the credit risk space that is analogous to CVaR is expected
+loss given default, which answers the Answer for a debt security, If the underlying
+company or asset defaults, how much do we lose on average?
+Answer 81 of 100
+Answer
+Solution
+A.
+Incorrect because the analyst forecasts the return of the asset to be 7%, which is
+lower than the expected return of 8.5% according to the CAPM. Thus, the security plots
+below the SML and should be considered overvalued. This response would be chosen if the
+expected return of the asset was wrongly computed as 0.02 + 1.3 × (0.05 - 0.02) = 0.059 =
+5.9%, which would imply that the asset plots above the SML.
+Incorrect because the analyst forecasts the return of the asset to be 7%,
+which is lower than the expected return of 8.5% according to the CAPM. Thus, the
+security does not plot on the SML and it is not properly valued according to the
+CAPM. This response would be chosen if beta was omitted in the CAPM equation
+and the expected return of the asset was wrongly computed as 0.02 + 0.05 = 0.07
+= 7.0%, which would imply that the asset plots on the SML.
+Correct because the security market line (SML) is a graphical representation of
+the capital asset pricing model with beta, reflecting systematic risk, on the x-axis and
+expected return on the y-axis. Using the same concept as the capital market line, the SML
+intersects the y-axis at the risk-free rate of return, and the slope of this line is the market
+risk premium, Rm - Rf. Potential investors can plot a security's expected return and beta
+against the SML and use this relationship to decide whether the security is overvalued or
+undervalued in the market. All securities that reflect the consensus market view are points
+directly on the SML (i.e., properly valued). If a point representing the estimated return of an
+asset is above the SML, the asset has a low level of risk relative to the amount of expected
+return and would be a good choice for investment. In contrast, if the point representing a
+particular asset is below the SML, the stock is considered overvalued. The asset will be on
+the SML if the forecasted return equals the expected return of 0.02 + 1.3 × 0.05 = 0.085 =
+8.5%. Since the analyst forecasts the return of the asset to be 7%, which is lower than the
+expected return according to the CAPM, the security plots below the SML and should be
+considered overvalued.
+Answer 82 of 100
+Answer
+Solution
+Incorrect because typically, smart beta strategies feature somewhat higher (not
+lower) management fees and higher portfolio turnover relative to passive market-cap
+weighted strategies.
+43
+--- PAGE 48 ---
+B. Incorrect because typically, smart beta strategies feature somewhat higher
+management fees and higher (not lower) portfolio turnover relative to passive
+market-cap weighted strategies.
+C.
+Correct because typically, smart beta strategies feature somewhat higher
+management fees and higher portfolio turnover relative to passive market-cap weighted
+strategies.
+Answer 83 of 100
+Answer
+Solution
+Correct because when defining asset classes, a number of criteria apply. Intuitively,
+an asset class should contain relatively homogeneous assets while providing diversification
+relative to other asset classes. In statistical terms, risk and return expectations should be
+similar and paired correlations of assets should be relatively high within an asset class but
+should be lower versus assets in other asset classes. A between asset class correlation of
+zero would indicate better defined asset classes than higher correlations would.
+B. Incorrect because when defining asset classes, a number of criteria apply.
+Intuitively, an asset class should contain relatively homogeneous assets while
+providing diversification relative to other asset classes. In statistical terms, risk
+and return expectations should be similar and paired correlations of assets should
+be relatively high within an asset class but should be lower versus assets in other
+asset classes. A between asset class correlation of 0.5 would indicate less well
+defined asset classes than a zero correlation would.
+Incorrect because when defining asset classes, a number of criteria apply.
+Intuitively, an asset class should contain relatively homogeneous assets while providing
+diversification relative to other asset classes. In statistical terms, risk and return
+expectations should be similar and paired correlations of assets should be relatively high
+within an asset class but should be lower versus assets in other asset classes. A between
+asset class correlation of 1.0 would indicate less well defined asset classes than a zero
+correlation would. A candidate may choose this response if they confuse the criteria for
+correlation across asset classes with the criteria for correlation within each asset class
+(which should be high).
+Answer 84 of 100
+Answer
+Solution
+Incorrect because systematic risk, also known as non-diversifiable or market risk, is
+the risk that affects the entire market or economy. Systematic or non-diversifiable risk is
+priced and investors are compensated for holding assets or portfolios based only on that
+investment's systematic risk. Investors do not receive any return for accepting
+nonsystematic or diversifiable risk.
+B. Incorrect because systematic risk, also known as non-diversifiable or market
+risk, is the risk that affects the entire market or economy. Systematic or non-
+diversifiable risk is priced and investors are compensated for holding assets or
+portfolios based only on that investment's systematic risk. Investors do not
+receive any return for accepting nonsystematic or diversifiable risk.
+Correct because we can assume that in an efficient market, no incremental reward
+can be earned for taking on diversifiable risk. Nonsystematic risk is the risk that pertains to
+a single company or industry and is also known as company-specific, industry-specific,
+diversifiable, or idiosyncratic risk.
+44
+--- PAGE 49 ---
+Answer 85 of 100
+Answer
+Solution
+A.
+Incorrect because there is no indication that the pension fund's decision to constrain
+investments in real estate is driven by legal and regulatory factors. Moreover, the word
+'decision' highlights that it is not an external requirement, which would be the case if it was
+required by law or regulation.
+B. Incorrect because this constraint is driven by economic considerations of the
+client, and thus would be reflected in the tax concerns section of the IPS, and not
+in the legal and regulatory constraints. In many cases, the portfolio should reflect
+the tax status of the client. For example, a taxable investor may wish to hold a
+portfolio that emphasizes capital gains and receives little income.
+C.
+Correct because when an individual has access to material nonpublic information
+about a particular security, this situation may also form a [legal and regulatory] constraint.
+For example, the directors of a public company may need to refrain from trading the
+company's stock at certain points of the year before financial results are published. The IPS
+should note this constraint so that the portfolio manager does not inadvertently trade the
+stock on the client's behalf.
+Answer 86 of 100
+Answer
+Solution
+Incorrect because when defining asset classes paired correlations of assets should
+be relatively high within an asset class.
+B. Incorrect because when defining asset classes paired correlations of assets
+should be relatively high within an asset class.
+Correct because when defining asset classes an asset class should contain relatively
+homogeneous assets and paired correlations of assets should be relatively high within an
+Answer 87 of 100
+Answer
+Solution
+Incorrect because it confuses or and on and calculates pin =ß, × 0:/0m = 0.35 x
+0.12/0.18 = 0.233 ~ 0.2. This answer is also obtained if, as an additional mistake, variances
+are used; pim = B, × O7/Om = 0.35 × (0.12)/(0.18)2 = 0.156 = 0.2.
+Correct because ß, = pin × 0,/Om, where pum denotes the correlation between
+the asset returns and the market returns, and o, and om denote the standard
+deviation of the asset returns and the market returns, respectively. Thus,
+correlation pim = B, × 0m/0, = 0.35 × 0.18/0.12 = 0.525 ~ 0.5.
+Incorrect because it uses variances instead of standard deviations in the correct
+formula; pır = ß1 × 0m / or = 0.35 × (0.18)/(0.12) = 0.788 = 0.8.
+45
+--- PAGE 50 ---
+Answer 88 of 100
+Answer
+Solution
+A.
+Incorrect because with a probability of 5% and a measurement period of une day,
+we can interpret the bank's VaR as expecting a minimum loss of 65 million once every 20
+business days.
+Incorrect because with a probability of 5% and a measurement period of one
+day, we can interpret the bank's VaR as expecting a minimum loss of £5 million
+once every 20 business days. Based on a year with 250 to 260 business days, this
+should occur 12.5 to 13 times per year (roughly once per month).
+Correct because with a probability of 5% and a measurement period of one
+day, we can interpret the bank's VaR as expecting a minimum loss of 65 million once
+every 20 business days.
+Answer 89 of 100
+Answer
+Solution
+Incorrect because risk management is not even about predicting risks. 'The Doctrine
+of No Surprises' is a key mantra among many risk managers, but it does not mean they are
+expected to predict what will happen. For example, a risk manager of a bank would not
+have been expected to know that a real estate crisis was going to occur and cause
+significant defaults on the bank's real estate securities.
+Correct because a good risk management process would include a deep
+discussion at the governance level about the balance between the likely returns
+and the unlikely—but sizable-losses and whether such losses are tolerable.
+Incorrect because a poor risk management process would have ignored the
+possibility, though small, of such a significant market event and not quantified the potential
+Answer 90 of 100
+Answer
+Solution
+A.
+Incorrect because it is portfolio variance instead of standard deviation:
+= (0.4)=(0.15)= + (0.6): (0.18)= + 2(0.4)(0.6) (0.2) (0.15)(0.18)
+= (0.16)(0.0225) + (0.36)(0.0324) + (0.002592) = 0.017856 = 1.8%.
+Incorrect because it uses standard deviations instead of variances in the
+formula for the portfolio standard deviation:
+= (0.4) (0.15) + (0.6) (0.18) + 2(0.4)(0.6)(0.20)(0.15)(0.18) =
+(0.024) + (0.0648) + (0.002592)
+= 0.091392 ≥ 9.1%.&.
+Correct because 899=
+16
+--- PAGE 51 ---
+= (0.4) (0.15)? + (0.6)" (0.18) + 2(0.4)(0.6)(0.2)(0.15)(0.18)
+= (0.16) (0.0225) + (0.36) (0.0324) + 0.002592
+_ V0.017856
+= 0.133626 = 13.4%.
+Answer 91 of 100
+Answer
+Solution
+A.
+Correct because, although the investor has a time horizon of 15 years, she has
+liquidity needs in one year. When the client does have such a requirement, the manager
+should allocate part of the portfolio to cover the liability. This part of the portfolio will be
+invested in assets that are liquid-that is, easily converted to cash—and low risk at the
+point in time the liquidity need is actually present (e.g., a bond maturing at the time when
+private education expenses will be incurred), so that their value is known with reasonable
+certainty. Commercial paper is a short-term, negotiable, unsecured promissory note that
+represents a debt obligation of the issuer. Thus, commercial paper being a short-term
+investment, it is more suitable compared to private equity and large-capitalization stocks
+to be included in the portion of the investor's portfolio that has the short-term liquidity
+need.
+Incorrect because, although the investor has a time horizon of 15 years, she
+has liquidity needs in one year. When the client does have such a requirement, the
+manager should allocate part of the portfolio to cover the liability. This part of the
+portfolio will be invested in assets that are liquid-that is, easily converted to
+cash-and low risk at the point in time the liquidity need is actually present (e.g.,
+a bond maturing at the time when private education expenses will be incurred), so
+that their value is known with reasonable certainty. Private equity securities are
+not listed on public exchanges and have no active secondary market. They are
+issued primarily to institutional investors via non-public offerings, such as private
+placements. Being illiquid, they are not suitable to be included in the portion of
+the client's portfolio that has the short-term liquidity need.
+C.
+Incorrect because, although the investor has a time horizon of 15 years, she has
+liquidity needs in one year. When the client does have such a requirement, the manager
+should allocate part of the portfolio to cover the liability. This part of the portfolio will be
+invested in assets that are liquid —that is, easily converted to cash—and low risk at the
+point in time the liquidity need is actually present (e.g., a bond maturing at the time when
+private education expenses will be incurred), so that their value is known with reasonable
+certainty. Thus, large-capitalization stocks, being a more volatile investment than
+commercial paper, would be less suitable to be included in the portion of the investor's
+portfolio that has the short-term liquidity need.
+Answer 92 of 100
+Answer
+Solution
+Correct because, for a given Markowitz efficient frontier, a different risk-free rate
+will result in a different tangent to the frontier, hence a different optimal risky portfolio.
+CAL(P) is the optimal capital allocation line and Portfolio P is the optimal risky portfolio.
+Thus, with the addition of the risk-free asset, we are able to narrow our selection of risky
+portfolios to a single optimal risky portfolio, P, which is at the tangent of CAL(P) and the
+efficient frontier of risky assets.
+47
+--- PAGE 52 ---
+B. Incorrect because the optimal risky portfolio is selected from numerous risky
+portfolios without considering the investor's preferences.
+C.
+Incorrect because all investors regardless of taste, risk preferences, and initial
+wealth will hold a combination of two portfolios or funds: a risk-free asset and an optimal
+portfolio of risky assets. The investor's optimal portfolio thus lies on the capital allocation
+line (CAL), not on the Markowitz efficient frontier. If it is optimal for an investor to allocate
+no wealth to the risk-free asset, the investor's optimal portfolio will lie on the Markowitz
+Answer 93 of 100
+Answer
+Solution
+A.
+Correct because, given the beta of an asset (B), the covariance between the asset
+returns (R) and the market portfolio returns (R.) is given by: Cov(R,R.) = B; × Om? = 1.8 x
+0.35: = 0.22.
+B.
+Incorrect because it is the systematic variance of the portfolio; Bz × 0m? =
+1.8г × 0.35г = 0.40.
+C.
+the market return variance; 1.8 × 0.70г = 0.88.
+Answer 94 of 100
+Answer
+Solution
+A.
+Incorrect because it uses an incorrect CAPM equation to calculate the expected
+return of a security as E(R) = Rf+ ßi × E(R™), such that E(R.) = [E(R.) - Rf /Bi = (0.11 -
+0.02)/1.5 = 0.06 = 6%. Since the market risk premium is Rm- R, it follows that the market
+risk premium is calculated as 6% - 2% = 4%.
+B.
+Correct because, according to the CAPM, the expected return of a security
+is E(R) = Rf + Bi[E(R.) - RJ, such that [E(R.) - Rf] = [E(R.) - Rfl/Bi = (0.11 -
+0.02)/1.5 = 0.06 = 6%. The market risk premium is E(R.) - Rf= 6%.
+C.
+Incorrect because it uses an incorrect CAPM equation to calculate the expected
+return of a security as E(R) = Bi × [E(R.) - RJ, such that [E(R.) - R,] = E(R)/ßi = 0.11/1.5 =
+0.0733 ~ 7.3%. The market risk premium is incorrectly calculated as 7.3%.
+This is also closest to the market return of 8% calculated according to the CAPM
+equation; 0.11 = 0.02 + 1.5× [E(R.) - 0.02]; E(R.) = 0.08 = 8%.
+Answer 95 of 100
+Answer
+Solution
+A.
+Incorrect because
+0.060 = SR × (o,/B.') = 0.8 × (0.19/2.527),
+where
+B,' = incorrectly calculated portfolio beta = Ppm(0,7/0m) = 0.7 × (0.19 /0.12) = 2.527.
+B.
+Correct because
+TR = (R, - R) /B, = [(R, - R) /o,] × (0,/<ß.) = SR × (0,/B.) = 0.8 × (0.19/1.33) =
+0.114,
+where
+Om = standard deviation of market returns = 0.10 (given);
+48
+--- PAGE 53 ---
+o. = standard deviation of portfolio returns = 0.19 (given);
+Pp.m = correlation between market and portfolio = 0.7 (given);
+B. = portfolio beta = Pp.m(o,/om) = 0.7 × (0.19/0.1) = 1.33 (per Bi = pum(0,/om));
+R, = portfolio's return;
+R, = risk-free rate of interest;
+TR = Treynor ratio;
+C.
+SR = Sharpe ratio, where SR = (R, - R)/o,.
+Incorrect because
+0.413 = SR × (o,/B,*) = 0.8 x (0.19/0.368),
+where
+B,* = incorrectly calculated portfolio beta = pp»(o=/0,) = 0.7 × (0.1/0.19) = 0.368.
+Answer 96 of 100
+Answer
+Solution
+A.
+Incorrect because the equally weighted portfolio's return is the same as the return
+on the randomly selected security. Thus, a portfolio's expected return is not influenced by
+the correlations between assets. The portfolio return varies with weights but is unaffected
+by the correlation coefficient.
+Incorrect because the standard deviation of an equally weighted portfolio is
+not simply the average of the standard deviations of the individual shares. Such a
+portfolio offers a lower standard deviation of return than the average of its
+individual components due to the correlations or interactions between the
+individual securities. Thus, a portfolio's standard deviation of returns is
+influenced by the correlations between assets.
+For example, the standard deviation of a two-asset portfolio simplifies to the
+following:
+0=V(W:201+W2202+2W:W20120102). It follows that an increase in the correlation
+among assets will result in an increase in the portfolio's standard deviation, not a
+decrease.
+C.
+Correct because, as the correlations between asset returns increase, the
+diversification benefit provided by portfolios decreases. A major reason that portfolios can
+effectively reduce risk is that combining securities whose returns do not move together
+provides diversification. However, an important issue is that the co-movement or
+correlation pattern of the securities' returns in the portfolio can change in a manner
+unfavorable to the investor. When we examine the returns of a set of global equity indexes
+over the last 15 years, we observe a reduction in the diversification benefit due to a change
+in the pattern of co-movements of returns. The degree to which these global equity indexes
+move together has increased over time.
+The lesson is that although portfolio diversification generally does reduce risk, it
+does not necessarily provide the same level of risk reduction during times of
+severe market turmoil as it does when the economy and markets are operating
+'normally.
+Answer 97 of 100
+Answer
+Solution
+Incorrect because it adjusts for inflation in the wrong direction, i.e. it assumes that,
+in order to reach $500,000 in 15 years' time, we must equate $500,000 to $150,000 x
+1.02's × (1 + r)is, which yields: r = [$500,000/($150,000 × 1.02:s)]v1s - 1 = 0.062 = 6.2%.
+49
+--- PAGE 54 ---
+Alternatively, after calculating the nominal return via $150,000(1 + r)s = $500,000, it then
+adjusts for inflation by subtracting, rather than adding, the expected inflation rate from the
+nominal rate; [$500,000/$150,000]/s - 1 - 0.02 = 8.4% - 2.0% = 6.4%, which is closest to this
+response.
+Incorrect because it does not take into account the effect of inflation on the
+individual's retirement income needs. In other words, it assumes that the portfolio
+needs to grow to at least $500,000 in 15 years' time, rather than to this amount
+adjusted upward for inflation. Hence, the minimum required rate of return, r,
+satisfies $150,000(1 + r)s = $500,000, giving r = [$500,000/$150,000]/1s - 1 =
+0.084 = 8.4%. Calculator solution: N = 15; PV = - 150,000; FV = 500,000; compute
+Correct because, at 2% annual inflation, $500,000 in today's money equates to
+$500,00(1.02)15 = $672,934 in 15 years' time. Since no further contributions to the
+retirement fund will be made, the current savings of $150,000 must grow to at least |
+$672,934 in 15 years' time to meet the individual's retirement income objective. Hence, the
+minimum required rate of return, r, satisfies $150,000(1 + r). = $672,934, giving r = |
+[$672,934/$150,000]s - 1 = 0.105 = 10.5%. Calculator solution: (1) N = 15; I/Y = 2%; PV =
+-500,000; compute FV = 672,934. (2) N = 15; PV = - 150,000; FV = 672,934; compute I/Y =
+Alternatively, a candidate could compute the nominal required rate of return via
+$150,000(1 + r)is = $500,000, giving r = [$500,000/$150,000]v1s - 1 = 0.084 =
+8.4%, and then adjust for inflation as follows: (1 + 0.084) × (1 + 0.02) - 1 = 0.105 =
+10.5%. If a candidate adjusted for inflation by adding the expected inflation rate,
+they would also arrive at (approximately) the Correct answer; 8.4% + 2.0% =
+Answer 98 of 100
+Answer
+Solution
+Incorrect because for portfolios with a large number of assets, covariance among the
+assets accounts for almost all of the portfolio's risk.
+B. Incorrect because the contribution of the average variance of the individual
+assets to the total portfolio variance becomes negligible as the number of assets
+becomes large. Furthermore, for portfolios with a large number of assets,
+C.
+covariance among the assets accounts for almost all of the portfolio's risk.
+Correct because, given equal weights and average variance/covariance (denoted
+or and Cov, respectively), we can rewrite the portfolio variance as Op = 07/N + [(N
+- 1)/N]Cov. The equation shows that as N becomes large, the first term on the right side
+with the denominator of N becomes smaller and smaller, implying that the contribution of
+one asset's variance to portfolio variance gradually becomes negligible. The second term,
+however, approaches the average covariance as N increases. It is reasonable to say that for
+portfolios with a large number of assets, covariance among the assets accounts for almost all
+of the portfolio's risk.
+Answer 99 of 100
+Answer
+Solution
+Incorrect because, in the context of risk management, certain factors
+should not determine risk tolerance, but in many cases they do. Personal motivations,
+beliefs, and agendas of board members (the agency problem); company size; whether the
+market environment seems stable; short-term pressures; and management compensation
+often affect risk tolerance in ways that might not be in line with the owners' best interests.
+Incorrect because, in the context of risk management, risk budgeting picks up
+where risk tolerance leaves off. Whereas risk tolerance focuses on the appetite for
+50
+--- PAGE 55 ---
+risk and what is and is not acceptable, risk budgeting has a more specific focus on how
+that risk is taken. Risk budgeting quantifies and allocates the tolerable risk byspecific
+metrics; it extends and guides implementation of the risk tolerance decision.
+Correct because, in the context of risk management, factors such as a company's
+goals, its expertise in certain areas, and its strategies will help a board determine whichrisks
+the company may pursue and with how much intensity. The government and regulatory
+landscape is important too, both in their ex ante demands on how companiesapproach risk
+and in the likely ex post reaction in the event of disasters.
+Answer 100 of 100
+Answer
+Solution
+Correct because the optimal portfolio maximizes the return per unit of risk (as it ison
+the capital allocation line), and it simultaneously supplies the investor with the most
+satisfaction (utility).
+Incorrect because, as the investors have different degrees of risk aversion, they
+will not of resh (asams optime capital lo Theoptime, and to in maximies setur
+the investor with the most satisfaction (utility).
+C.
+Incorrect because the less risk-averse investor is willing to accept the additionalrisk.
+Therefore, the more risk-averse Investor 1 will have an optimal portfolio with lessrisk
+and a lower expected return than Investor 2. The optimal portfolio maximizesthe
+return per unit of risk (as it is on the capital allocation line), and it simultaneously
+supplies the investor with the most satisfaction (utility).
+51

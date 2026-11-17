@@ -1,0 +1,2553 @@
+\documentclass[10pt,a4paper,oneside]{report}
+\usepackage[a4paper, left=0.6in, right=0.6in, top=0.65in, bottom=0.65in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs,tabularx,array,colortbl,multirow}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,calc,fit,backgrounds}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=NavyBlue, urlcolor=DeepTeal, citecolor=NavyBlue]{hyperref}
+
+% Palette
+\definecolor{NavyBlue}{RGB}{14, 34, 70}
+\definecolor{RoyalBlue}{RGB}{25, 65, 135}
+\definecolor{DeepTeal}{RGB}{12, 75, 90}
+\definecolor{SlateGrey}{RGB}{55, 65, 80}
+\definecolor{DarkCrimson}{RGB}{125, 18, 28}
+\definecolor{ForestGreen}{RGB}{18, 95, 38}
+\definecolor{AmberGold}{RGB}{165, 115, 12}
+\definecolor{LightBlueBg}{RGB}{242, 246, 252}
+\definecolor{LightGreenBg}{RGB}{240, 248, 242}
+\definecolor{LightRedBg}{RGB}{253, 242, 242}
+\definecolor{LightGreyBg}{RGB}{246, 248, 250}
+\definecolor{HeaderBg}{RGB}{224, 234, 246}
+\definecolor{SubHeaderBg}{RGB}{234, 240, 248}
+
+% Column Types
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{M}[1]{>{\centering\arraybackslash}p{#1}}
+
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{4.5pt}
+
+% Universal Breakable Boxes
+\tcbset{
+  basebox/.style={
+    breakable,
+    enhanced,
+    arc=3pt,
+    boxrule=0.8pt,
+    left=7pt,
+    right=7pt,
+    top=6pt,
+    bottom=6pt,
+    fonttitle=\bfseries\small
+  }
+}
+
+\newtcolorbox{theorybox}[2][]{
+  basebox,
+  colback=LightBlueBg,
+  colframe=NavyBlue,
+  coltitle=white,
+  title={#2},
+  #1
+}
+
+\newtcolorbox{matrixbox}[2][]{
+  basebox,
+  colback=LightGreyBg,
+  colframe=DeepTeal,
+  coltitle=white,
+  title={#2},
+  #1
+}
+
+\newtcolorbox{trapbox}[2][]{
+  basebox,
+  colback=LightRedBg,
+  colframe=DarkCrimson,
+  coltitle=white,
+  title={#2},
+  #1
+}
+
+\newtcolorbox{proofbox}[2][]{
+  basebox,
+  colback=LightGreenBg,
+  colframe=ForestGreen,
+  coltitle=white,
+  title={#2},
+  #1
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\bfseries\color{NavyBlue} CFA Level I Comprehensive Theoretical Treatise}
+\fancyhead[R]{\small\color{SlateGrey} Complete Curriculum Mastery Edition}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\Large\bfseries\color{NavyBlue}}{\chaptertitlename\ \thechapter}{10pt}{\huge\bfseries}[\vspace{4pt}\titlerule]
+\titleformat{\section}{\large\bfseries\color{RoyalBlue}}{\thesection}{1em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{DeepTeal}}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\small\bfseries\color{SlateGrey}}{\thesubsubsection}{1em}{}
+
+\titlespacing*{\chapter}{0pt}{-10pt}{15pt}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{1.5cm}
+{\Huge\bfseries\color{NavyBlue} CFA LEVEL I\\[10pt] COMPREHENSIVE THEORETICAL TREATISE}\\[16pt]
+{\Large\bfseries\color{DeepTeal} An Exhaustive, First-Principles Guide to Financial Analysis, Economic Modeling, Asset Valuation, and Portfolio Construction}\\[12pt]
+{\large\color{SlateGrey} Complete Topic-by-Topic Theoretical Synthesis Across All 10 Candidate Body of Knowledge Areas}\\[25pt]
+
+\rule{0.8\textwidth}{1.2pt}\\[25pt]
+
+\begin{theorybox}{Treatise Pedagogical Blueprint: How This Document is Structured}
+This treatise is authored as an exhaustive, university-level study compendium designed to provide complete conceptual, theoretical, and mathematical mastery of the CFA Level I syllabus. Every topic is treated from first principles, integrating:
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Axiomatic Foundations \& Economic Intuition:} Unpacks why each framework exists, the market failures or analytical dilemmas it solves, and its theoretical assumptions.
+    \item \textbf{Mathematical Derivations \& Step-by-Step Mechanisms:} Rigorous mathematical proofs, formulas with fully specified variables, and procedural algorithms.
+    \item \textbf{Structural Flowcharts \& Comparative Schematics:} Professional visual diagrams mapping decision pathways, financial statement interlinkages, and valuation workflows.
+    \item \textbf{Schweser Secret Sauce Benchmark Tables:} Pristine typesetting of critical curriculum matrices, including the \textbf{Issuer Credit/Maturity Spectrum}, \textbf{Investor Positioning Spectrum}, and \textbf{Institutional Investor Profiles}.
+    \item \textbf{Analytical Nuances \& Boundary Conditions:} Examination of accounting divergence (IFRS vs.\ US GAAP), non-standard cash flows, duration gaps, and behavioral biases.
+\end{itemize}
+\end{theorybox}
+
+\vfill
+{\textbf{\large CFA Exam Space Mastery Engine}\\[4pt]
+\small 100\% Original Formulation \quad | \quad Exam Years 2025--2026}
+\vspace*{1.0cm}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+
+
+\chapter{Ethical and Professional Standards}
+
+\section{Philosophical Foundations \& Economic Rationale of Market Ethics}
+
+In neoclassical financial economics, capital markets perform the fundamental allocative function of channeling scarce societal savings into the most productive capital investments. The optimal functioning of this mechanism relies strictly on \textbf{informational integrity} and \textbf{investor confidence}. 
+
+\begin{theorybox}{The Economic Necessity of Professional Ethics}
+When market participants face pervasive unethical conduct, severe market failures arise:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Information Asymmetry \& Adverse Selection:} As formalized in George Akerlof's market for "lemons," if outside investors cannot verify whether investment managers act with fidelity or self-interest, they demand a prohibitive risk premium or withdraw capital entirely.
+    \item \textbf{The Agency Problem:} Investment managers operate as agents for client principals. The separation of ownership and operational control creates inherent moral hazard. Ethical frameworks establish enforceable behavioral norms that constrain self-dealing.
+    \item \textbf{Systemic Cost of Capital:} Unethical practices widen bid-ask spreads, dry up secondary liquidity, and elevate the required cost of equity and debt across the entire macroeconomy.
+\end{itemize}
+\end{theorybox}
+
+\section{The Ethical Decision-Making Framework}
+
+To navigate complex, ambiguous situations where legal and regulatory standards may be silent or lagging behind financial innovation, the CFA Institute prescribes a structured \textbf{Ethical Decision-Making Framework}:
+
+\begin{matrixbox}{The Six-Step Ethical Decision-Making Process}
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Identify:} Recognize the ethical dilemma, identify all relevant stakeholders, identify conflicting duties and obligations, and determine the relevant facts.
+    \item \textbf{Consider:} Evaluate alternative actions, potential situational influences (e.g., peer pressure, authority compliance, short-term bonus incentives), and applicable behavioral biases.
+    \item \textbf{Decide \& Act:} Select the course of action that best upholds ethical principles and professional standards.
+    \item \textbf{Reflect:} Evaluate whether the decision produced the intended ethical outcome and identify organizational lessons for future scenarios.
+\end{enumerate}
+\end{matrixbox}
+
+\section{The Code of Ethics: Core Axiomatic Principles}
+
+The CFA Institute Code of Ethics expresses six foundational tenets that govern professional conduct:
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Integrity and Professionalism:} Act with integrity, competence, diligence, and respect with the public, clients, prospective clients, employers, employees, and colleagues.
+    \item \textbf{Primacy of Client Interests:} Place the integrity of the investment profession and the interests of clients above personal interests.
+    \item \textbf{Independent Judgment:} Exercise independent professional judgment when conducting investment analysis, making recommendations, and taking investment actions.
+    \item \textbf{Stewardship of the Profession:} Practice and encourage others to practice in a manner that reflects credit on themselves and the investment profession.
+    \item \textbf{Capital Market Promotion:} Promote the integrity and viability of global capital markets for the ultimate benefit of society.
+    \item \textbf{Competence Maintenance:} Maintain and improve professional competence and strive to enhance the competence of other investment professionals.
+\end{enumerate}
+
+\section{Exhaustive Analysis of the Standards of Professional Conduct}
+
+\subsection{Standard I: Professionalism}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard I(A) Knowledge of the Law:}
+    Investment professionals operate across multiple international jurisdictions. When applicable local laws, regulations, or the CFA Institute Code and Standards conflict, members must adhere to the \textbf{stricter rule}. If a member knows or suspects that an employer or client is engaged in illegal or unethical activity, the member must dissociate immediately and seek legal counsel. Members are not required to report violations to government authorities unless mandated by law.
+    \item \textbf{Standard I(B) Independence and Objectivity:}
+    Analysts must maintain intellectual honesty and freedom from bias. Core applications:
+    \begin{itemize}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{Issuer-Paid Research:} If an analyst produces research funded by the issuer, compensation must be a flat fee agreed in advance, completely divorced from the report's conclusion or stock performance.
+        \item \textbf{Gifts and Entertainment:} Modest business entertainment is permissible. Lavish gifts, luxury travel, or benefits designed to influence recommendations must be refused.
+        \item \textbf{Travel Funding:} Analysts should use commercial transport paid for by their employer. Charter flights provided by issuers are acceptable only when commercial alternatives are unavailable.
+    \end{itemize}
+    \item \textbf{Standard I(C) Misrepresentation:}
+    Prohibits false or misleading statements regarding qualifications, investment performance, expected returns, or analytical models. \textbf{Plagiarism} is strictly prohibited: using text, models, charts, or estimates developed by others without explicit attribution violates this Standard. Factual data from recognized statistical reporting services (e.g., Bloomberg, Federal Reserve) may be used without citation, but proprietary methodologies require attribution.
+    \item \textbf{Standard I(D) Misconduct:}
+    Encompasses dishonesty, fraud, or deceit in both professional and personal realms that reflects adversely on professional reputation, integrity, or competence. Personal bankruptcies or traffic offenses do not necessarily violate this Standard unless accompanied by fraud or deceit.
+\end{itemize}
+
+\subsection{Standard II: Integrity of Capital Markets}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard II(A) Material Nonpublic Information (MNPI):}
+    Information is \textbf{material} if its disclosure would likely impact the market price of a security or if a reasonable investor would consider it important in making an investment decision. Information is \textbf{nonpublic} until it has been broadly disseminated to the marketplace.
+    \begin{itemize}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{The Mosaic Theory:} Analysts are fully permitted to combine \textbf{public information} with \textbf{nonmaterial nonpublic information} (e.g., supplier checks, observable shipping activity) to form a material conclusion. Trading on a mosaic analysis does \textit{not} violate Standard II(A).
+        \item \textbf{Information Barriers (Firewalls):} Firms must establish structural Chinese walls between corporate finance/underwriting departments (which frequently receive MNPI) and public sales/trading desks.
+    \end{itemize}
+    \item \textbf{Standard II(B) Market Manipulation:}
+    Prohibits distorting prices or volume with the intent to mislead market participants. Includes:
+    \begin{itemize}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{Information-Based Manipulation:} Spreading false rumors into chat rooms or social media to trigger buying or selling panic.
+        \item \textbf{Transaction-Based Manipulation:} Wash trades (trading with oneself to simulate volume), marking the close, or aggressive algorithmic spoofing.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Standard III: Duties to Clients}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard III(A) Loyalty, Prudence, and Care:}
+    Investment managers must exercise the care that a prudent person would exercise under similar circumstances.
+    \begin{itemize}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{Soft Dollar Brokerage:} Commission credits generated by client trades belong strictly to the client. Soft dollars may only be directed to purchase investment research or brokerage services that directly benefit the client. Paying overhead (rent, salaries, marketing) with soft dollars is an ethical breach.
+        \item \textbf{Best Execution:} Managers must seek the most favorable execution terms reasonably available under the circumstances.
+    \end{itemize}
+    \item \textbf{Standard III(B) Fair Dealing:}
+    All clients must be treated equitably when disseminating research recommendations and allocating trade executions. Disseminating research to preferred clients before distributing to general clients is prohibited. When allocating partial fills of block trades, allocations must be executed on a \textbf{pro-rata basis} at the average execution price.
+    \item \textbf{Standard III(C) Suitability:}
+    Before recommending any investment or taking investment action, a member must:
+    \begin{enumerate}[leftmargin=1.2em, itemsep=1pt]
+        \item Gather complete client information and synthesize it into a written \textbf{Investment Policy Statement (IPS)}.
+        \item Update the IPS at least annually and whenever significant client circumstances change.
+        \item Evaluate suitability in the context of the \textbf{total portfolio}, rather than analyzing each security in isolation.
+    \end{enumerate}
+    \item \textbf{Standard III(D) Performance Presentation:}
+    Performance presentations must be fair, accurate, and complete. Members must not selectively display outperforming accounts (cherry-picking), misrepresent simulated historical backtests as live track records, or omit terminated portfolios.
+    \item \textbf{Standard III(E) Preservation of Confidentiality:}
+    Members must preserve the confidentiality of all current, former, and prospective client information unless disclosure is required by law (e.g., subpoena) or authorized by the client.
+\end{itemize}
+
+\subsection{Standard IV: Duties to Employers}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard IV(A) Loyalty:}
+    Employees owe a duty of loyalty not to harm their employer, deprive their firm of their skills, or misappropriate company property.
+    \begin{itemize}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{Independent Practice:} Undertaking independent consulting or practice on personal time is permitted ONLY if the employee discloses all terms to the employer and receives \textbf{written consent} from both the employer and the independent clients prior to beginning work.
+        \item \textbf{Preparation to Compete vs.\ Active Solicitation:} An employee planning to resign may register a corporate entity and secure office space on personal time. However, soliciting existing clients or colleagues prior to the effective resignation date violates Standard IV(A).
+        \item \textbf{Client Lists \& Intellectual Property:} Models, spreadsheets, and client contact directories created on company time are proprietary assets of the firm. Taking them upon departure violates IV(A).
+    \end{itemize}
+    \item \textbf{Standard IV(B) Additional Compensation Arrangements:}
+    Members must obtain prior written permission from all parties before accepting gifts, bonuses, or compensation from third parties that create a conflict of interest with their employer's interests.
+    \item \textbf{Standard IV(C) Responsibilities of Supervisors:}
+    Supervisors must make reasonable efforts to establish, implement, and enforce an effective internal compliance system. A supervisor cannot delegate supervisory accountability without ensuring that an active, functioning oversight system is operating.
+\end{itemize}
+
+\subsection{Standard V: Investment Analysis, Recommendations, and Actions}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard V(A) Diligence and Reasonable Basis:}
+    Recommendations and portfolio decisions must be grounded in thorough, independent diligence. When using quantitative models or third-party research, analysts must understand the model's core assumptions, input limitations, and scenario testing.
+    \item \textbf{Standard V(B) Communication with Clients and Prospective Clients:}
+    Research reports and client communications must disclose the basic format and general principles of the investment processes used. Crucially, analysts must \textbf{distinguish between objective facts and forward-looking opinions}.
+    \item \textbf{Standard V(C) Record Retention:}
+    Firms and analysts must maintain comprehensive records supporting all research, recommendations, and investment actions. In the absence of local regulatory guidance, the CFA Institute mandates a \textbf{7-year minimum retention period}.
+\end{itemize}
+
+\subsection{Standard VI: Conflicts of Interest}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard VI(A) Disclosure of Conflicts:}
+    Full and fair disclosure must be made of all matters that could reasonably impair independence or objectivity, such as personal ownership of recommended stocks, corporate board seats, or investment banking relationships.
+    \item \textbf{Standard VI(B) Priority of Transactions:}
+    Investment transactions for clients and employers must have absolute priority over personal transactions. The mandatory execution hierarchy is strictly:
+    \begin{align*}
+        \text{\textbf{1. Client Accounts}} \quad \longrightarrow \quad \text{\textbf{2. Employer Portfolio}} \quad \longrightarrow \quad \text{\textbf{3. Personal Accounts}}
+    \end{align*}
+    Personal accounts include accounts belonging to immediate family members (spouses, minor children).
+    \item \textbf{Standard VI(C) Referral Fees:}
+    Members must disclose to employers, clients, and prospective clients any compensation, consideration, or benefit received from or paid to others for the recommendation of products or services.
+\end{itemize}
+
+\subsection{Standard VII: Responsibilities as a CFA Institute Member or Candidate}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Standard VII(A) Conduct as Participants in CFA Institute Programs:}
+    Candidates must not compromise the integrity, security, or reputation of the CFA exams. Sharing specific exam questions, tested formulas, or topic weights violates VII(A). Candidates are permitted to express personal opinions regarding exam difficulty or testing conditions.
+    \item \textbf{Standard VII(B) Reference to CFA Institute, Designation, and Program:}
+    The letters "CFA" must be used strictly as an adjective modifying a noun (e.g., "CFA charterholder"), never as a standalone noun or verb. Candidates may not claim partial credentials (e.g., no "CFA Level II"). No promises of superior future performance may be linked to charterholder status.
+\end{itemize}
+
+\section{Standard-by-Standard Decision Paradigms \& Exam Pitfalls}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Standard Area} & \textbf{Permissible / Compliant Action} & \textbf{Violation / High-Risk Pitfall} \\
+\hline
+\textbf{I(B) Independence} & Accepting ordinary, modest business lunches or tokens of nominal value during due diligence. & Accepting free luxury flights, five-star hotel lodging, or contingent bonuses tied to equity research outcomes. \\
+\hline
+\textbf{II(A) MNPI} & Trading after synthesizing nonmaterial nonpublic information with public economic reports (\textbf{Mosaic Theory}). & Trading after learning unannounced corporate merger terms or confidential regulatory approval decisions. \\
+\hline
+\textbf{III(B) Fair Dealing} & Distributing upgraded stock recommendations simultaneously to all clients via automated electronic broadcast. & Phoning select ultra-high-net-worth clients 30 minutes before broadcasting research to standard retail clients. \\
+\hline
+\textbf{IV(A) Loyalty} & Incorporating a business entity and securing lease space on personal weekend time without active client contact. & Soliciting current firm clients or taking proprietary financial models and spreadsheets prior to resignation. \\
+\hline
+\textbf{VI(B) Priority} & Executing personal trades strictly after all client orders and firm proprietary orders are completely filled. & \textbf{Front-Running:} Buying stock in personal account immediately prior to executing a large client purchase order. \\
+\hline
+\end{tabularx}
+
+\section{Global Investment Performance Standards (GIPS) Framework}
+
+\begin{theorybox}{The Genesis \& Architecture of GIPS}
+Historically, investment firms exploited regulatory voids by employing deceptive performance presentation techniques:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Survivorship Bias:} Eliminating underperforming portfolios from historical averages by closing them.
+    \item \textbf{Selective Cherry-Picking:} Presenting only the highest-performing single account to prospects while concealing poorly performing portfolios managed under the same strategy.
+    \item \textbf{Varying Time Windows:} Presenting performance over erratic, non-standardized periods.
+\end{itemize}
+GIPS was created by CFA Institute as an ethical, standardized, practitioner-driven framework to achieve fair representation and full disclosure of investment performance globally.
+\end{theorybox}
+
+\subsection{Key Operational Tenets of GIPS}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Voluntary Firm-Wide Adoption:} GIPS compliance is voluntary. Compliance can only be claimed on a \textbf{firm-wide basis} across a distinct operational investment firm. A single department, product, or composite cannot claim compliance in isolation.
+    \item \textbf{Composite Construction Rules:} A composite aggregates all actual, fee-paying, discretionary portfolios managed in accordance with a specific mandate or strategy.
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Discretionary Requirement:} The manager must have full investment discretion. If client-imposed restrictions prevent execution of the strategy, the account must be classified as non-discretionary and excluded from composites.
+        \item \textbf{Fee-Paying Accounts:} All actual fee-paying discretionary accounts must be included. Non-fee-paying discretionary accounts may be included if explicitly disclosed. Simulated, paper, or backtested portfolios are strictly excluded from composites.
+    \end{itemize}
+    \item \textbf{Historical Performance Presentation:} A firm must present a minimum of \textbf{5 years} of compliant annual performance (or since inception if the firm has existed for less than 5 years). The firm must then add one year of compliant data each subsequent year until a minimum track record of \textbf{10 years} is achieved.
+    \item \textbf{Asset-Weighted Returns:} Composite returns must be calculated using \textbf{asset-weighted averages} (beginning-of-period weights or daily weighted cash flows), rather than simple unweighted arithmetic averages.
+    \item \textbf{Independent Third-Party Verification:} Verification is voluntary. An independent verifier tests whether the firm has constructed composites and calculated performance in compliance with GIPS firm-wide. A verifier \textbf{cannot verify an individual composite without verifying the entire firm}.
+\end{enumerate}
+
+\subsection{GIPS 2020 Provisions: Composites, Pooled Funds \& Disclosures}
+
+\begin{matrixbox}{Modern GIPS 2020 Architecture}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{GIPS Composite Report vs.\ GIPS Pooled Fund Report:} The 2020 standards introduced distinct reporting pathways for composite strategies (segregated accounts) versus broad pooled funds (mutual funds, UCITS, ETFs).
+    \item \textbf{Gross-of-Fees vs.\ Net-of-Fees Presentations:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textit{Gross-of-Fees Return:} Net only of direct trading transaction costs (brokerage commissions). Does not deduct investment management fees.
+        \item \textit{Net-of-Fees Return:} Deducts direct trading transaction costs and all actual investment management fees paid by clients.
+    \end{itemize}
+    \item \textbf{Private Equity \& Real Estate Valuation Rules:} Mandates annual external independent valuation of private assets and enforces Modified Dietz or Daily Time-Weighted Return (TWR) calculations, while permitting Money-Weighted Returns (MWR / IRR) when the firm controls cash flow timing.
+    \item \textbf{Error Correction Policy:} Compliant firms must maintain documented error correction thresholds defining material vs.\ non-material errors, with mandatory redistribution of corrected GIPS reports to all impacted prospects and clients.
+\end{itemize}
+\end{matrixbox}
+
+\newpage
+
+
+
+\chapter{Quantitative Methods: Probability, Inference, Regression \& Big Data}
+
+\section{Time Value of Money: Compounding Axioms \& Continuous Limits}
+
+The fundamental axiom of finance posits that a dollar received today possesses greater subjective and objective economic value than a dollar received in the future due to its capacity to earn interest, the eroding impact of inflation, and uncertainty of future receipts.
+
+\subsection{Continuous Compounding Derivation}
+
+\begin{proofbox}{Mathematical Derivation of Continuous Compounding}
+Consider a nominal annual interest rate $r$ compounded $m$ times per year over $N$ years. The terminal future value $FV_N$ of an initial present value $PV$ is given by:
+\begin{equation*}
+    FV_N = PV \left( 1 + \frac{r}{m} \right)^{mN}
+\end{equation*}
+To evaluate the economic limit as compounding frequency approaches infinity ($m \to \infty$), define the substitution variable $k = \frac{m}{r}$, such that $m = kr$. As $m \to \infty$, $k \to \infty$:
+\begin{align*}
+    \lim_{m \to \infty} FV_N &= PV \cdot \lim_{k \to \infty} \left( 1 + \frac{1}{k} \right)^{krN} = PV \left[ \lim_{k \to \infty} \left( 1 + \frac{1}{k} \right)^k \right]^{rN}
+\end{align*}
+By the fundamental definition of Euler's constant $e \equiv \lim_{k \to \infty} \left( 1 + \frac{1}{k} \right)^k \approx 2.71828$:
+\begin{equation}
+    \mathbf{FV_N = PV \cdot e^{rN}} \quad \iff \quad \mathbf{PV = FV_N \cdot e^{-rN}}
+\end{equation}
+\textbf{Continuous Effective Annual Rate (EAR):}
+\begin{equation}
+    \text{EAR}_{\text{continuous}} = e^r - 1 \quad \iff \quad r_{\text{continuous}} = \ln(1 + \text{EAR})
+\end{equation}
+\end{proofbox}
+
+\subsection{Ordinary Annuity, Annuity Due \& Perpetuity Convergence}
+
+\begin{theorybox}{Annuity Formulations \& Mathematical Proofs}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Ordinary Annuity Present Value (End-of-Period Cash Flows):}
+    \begin{equation}
+        PV = PMT \left[ \frac{1 - (1 + r)^{-N}}{r} \right]
+    \end{equation}
+    \item \textbf{Annuity Due Present Value (Beginning-of-Period Cash Flows):}
+    Cash flows occur one period earlier, compounding by an additional factor of $(1 + r)$:
+    \begin{equation}
+        PV_{\text{due}} = PV_{\text{ordinary}} \times (1 + r)
+    \end{equation}
+    \item \textbf{Perpetuity Present Value:}
+    Taking the infinite series limit ($N \to \infty$) of the ordinary annuity formula:
+    \begin{equation}
+        PV_{\text{perpetuity}} = \lim_{N \to \infty} PMT \left[ \frac{1 - (1 + r)^{-N}}{r} \right] = \frac{PMT}{r}
+    \end{equation}
+    \item \textbf{Growing Perpetuity Present Value (Gordon Formulation):}
+    For cash flows growing at a constant periodic rate $g$ where $r > g$:
+    \begin{equation}
+        PV = \frac{PMT_1}{r - g} = \frac{PMT_0(1 + g)}{r - g}
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\section{Money Market Yield Conventions: The Complete Hierarchy}
+
+Short-term sovereign debt (e.g., T-bills) trades on discount and money market yield conventions requiring rigorous conversion.
+
+\subsection{Yield Conversion Formulations}
+
+\begin{theorybox}{Money Market Yield Formulations}
+Let $F$ be the Face (Par) Value, $P$ be the Purchase Price, $D = F - P$ be the Dollar Discount, and $t$ be the Days to Maturity:
+\begin{align}
+    \text{\textbf{Bank Discount Yield (BDY)}} &= \frac{D}{F} \times \frac{360}{t} = \left( \frac{F - P}{F} \right) \frac{360}{t} \\[4pt]
+    \text{\textbf{Money Market Yield (MMY / CD Equivalent)}} &= \frac{D}{P} \times \frac{360}{t} = \text{HPY} \times \frac{360}{t} = \frac{360 \times \text{BDY}}{360 - (t \times \text{BDY})} \\[4pt]
+    \text{\textbf{Effective Annual Yield (EAY)}} &= (1 + \text{HPY})^{\frac{365}{t}} - 1 = \left( 1 + \frac{D}{P} \right)^{\frac{365}{t}} - 1 \\[4pt]
+    \text{\textbf{Bond Equivalent Yield (BEY)}} &= \text{HPY} \times \frac{365}{t} = \text{MMY} \times \frac{365}{360}
+\end{align}
+\end{theorybox}
+
+\begin{proofbox}{The Yield Magnitude Hierarchy Theorem}
+For any positive discount ($D > 0$) on an instrument with maturity $t \le 365$ days:
+\begin{equation}
+    \mathbf{\text{EAY} > \text{BEY} > \text{MMY} > \text{BDY}}
+\end{equation}
+\textbf{Mathematical Proof of the Hierarchy:}
+\begin{enumerate}[leftmargin=1.2em, itemsep=2pt]
+    \item \textbf{MMY vs.\ BDY:} $\text{MMY} = \frac{D}{P}\frac{360}{t}$ and $\text{BDY} = \frac{D}{F}\frac{360}{t}$. Because $P < F$, the denominator of MMY is strictly smaller than BDY $\implies \text{MMY} > \text{BDY}$.
+    \item \textbf{BEY vs.\ MMY:} $\text{BEY} = \text{MMY} \times \frac{365}{360}$. Because $\frac{365}{360} \approx 1.01389 > 1 \implies \text{BEY} > \text{MMY}$.
+    \item \textbf{EAY vs.\ BEY:} BEY uses simple annual scaling ($\text{HPY} \times \frac{365}{t}$), whereas EAY incorporates intra-year compound interest $(1 + \text{HPY})^{365/t} - 1$. By Bernoulli's inequality, compounding strictly exceeds linear multiplication $\implies \text{EAY} > \text{BEY}$.
+\end{enumerate}
+\end{proofbox}
+
+\section{Statistical Moments, Chebyshev's Inequality \& Volatility Drag}
+
+\subsection{The Four Statistical Moments of Return Distributions}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Moment Order} & \textbf{Statistical Measure} & \textbf{Economic Meaning in Portfolio Risk} \\
+\hline
+\textbf{First Moment} & Arithmetic Mean ($\mu$) & Expected center of gravity of asset returns. \\
+\hline
+\textbf{Second Moment} & Variance ($\sigma^2$) & Total dispersion / volatility around the mean. \\
+\hline
+\textbf{Third Moment} & Skewness ($S$) & Degree of asymmetry. Positive skew (long right tail; $\text{Mode} < \text{Median} < \text{Mean}$); Negative skew (frequent small gains, catastrophic crash risk; $\text{Mean} < \text{Median} < \text{Mode}$). \\
+\hline
+\textbf{Fourth Moment} & Kurtosis ($K$) & Fatness of tails relative to normal distribution. Normal distribution has $K = 3$. Excess Kurtosis $= K - 3$. Leptokurtic ($K > 3$) denotes elevated probability of extreme market tail events. \\
+\hline
+\end{tabularx}
+
+\subsection{Chebyshev's Inequality vs.\ Normal Empirical Rule}
+
+\begin{theorybox}{Chebyshev's Inequality}
+For \textbf{any} distribution (regardless of shape, skewness, or kurtosis), the minimum proportion of observations lying within $k$ standard deviations ($k > 1$) of the mean is:
+\begin{equation}
+    P(|X - \mu| < k\sigma) \ge 1 - \frac{1}{k^2}
+\end{equation}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt]
+    \item For $k = 2$: At least $1 - \frac{1}{4} = 75\%$ of observations lie within $\mu \pm 2\sigma$.
+    \item For $k = 3$: At least $1 - \frac{1}{9} = 88.89\%$ of observations lie within $\mu \pm 3\sigma$.
+    \item \textbf{Empirical Rule (Strictly for Gaussian Normal Distributions):}
+    $68.27\%$ within $\mu \pm 1\sigma$; $95.45\%$ within $\mu \pm 2\sigma$; $99.73\%$ within $\mu \pm 3\sigma$.
+\end{itemize}
+\end{theorybox}
+
+\subsection{The Mathematics of Volatility Drag (Geometric vs.\ Arithmetic Mean)}
+
+The compound geometric return ($R_G$) is mathematically related to the arithmetic mean return ($R_A$) and return variance ($\sigma^2$) via Taylor series approximation:
+\begin{equation}
+    R_G \approx R_A - \frac{\sigma^2}{2}
+\end{equation}
+The penalty $\frac{\sigma^2}{2}$ is \textbf{volatility drag}. As return dispersion increases, terminal wealth accumulation degrades even if arithmetic return remains constant.
+
+\section{Probability Theory \& Bayes' Theorem}
+
+\subsection{Multiplication, Addition \& Total Probability Rules}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Joint Probability:} $P(AB) = P(A|B) \cdot P(B) = P(B|A) \cdot P(A)$
+    \item \textbf{Addition Rule:} $P(A \cup B) = P(A) + P(B) - P(AB)$
+    \item \textbf{Total Probability Rule:} For mutually exclusive and exhaustive events $S_1, S_2, \dots, S_n$:
+    \begin{equation}
+        P(A) = \sum_{i=1}^n P(A|S_i) \cdot P(S_i)
+    \end{equation}
+\end{itemize}
+
+\subsection{Bayes' Theorem Formulation}
+
+\begin{theorybox}{Bayes' Theorem for Updating Prior Probabilities}
+\begin{equation}
+    P(\text{Event}|\text{Information}) = \frac{P(\text{Information}|\text{Event}) \times P(\text{Event})}{P(\text{Information})}
+\end{equation}
+Expanding the denominator via the Total Probability Rule:
+\begin{equation}
+    P(E|I) = \frac{P(I|E) \cdot P(E)}{P(I|E) \cdot P(E) + P(I|E^c) \cdot P(E^c)}
+\end{equation}
+Where $P(E)$ is the prior probability, $P(I|E)$ is the likelihood, and $P(E|I)$ is the revised posterior probability.
+\end{theorybox}
+
+\section{Sampling, Central Limit Theorem \& Estimation}
+
+\subsection{The Central Limit Theorem (CLT)}
+
+\begin{theorybox}{The Central Limit Theorem Axiom}
+For any population distribution with mean $\mu$ and finite variance $\sigma^2$, the sampling distribution of the sample mean $\bar{X}$ computed from random samples of size $n$ approaches a \textbf{normal distribution} with mean $\mu$ and variance $\sigma^2 / n$ as sample size $n$ becomes sufficiently large ($n \ge 30$), regardless of the shape of the underlying population distribution:
+\begin{equation}
+    \bar{X} \sim \mathcal{N}\left(\mu, \frac{\sigma^2}{n}\right) \quad \text{as } n \to \infty
+\end{equation}
+\textbf{Standard Error of the Sample Mean:}
+\begin{equation}
+    \sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}} \quad \text{or estimated as} \quad s_{\bar{X}} = \frac{s}{\sqrt{n}}
+\end{equation}
+\end{theorybox}
+
+\subsection{Confidence Interval Construction}
+
+\begin{align}
+    \text{Confidence Interval} &= \bar{X} \pm (\text{Critical Value}) \times (\text{Standard Error}) \\[3pt]
+    \text{Known Variance } \sigma^2 &: \quad \bar{X} \pm z_{\alpha/2} \left( \frac{\sigma}{\sqrt{n}} \right) \\[3pt]
+    \text{Unknown Variance, Normal Pop., } n < 30 &: \quad \bar{X} \pm t_{\alpha/2, df=n-1} \left( \frac{s}{\sqrt{n}} \right)
+\end{align}
+
+\section{Hypothesis Testing: The Complete Decision Engine}
+
+Hypothesis testing provides a statistical framework for evaluating population parameters using sample statistics.
+
+\subsection{The Four-Quadrant Decision Matrix (Type I vs.\ Type II Error)}
+
+\begin{center}
+\small
+\begin{tabularx}{0.88\linewidth}{|l|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Decision $\backslash$ Truth} & \textbf{Null Hypothesis $H_0$ is True} & \textbf{Null Hypothesis $H_0$ is False} \\
+\hline
+\textbf{Do Not Reject $H_0$} & Correct Decision ($1 - \alpha$) & \textbf{Type II Error ($\beta$)} \\
+\hline
+\textbf{Reject $H_0$} & \textbf{Type I Error ($\alpha$ -- Significance Level)} & Correct Decision ($1 - \beta$ -- \textbf{Power of Test}) \\
+\hline
+\end{tabularx}
+\end{center}
+
+\subsection{Master Test Selection Matrix}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|C|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Hypothesis Objective} & \textbf{Population Condition} & \textbf{Sample Size / Variance} & \textbf{Appropriate Test Statistic} \\
+\hline
+\textbf{Single Mean} & Normal distribution & $\sigma^2$ Known & $z = \frac{\bar{X} - \mu_0}{\sigma / \sqrt{n}}$ \\
+\hline
+\textbf{Single Mean} & Normal or Non-Normal ($n \ge 30$) & $\sigma^2$ Unknown & $t = \frac{\bar{X} - \mu_0}{s / \sqrt{n}}$ with $df = n - 1$ \\
+\hline
+\textbf{Difference Between Two Means} & Independent samples, normal & $\sigma_1^2 = \sigma_2^2$ Unknown & Pooled $t$-test with $df = n_1 + n_2 - 2$ \\
+\hline
+\textbf{Mean of Differences} & Dependent / Paired samples & Normal differences & Paired $t$-test: $t = \frac{\bar{d} - \mu_{d0}}{s_d / \sqrt{n}}$ with $df = n - 1$ \\
+\hline
+\textbf{Single Variance} & Normal distribution & Testing $\sigma^2 = \sigma_0^2$ & Chi-Square test: $\chi^2 = \frac{(n-1)s^2}{\sigma_0^2}$ with $df = n - 1$ \\
+\hline
+\textbf{Equality of Two Variances} & Independent normal populations & Testing $\sigma_1^2 = \sigma_2^2$ & $F$-test: $F = \frac{s_1^2}{s_2^2}$ ($s_1^2 \ge s_2^2$) with $df_1 = n_1 - 1, df_2 = n_2 - 1$ \\
+\hline
+\end{tabularx}
+
+\subsection{Parametric vs.\ Non-Parametric Tests}
+
+\begin{matrixbox}{Non-Parametric Statistical Inference}
+When distributional assumptions (e.g., normality) are severely violated or data is ranked/ordinal:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Spearman Rank Correlation:} Tests monotonic relationship between two ranked variables, robust to extreme outliers.
+    \item \textbf{Wilcoxon Signed-Rank Test:} Non-parametric alternative to the paired $t$-test.
+    \item \textbf{Mann-Whitney $U$ Test:} Non-parametric alternative to the independent two-sample $t$-test.
+\end{itemize}
+\end{matrixbox}
+
+\section{Simple Linear Regression: OLS Derivation \& ANOVA Diagnostics}
+
+Simple linear regression models the relationship between a dependent variable $Y$ and an independent variable $X$:
+\begin{equation}
+    Y_i = b_0 + b_1 X_i + \epsilon_i
+\end{equation}
+
+\subsection{Ordinary Least Squares (OLS) Estimator Derivation}
+
+\begin{proofbox}{Derivation of OLS Normal Equations}
+The OLS criterion minimizes the Sum of Squared Errors:
+\begin{equation*}
+    \min_{b_0, b_1} SSE = \sum_{i=1}^n \epsilon_i^2 = \sum_{i=1}^n (Y_i - b_0 - b_1 X_i)^2
+\end{equation*}
+Setting partial derivatives with respect to $b_0$ and $b_1$ to zero:
+\begin{align*}
+    \frac{\partial SSE}{\partial b_0} &= -2 \sum (Y_i - b_0 - b_1 X_i) = 0 \implies \sum Y_i = n b_0 + b_1 \sum X_i \implies \mathbf{b_0 = \bar{Y} - b_1 \bar{X}} \\[4pt]
+    \frac{\partial SSE}{\partial b_1} &= -2 \sum X_i (Y_i - b_0 - b_1 X_i) = 0
+\end{align*}
+Substituting $b_0 = \bar{Y} - b_1 \bar{X}$ into the second equation yields:
+\begin{equation}
+    \mathbf{b_1 = \frac{\sum (X_i - \bar{X})(Y_i - \bar{Y})}{\sum (X_i - \bar{X})^2} = \frac{\text{Cov}(X, Y)}{s_X^2} = r_{X,Y} \left( \frac{s_Y}{s_X} \right)}
+\end{equation}
+\end{proofbox}
+
+\subsection{ANOVA Partitioning \& Goodness of Fit ($R^2$)}
+
+Total variation in $Y$ is partitioned into explained and unexplained components:
+\begin{align*}
+    \text{\textbf{Total Sum of Squares (SST)}} &= \text{\textbf{Regression Sum of Squares (SSR)}} + \text{\textbf{Sum of Squared Errors (SSE)}} \\[4pt]
+    \sum (Y_i - \bar{Y})^2 &= \sum (\hat{Y}_i - \bar{Y})^2 + \sum (Y_i - \hat{Y}_i)^2 \\[4pt]
+    \text{\textbf{Goodness of Fit:}} \quad R^2 &= \frac{SSR}{SST} = 1 - \frac{SSE}{SST} = (r_{X,Y})^2
+\end{align*}
+The \textbf{Standard Error of the Estimate (SEE)} measures the standard deviation of residuals:
+\begin{align*}
+    SEE &= \sqrt{\frac{SSE}{n - 2}}
+\end{align*}
+\textbf{$F$-Test for Overall Regression Model Significance:}
+\begin{equation}
+    F = \frac{\text{Mean Square Regression (MSR)}}{\text{Mean Square Error (MSE)}} = \frac{SSR / 1}{SSE / (n - 2)} \quad \text{with } df_1 = 1, df_2 = n - 2
+\end{equation}
+In a simple linear regression, $F = t_{b_1}^2$.
+
+\section{Big Data, Machine Learning \& Resampling Techniques}
+
+\subsection{Machine Learning Taxonomy}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.0cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{ML Paradigm} & \textbf{Core Methodology \& Target Function} & \textbf{Primary Financial Applications} \\
+\hline
+\textbf{Supervised Learning} & Algorithm trains on labeled input-output pairs ($X, Y$) to predict future continuous targets (\textbf{Regression}) or categorical labels (\textbf{Classification}). & Credit default prediction, earnings forecasting, algorithmic price momentum signals. \\
+\hline
+\textbf{Unsupervised Learning} & Algorithm detects hidden patterns, clusters, or dimensionality reductions in unlabeled data ($X$). & Customer segmentation, asset cluster analysis, Principal Component Analysis (PCA) for yield curves. \\
+\hline
+\textbf{Deep Learning (Neural Networks)} & Multi-layered artificial neural networks with non-linear activation functions capturing complex hierarchical representations. & Natural Language Processing (NLP) of central bank speeches and 10-K filings, algorithmic market execution. \\
+\hline
+\textbf{Reinforcement Learning} & Agent learns optimal decision policy through trial-and-error interactions with an environment to maximize cumulative reward. & Dynamic portfolio rebalancing, optimal trade execution scheduling to minimize market impact. \\
+\hline
+\end{tabularx}
+
+\subsection{Resampling Methods \& Simulation}
+
+\begin{theorybox}{Resampling \& Simulation Mechanics}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Bootstrap Resampling:} Repeatedly draws samples of size $n$ \textbf{with replacement} from the original sample dataset to estimate standard errors and confidence intervals without making parametric distributional assumptions.
+    \item \textbf{Jackknife Resampling:} Systematically recomputes statistics by omitting one observation at a time ($n$ samples of size $n-1$). Deterministic; used to reduce estimator bias.
+    \item \textbf{Monte Carlo Simulation:} Generates thousands of simulated future paths using specified probability distributions and pseudo-random numbers to model complex derivatives and portfolio terminal wealth distributions.
+    \item \textbf{Historical Simulation:} Re-runs historical asset price shocks directly against current portfolio holdings. Eliminates distributional assumptions but assumes history will repeat.
+\end{itemize}
+\end{theorybox}
+
+\newpage
+
+
+
+\chapter{Economics: Microeconomic Theory, Macro Dynamics \& Currency Parity}
+
+\section{Consumer Demand, Elasticities \& Surplus Economics}
+
+\subsection{Price, Income \& Cross-Price Elasticities of Demand}
+
+\begin{theorybox}{The Complete Suite of Demand Elasticities}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Own-Price Elasticity of Demand ($\epsilon_p$):}
+    \begin{equation}
+        \epsilon_p = \frac{\% \Delta Q_d}{\% \Delta P} = \left( \frac{\partial Q_d}{\partial P} \right) \left( \frac{P}{Q_d} \right)
+    \end{equation}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item If $|\epsilon_p| > 1$: \textbf{Elastic}. Price cut increases total revenue ($\frac{\partial TR}{\partial P} < 0$).
+        \item If $|\epsilon_p| = 1$: \textbf{Unit Elastic}. Total revenue is maximized ($\frac{\partial TR}{\partial P} = 0$).
+        \item If $|\epsilon_p| < 1$: \textbf{Inelastic}. Price hike increases total revenue ($\frac{\partial TR}{\partial P} > 0$).
+    \end{itemize}
+
+    \item \textbf{Income Elasticity of Demand ($\epsilon_I$):}
+    \begin{equation}
+        \epsilon_I = \frac{\% \Delta Q_d}{\% \Delta I} = \left( \frac{\partial Q_d}{\partial I} \right) \left( \frac{I}{Q_d} \right)
+    \end{equation}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item Normal Goods ($\epsilon_I > 0$): Demand rises with income (Luxury if $\epsilon_I > 1$; Necessity if $0 < \epsilon_I \le 1$).
+        \item Inferior Goods ($\epsilon_I < 0$): Demand falls as income rises.
+    \end{itemize}
+
+    \item \textbf{Cross-Price Elasticity of Demand ($\epsilon_{xy}$):}
+    \begin{equation}
+        \epsilon_{xy} = \frac{\% \Delta Q_{d,x}}{\% \Delta P_y} = \left( \frac{\partial Q_{d,x}}{\partial P_y} \right) \left( \frac{P_y}{Q_{d,x}} \right)
+    \end{equation}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item Substitutes ($\epsilon_{xy} > 0$): Higher price for good $Y$ increases demand for good $X$.
+        \item Complements ($\epsilon_{xy} < 0$): Higher price for good $Y$ decreases demand for good $X$.
+    \end{itemize}
+\end{enumerate}
+\end{theorybox}
+
+\subsection{Consumer Surplus, Producer Surplus \& Deadweight Loss}
+
+In competitive equilibrium without government distortion, total economic surplus (Consumer Surplus $+$ Producer Surplus) is maximized:
+\begin{align*}
+    \text{\textbf{Consumer Surplus (CS)}} &= \int_0^{Q^*} [P(Q) - P^*] \, dQ \\[3pt]
+    \text{\textbf{Producer Surplus (PS)}} &= \int_0^{Q^*} [P^* - MC(Q)] \, dQ
+\end{align*}
+
+\begin{matrixbox}{Market Interventions \& Deadweight Loss (DWL)}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Price Ceiling (Binding below $P^*$):} Creates persistent shortage ($Q_d > Q_s$), generates deadweight loss, causes non-price rationing and black markets.
+    \item \textbf{Price Floor (Binding above $P^*$):} Creates persistent surplus ($Q_s > Q_d$), generates deadweight loss (e.g., minimum wage unemployment).
+    \item \textbf{Tariffs and Import Quotas:} Elevate domestic prices above world price $P_w$. Domestic producer surplus expands, consumer surplus contracts by a greater amount, generating net welfare loss:
+    \begin{equation}
+        \text{Deadweight Loss} = \text{Production Distortion Loss} + \text{Consumption Distortion Loss}
+    \end{equation}
+    Tariffs transfer revenue to the domestic government, whereas quotas transfer quota rents to foreign exporters unless rights are auctioned.
+\end{itemize}
+\end{matrixbox}
+
+\subsection{Substitution and Income Effects: Normal, Inferior \& Giffen Goods}
+
+When the price of good $X$ decreases:
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Substitution Effect:} Always positive (consumer buys more of the relatively cheaper good).
+    \item \textbf{Income Effect:} Increased purchasing power:
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Normal Good:} Income effect reinforces substitution effect $\implies Q_d$ surges strongly.
+        \item \textbf{Ordinary Inferior Good:} Income effect is negative but weaker than substitution effect $\implies Q_d$ still increases net.
+        \item \textbf{Giffen Good:} Negative income effect is so potent it overwhelms the positive substitution effect $\implies$ demand curve slopes \textbf{upward} ($\frac{\partial Q_d}{\partial P} > 0$).
+        \item \textbf{Veblen Good:} Demand rises with price due to conspicuous consumption / status signaling (not rooted in utility-maximizing consumer choice axioms).
+    \end{itemize}
+\end{enumerate}
+
+\section{Firm Cost Curves \& Breakeven / Shutdown Theorems}
+
+\subsection{Cost Structure Mathematics}
+
+\begin{align}
+    \text{Total Cost (TC)} &= \text{Total Fixed Cost (TFC)} + \text{Total Variable Cost (TVC)} \\[3pt]
+    \text{Average Total Cost (ATC)} &= \frac{TC}{Q} = \frac{TFC}{Q} + \frac{TVC}{Q} = AFC + AVC \\[3pt]
+    \text{Marginal Cost (MC)} &= \frac{\partial TC}{\partial Q} = \frac{\partial TVC}{\partial Q}
+\end{align}
+\textit{Mathematical Property:} The $MC$ curve intersects both $AVC$ and $ATC$ at their respective \textbf{minimum points}.
+
+\subsection{The Breakeven \& Shutdown Decisions}
+
+\begin{matrixbox}{Operational Breakeven vs.\ Shutdown Decision Matrix}
+\begin{center}
+\begin{tabularx}{0.95\linewidth}{|C|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Price Regime} & \textbf{Short-Run Operational Decision} & \textbf{Long-Run Strategic Decision} \\
+\hline
+$P \ge \text{ATC}$ & Operate at economic profit ($P > \text{ATC}$) or normal profit ($P = \text{ATC}$). & Expand capacity or stay in industry; new entrants arrive if $P > \text{ATC}$. \\
+\hline
+$\text{AVC} \le P < \text{ATC}$ & \textbf{Continue operating in short run.} Revenue covers all variable costs and contributes toward fixed costs. & \textbf{Exit industry in long run} when fixed contracts expire. \\
+\hline
+$P < \text{AVC}$ & \textbf{Shut down operations immediately.} Operating adds operating losses on top of fixed costs. & \textbf{Liquidate assets} and exit immediately. \\
+\hline
+\end{tabularx}
+\end{center}
+\end{matrixbox}
+
+\section{The Four Classic Market Structures}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.5cm}|C|C|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Dimension} & \textbf{Perfect Competition} & \textbf{Monopolistic Competition} & \textbf{Oligopoly} & \textbf{Monopoly} \\
+\hline
+\textbf{Number of Sellers} & Infinite; price takers & Many; price searchers & Few interdependent firms & Single dominant producer \\
+\hline
+\textbf{Product Differentiation} & Perfectly homogeneous & Differentiated (branding, quality) & Homogeneous or differentiated & Completely unique, no close substitutes \\
+\hline
+\textbf{Barriers to Entry} & None; frictionless entry/exit & Low; easy entry & Significant (economies of scale, capex) & Insurmountable (patents, natural franchise) \\
+\hline
+\textbf{Pricing Power} & Zero ($P = MR = MC$) & Low to moderate ($P > MC$) & High (strategic pricing) & Very high ($MR = MC < P$) \\
+\hline
+\textbf{Long-Run Economic Profit} & Zero ($P = \min ATC$) & Zero ($P = ATC$ tangent) & Positive or zero & Positive (sustained abnormal profits) \\
+\hline
+\end{tabularx}
+
+\subsection{Oligopoly Models: Kinked Demand, Cournot \& Bertrand}
+
+\begin{theorybox}{Core Analytical Models of Oligopoly}
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Kinked Demand Curve Model (Sweezy):}
+    Firms assume rivals will \textbf{match price decreases} (inelastic demand for price cuts) but \textbf{ignore price increases} (elastic demand for price hikes). This produces a kink in the demand curve and a vertical discontinuity in the marginal revenue curve, explaining price rigidity.
+    \item \textbf{Cournot Duopoly Model:}
+    Firms compete on \textbf{output quantity} simultaneously, treating rival output as fixed. Equilibrium output lies between monopoly and perfect competition:
+    \begin{equation}
+        Q_{\text{Cournot}} = \frac{N}{N + 1} Q_{\text{competitive}}
+    \end{equation}
+    \item \textbf{Bertrand Duopoly Model:}
+    Firms produce homogeneous goods and compete on \textbf{price}. Aggressive price-undercutting continues until price equals marginal cost ($P = MC$), replicating the perfectly competitive outcome even with only two firms.
+    \item \textbf{Natural Monopoly Regulation:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textit{Marginal Cost Pricing ($P = MC$):} Socially optimal, but forces natural monopoly into negative profit; requires state subsidies.
+        \item \textit{Average Cost Pricing ($P = ATC$):} Most common regulatory compromise; earns normal economic profit without subsidies.
+    \end{itemize}
+\end{itemize}
+\end{theorybox}
+
+\section{Aggregate Output, Economic Growth \& Business Cycles}
+
+\subsection{GDP Accounting Framework}
+
+\begin{align}
+    \text{\textbf{Expenditure Approach:}} \quad GDP &= C + I + G + (X - M) \\[3pt]
+    \text{\textbf{Income Approach:}} \quad GDP &= \text{Compensation of Employees} + \text{Gross Operating Surplus} \nonumber \\
+    &\quad + \text{Gross Mixed Income} + \text{Taxes less Subsidies on Production}
+\end{align}
+\textbf{The Fundamental Macroeconomic Savings-Investment Identity:}
+\begin{equation}
+    (S - I) \equiv (G - T) + (X - M) \quad \iff \quad (X - M) = (S - I) + (T - G)
+\end{equation}
+This identity demonstrates that a trade deficit ($X < M$) must be financed by a shortfall of domestic private savings relative to investment ($S < I$) or a government fiscal deficit ($G > T$).
+
+\subsection{Aggregate Demand (AD) and Aggregate Supply (AS) Dynamics}
+
+\begin{matrixbox}{Equilibrium Macroeconomic Gaps}
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Recessionary Gap:} Real GDP falls below Potential GDP ($Y < Y_{\text{potential}}$). High cyclical unemployment puts downward pressure on wages. In the long run, short-run AS shifts rightward to restore full employment at a lower price level.
+    \item \textbf{Inflationary Gap:} Real GDP temporarily exceeds Potential GDP ($Y > Y_{\text{potential}}$). Severe resource constraints and labor shortages drive up input wages, shifting SRAS leftward back to long-run potential GDP at a higher price level.
+    \item \textbf{Stagflation:} Caused by a sudden negative supply shock (e.g., sharp surge in energy prices) shifting SRAS leftward. Real GDP falls while the price level surges simultaneously (recession combined with inflation). Extremely difficult for central banks to manage.
+\end{itemize}
+\end{matrixbox}
+
+\section{Fiscal and Monetary Policy Frameworks}
+
+\subsection{Monetary Policy: Multipliers \& Central Bank Operations}
+
+\begin{theorybox}{Money Multiplier \& Transmission Mechanism}
+\begin{equation}
+    \text{\textbf{Money Multiplier}} = \frac{1}{\text{Reserve Requirement Ratio (RRR)}}
+\end{equation}
+\textbf{The Neutral Interest Rate:}
+\begin{equation}
+    r_{\text{neutral}} = \text{Long-Term Trend Real GDP Growth Rate} + \text{Target Inflation Rate}
+\end{equation}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt]
+    \item Policy Rate $> r_{\text{neutral}}$: \textbf{Contractionary Monetary Policy}.
+    \item Policy Rate $< r_{\text{neutral}}$: \textbf{Expansionary Monetary Policy}.
+\end{itemize}
+\textbf{Monetary Transmission Channels:}
+1. Interest Rate Channel $\implies$ 2. Bank Lending Channel $\implies$ 3. Asset Price / Wealth Channel $\implies$ 4. Exchange Rate Channel.
+\end{theorybox}
+
+\subsection{Fiscal Policy: Multipliers \& Ricardian Equivalence}
+
+\begin{theorybox}{Fiscal Multiplier Formulations}
+Let $c$ be the Marginal Propensity to Consume (MPC) and $t$ be the Marginal Tax Rate:
+\begin{align}
+    \text{\textbf{Fiscal Spending Multiplier}} &= \frac{1}{1 - c(1 - t)} \\[4pt]
+    \text{\textbf{Balanced Budget Multiplier}} &= 1.0
+\end{align}
+\textbf{Ricardian Equivalence Proposition:}
+Tax cuts financed by issuing sovereign debt do not stimulate aggregate consumption. Rational forward-looking households anticipate that current deficits necessitate future tax increases; they save 100\% of the tax cut to pay future taxes, completely neutralizing the fiscal stimulus.
+\end{theorybox}
+
+\section{International Trade \& Foreign Exchange Parity Relations}
+
+\subsection{Exchange Rate Quotation Conventions}
+
+In the quote convention $A/B$ (Price Currency / Base Currency):
+\begin{equation*}
+    S_{A/B} \implies \text{Number of units of Currency } A \text{ required to buy 1 unit of Currency } B
+\end{equation*}
+
+\subsection{The Suite of FX Parity Relationships}
+
+\begin{theorybox}{International Parity Conditions}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Covered Interest Rate Parity (CIRP -- Enforced by Arbitrage):}
+    \begin{equation}
+        F_{A/B} = S_{A/B} \left[ \frac{1 + r_A}{1 + r_B} \right] \approx S_{A/B} \left[ 1 + (r_A - r_B) \right]
+    \end{equation}
+    The forward premium or discount exactly offsets the interest rate differential. The currency with the higher interest rate trades at a forward discount.
+
+    \item \textbf{Uncovered Interest Rate Parity (UIRP):}
+    \begin{equation}
+        E(S_{A/B, T}) = S_{A/B} \left[ \frac{1 + r_A}{1 + r_B} \right]^T \implies \% \Delta S_{A/B}^e \approx r_A - r_B
+    \end{equation}
+    Assumes investors are risk-neutral. If UIRP fails empirically, investors exploit the \textbf{FX Carry Trade} (borrowing in low-yielding funding currency to invest in high-yielding target currency).
+
+    \item \textbf{Relative Purchasing Power Parity (Relative PPP):}
+    \begin{equation}
+        \% \Delta S_{A/B} \approx \pi_A - \pi_B
+    \end{equation}
+    Over multi-year horizons, the currency of the country with higher inflation ($\pi_A$) depreciates relative to the currency of the low-inflation country.
+
+    \item \textbf{International Fisher Effect (IFE):}
+    Combining Relative PPP and the Fisher Effect ($r_{\text{nominal}} \approx r_{\text{real}} + \pi$):
+    \begin{equation}
+        E(\% \Delta S_{A/B}) \approx r_A - r_B
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\newpage
+
+
+
+\chapter{Financial Statement Analysis: Mechanics, Reporting Standards \& Quality}
+
+\section{The Conceptual Framework of Financial Reporting}
+
+The primary objective of financial reporting is to provide financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity.
+
+\subsection{Qualitative Characteristics of Useful Financial Information}
+
+Under both IFRS and US GAAP, the qualitative framework establishes two hierarchy tiers:
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Fundamental Qualitative Characteristics:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Relevance:} Information possesses predictive value, confirmatory value, or both, and is material in magnitude.
+        \item \textbf{Faithful Representation:} Complete, neutral, and free from error. Substance over form governs transactions.
+    \end{itemize}
+    \item \textbf{Enhancing Qualitative Characteristics:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Comparability:} Allows users to identify similarities and differences across firms and across time.
+        \item \textbf{Verifiability:} Different knowledgeable and independent observers can reach consensus.
+        \item \textbf{Timeliness:} Information is available to decision-makers in time to influence decisions.
+        \item \textbf{Understandability:} Classifying, characterizing, and presenting information clearly.
+    \end{itemize}
+\end{enumerate}
+
+\section{Financial Statement Architecture \& Mechanical Linkages}
+
+\begin{theorybox}{The Accounting Equation \& Structural Cross-Linkages}
+\begin{align*}
+    \text{\textbf{Assets}} &= \text{\textbf{Liabilities}} + \text{\textbf{Owners' Equity}} \\[4pt]
+    \text{\textbf{Ending Retained Earnings}} &= \text{\textbf{Beginning Retained Earnings}} + \text{\textbf{Net Income}} - \text{\textbf{Dividends Declared}}
+\end{align*}
+\textbf{The Statement Linkage Cycle:}
+\begin{enumerate}[leftmargin=1.2em, itemsep=2pt]
+    \item The \textbf{Income Statement} measures revenues and expenses over the accounting period to determine Net Income.
+    \item \textbf{Net Income} flows into the \textbf{Statement of Cash Flows} as the starting point of Operating Cash Flow (CFO) under the indirect method, and simultaneously flows into the \textbf{Balance Sheet} within Retained Earnings.
+    \item Non-owner changes in equity bypass Net Income and enter \textbf{Other Comprehensive Income (OCI)}: Pension liability adjustments, Unrealized gains/losses on available-for-sale/FVOCI debt securities, Foreign currency translation adjustments, and Cash flow hedge derivatives.
+    \item The net change in cash across CFO, CFI, and CFF reconciles the beginning and ending Cash balances on the Balance Sheet.
+\end{enumerate}
+\end{theorybox}
+
+\section{Revenue Recognition: The IFRS 15 / ASC 606 5-Step Model}
+
+Both standard setters enforce a unified, contract-based 5-step model for revenue recognition:
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Step 1: Identify the Contract with a Customer:} A contract exists if commercial substance is present and collectibility is probable.
+    \item \textbf{Step 2: Identify Distinct Performance Obligations:} A promised good or service is distinct if the customer can benefit from it on its own and it is separately identifiable from other promises in the contract.
+    \item \textbf{Step 3: Determine the Transaction Price:} The amount of consideration the entity expects to receive, adjusted for variable consideration (refunds, discounts), financing components, and non-cash consideration.
+    \item \textbf{Step 4: Allocate the Transaction Price:} Allocated to each distinct performance obligation based on relative \textbf{standalone selling prices}.
+    \item \textbf{Step 5: Recognize Revenue When Performance Obligations are Satisfied:} Revenue is recognized when control of the asset is transferred to the customer, either \textbf{over time} (if customer receives benefits as work proceeds) or at a \textbf{point in time}.
+\end{enumerate}
+
+\section{Earnings Per Share (EPS): Basic, Diluted \& Anti-Dilution Rules}
+
+\subsection{Basic EPS Formulation}
+
+\begin{align}
+    \text{\textbf{Basic EPS}} &= \frac{\text{Net Income} - \text{Preferred Dividends}}{\text{Weighted Average Number of Common Shares Outstanding (WACS)}}
+\end{align}
+\textit{Weighting Mechanics:} Stock splits and stock dividends are applied \textbf{retroactively} to the beginning of the year (or share issue date), regardless of when they occur during the year.
+
+\subsection{Diluted EPS: Treasury Stock Method \& If-Converted Method}
+
+Diluted EPS reflects the potential dilution that could occur if securities or other contracts to issue common stock were exercised or converted:
+\begin{equation}
+    \text{\textbf{Diluted EPS}} = \frac{(\text{Net Income} - \text{Preferred Div}) + \text{Convertible Preferred Div} + \text{Convertible Debt Int}(1 - t)}{\text{WACS} + \Delta \text{Shares}_{\text{options/warrants}} + \Delta \text{Shares}_{\text{conv preferred}} + \Delta \text{Shares}_{\text{conv debt}}}
+\end{equation}
+
+\begin{matrixbox}{Dilution Testing Procedures}
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Stock Options and Warrants (Treasury Stock Method):}
+    Options are dilutive if Exercise Price ($X$) $<$ Average Market Price ($\bar{P}$). The hypothetical proceeds from option exercise are assumed to repurchase common shares in the open market:
+    \begin{equation}
+        \Delta \text{Shares} = \text{Options} \times \left( 1 - \frac{X}{\bar{P}} \right)
+    \end{equation}
+    \item \textbf{Convertible Securities (If-Converted Method):}
+    Assumes conversion at the beginning of the period. For convertible debt, add back after-tax interest expense $\text{Interest}(1 - t)$ to the numerator and add converted shares to denominator.
+    \item \textbf{Anti-Dilution Rule:}
+    If inclusion of a potentially dilutive security increases EPS (or reduces loss per share), the security is \textbf{anti-dilutive} and must be \textbf{excluded} from the calculation of Diluted EPS.
+\end{itemize}
+\end{matrixbox}
+
+\section{Cash Flow Statement Modeling: Direct, Indirect, FCFF \& FCFE}
+
+\subsection{Cash Flow Classification Differences: IFRS vs.\ US GAAP}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Cash Flow Stream} & \textbf{IFRS Standard Treatment} & \textbf{US GAAP Standard Treatment} \\
+\hline
+\textbf{Interest Received} & Operating (CFO) or Investing (CFI) & Operating (CFO) strictly \\
+\hline
+\textbf{Dividends Received} & Operating (CFO) or Investing (CFI) & Operating (CFO) strictly \\
+\hline
+\textbf{Interest Paid} & Operating (CFO) or Financing (CFF) & Operating (CFO) strictly \\
+\hline
+\textbf{Dividends Paid} & Operating (CFO) or Financing (CFF) & Financing (CFF) strictly \\
+\hline
+\textbf{Taxes Paid} & Operating (CFO) unless tied to CFI/CFF & Operating (CFO) strictly \\
+\hline
+\end{tabularx}
+
+\subsection{Free Cash Flow to Firm (FCFF) \& Free Cash Flow to Equity (FCFE)}
+
+\begin{theorybox}{Master Cash Flow Derivation Suite}
+\begin{align}
+    \text{\textbf{FCFF from CFO:}} \quad \text{FCFF} &= \text{CFO} + \text{Interest Paid} \times (1 - t) - \text{FCInv} \\[4pt]
+    \text{\textbf{FCFF from Net Income:}} \quad \text{FCFF} &= \text{NI} + \text{NCC} + \text{Interest Paid} \times (1 - t) - \text{FCInv} - \text{WCInv} \\[4pt]
+    \text{\textbf{FCFF from EBIT:}} \quad \text{FCFF} &= \text{EBIT} \times (1 - t) + \text{Depr} - \text{FCInv} - \text{WCInv} \\[4pt]
+    \text{\textbf{FCFE from FCFF:}} \quad \text{FCFE} &= \text{FCFF} - \text{Interest Paid} \times (1 - t) + \text{Net Borrowing} \\[4pt]
+    \text{\textbf{FCFE from CFO:}} \quad \text{FCFE} &= \text{CFO} - \text{FCInv} + \text{Net Borrowing}
+\end{align}
+Where $\text{FCInv} = \text{Gross Capital Expenditures}$, $\text{WCInv} = \Delta \text{Non-Cash Working Capital}$, and $\text{Net Borrowing} = \text{Debt Issued} - \text{Debt Repaid}$.
+\end{theorybox}
+
+\section{Inventory Analysis: FIFO vs.\ LIFO Dynamics \& Reserve Conversions}
+
+\subsection{Financial Statement Dynamics Under Rising Prices \& Stable/Rising Quantities}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|C|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Financial Statement Metric} & \textbf{FIFO (First-In, First-Out)} & \textbf{LIFO (Last-In, First-Out)} & \textbf{Economic Intuition} \\
+\hline
+\textbf{Ending Inventory (BS)} & \textbf{Higher} & Lower & FIFO reflects current replacement costs on balance sheet. \\
+\hline
+\textbf{Cost of Goods Sold (IS)} & Lower & \textbf{Higher} & LIFO matches current higher replacement costs against revenues. \\
+\hline
+\textbf{Gross Margin \& Net Income} & \textbf{Higher} & Lower & FIFO exhibits phantom paper profits due to older cost bases. \\
+\hline
+\textbf{Income Taxes Paid} & \textbf{Higher} & Lower & LIFO creates real cash tax savings during inflationary regimes. \\
+\hline
+\textbf{Operating Cash Flow (CFO)} & Lower & \textbf{Higher} & Lower cash taxes paid under LIFO directly boost CFO! \\
+\hline
+\end{tabularx}
+\textit{Important Regulatory Note:} IFRS strictly prohibits the use of LIFO. US GAAP permits LIFO under the \textbf{LIFO Conformity Rule}: if LIFO is used for tax purposes, it must also be used for financial reporting.
+
+\subsection{LIFO Reserve Conversion Equations}
+
+The LIFO Reserve is the difference between inventory measured under FIFO and inventory reported under LIFO:
+\begin{align}
+    \text{\textbf{Inventory}}_{\text{FIFO}} &= \text{\textbf{Inventory}}_{\text{LIFO}} + \text{\textbf{LIFO Reserve}} \\[4pt]
+    \text{\textbf{COGS}}_{\text{FIFO}} &= \text{\textbf{COGS}}_{\text{LIFO}} - \Delta \text{\textbf{LIFO Reserve}} \\[4pt]
+    \text{\textbf{Net Income}}_{\text{FIFO}} &= \text{\textbf{Net Income}}_{\text{LIFO}} + \Delta \text{\textbf{LIFO Reserve}} \times (1 - t) \\[4pt]
+    \text{\textbf{Retained Earnings}}_{\text{FIFO}} &= \text{\textbf{Retained Earnings}}_{\text{LIFO}} + \text{\textbf{LIFO Reserve}} \times (1 - t)
+\end{align}
+
+\subsection{LIFO Liquidation Mechanics}
+
+A LIFO liquidation occurs when sales exceed purchases, causing older, lower-cost inventory layers to be liquidated and matched against current sales revenues:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Distortion:} Dramatically depresses COGS, artificially inflating gross margins, net income, and tax liabilities.
+    \item \textbf{Detection:} Identified in financial footnotes when the LIFO Reserve decreases during an inflationary period.
+\end{itemize}
+
+\section{Long-Lived Assets: Capitalization vs.\ Expensing \& Impairments}
+
+\subsection{Capitalization vs.\ Expensing Comparative Impact}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Financial Dimension} & \textbf{Capitalizing Costs (Balance Sheet Asset)} & \textbf{Expensing Costs (Income Statement)} \\
+\hline
+\textbf{Initial Year Net Income} & \textbf{Higher} (amortized over multiple years). & Lower (immediate full cost charge). \\
+\hline
+\textbf{Later Years Net Income} & Lower (burdened by ongoing depreciation). & \textbf{Higher} (no ongoing depreciation). \\
+\hline
+\textbf{Cash Flow from Operations} & \textbf{Higher} (cash outflow classified as CFI!). & Lower (cash outflow classified as CFO). \\
+\hline
+\textbf{Balance Sheet Equity} & \textbf{Higher} initially (higher initial retained earnings). & Lower initially. \\
+\hline
+\textbf{Income Statement Volatility} & Lower (smooth amortization over useful life). & Higher (lumpy periodic expensing). \\
+\hline
+\end{tabularx}
+
+\subsection{Asset Impairment: IFRS vs.\ US GAAP}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.0cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Dimension} & \textbf{IFRS Standard (IAS 36)} & \textbf{US GAAP Standard (ASC 360)} \\
+\hline
+\textbf{Impairment Test} & \textbf{One-Step Test:} Carrying value is compared directly against \textbf{Recoverable Amount}: \par
+$\text{Recoverable} = \max(\text{FV} - \text{Selling Costs}, \; \text{Value in Use})$. \par
+Value in use is the PV of expected future cash flows. & \textbf{Two-Step Test:}
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item \textbf{Step 1 (Recoverability):} Impaired if Carrying Value $>$ Sum of \textbf{Undiscounted} Future Cash Flows.
+    \item \textbf{Step 2 (Measurement):} Loss $= \text{Carrying Value} - \text{Fair Value}$.
+\end{itemize} \\
+\hline
+\textbf{Loss Reversals} & \textbf{Permitted} for assets held for use (up to depreciated historical cost basis). & \textbf{Prohibited} for assets held for use. (Permitted only for assets held for sale). \\
+\hline
+\end{tabularx}
+
+\section{Income Taxes: Deferred Tax Assets (DTA) \& Liabilities (DTL)}
+
+\subsection{Tax Base vs.\ Carrying Value Dynamics}
+
+\begin{theorybox}{DTA and DTL Creation Matrix}
+\begin{center}
+\begin{tabularx}{0.95\linewidth}{|C|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Balance Sheet Item} & \textbf{Carrying Value $>$ Tax Base} & \textbf{Carrying Value $<$ Tax Base} \\
+\hline
+\textbf{Asset} & \textbf{Deferred Tax Liability (DTL)} & \textbf{Deferred Tax Asset (DTA)} \\
+\hline
+\textbf{Liability} & \textbf{Deferred Tax Asset (DTA)} & \textbf{Deferred Tax Liability (DTL)} \\
+\hline
+\end{tabularx}
+\end{center}
+\begin{equation}
+    \text{Income Tax Expense (IS)} = \text{Taxes Payable (IRS)} + \Delta \text{DTL} - \Delta \text{DTA}
+\end{equation}
+\end{theorybox}
+
+\subsection{Valuation Allowance (US GAAP)}
+
+A Deferred Tax Asset must be evaluated for recoverability. Under US GAAP, if it is \textbf{more likely than not} ($> 50\%$ probability) that some or all of the DTA will not be realized through future taxable income, a \textbf{valuation allowance} (a contra-asset account reducing the DTA) is established, which immediately increases income tax expense and reduces net income.
+
+\section{Lease Accounting: IFRS 16 vs.\ US GAAP ASC 842}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.0cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Dimension} & \textbf{IFRS 16 (Single Lessee Model)} & \textbf{US GAAP ASC 842 (Dual Lessee Model)} \\
+\hline
+\textbf{Balance Sheet} & All leases (except short-term $<12$ months or low-value assets) recognize a \textbf{Right-of-Use (ROU) Asset} and a \textbf{Lease Liability}. & \textbf{Both} Finance and Operating leases recognize an ROU Asset and Lease Liability on the balance sheet. \\
+\hline
+\textbf{Income Statement} & Front-loaded total expense:
+$\text{Total Expense} = \text{Depreciation (ROU)} + \text{Interest Expense (Liability)}$. &
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item \textbf{Finance Lease:} Depreciation $+$ Interest (front-loaded).
+    \item \textbf{Operating Lease:} Single, straight-line lease expense (EBITDA is reduced!).
+\end{itemize} \\
+\hline
+\textbf{Cash Flow Statement} &
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item Principal repayment $\implies$ \textbf{CFF}.
+    \item Interest repayment $\implies$ \textbf{CFO} or \textbf{CFF}.
+\end{itemize} &
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item \textbf{Finance Lease:} Principal $\implies$ CFF; Interest $\implies$ CFO.
+    \item \textbf{Operating Lease:} Entire lease payment $\implies$ \textbf{CFO}.
+\end{itemize} \\
+\hline
+\end{tabularx}
+
+\section{Financial Reporting Quality \& Earnings Manipulation Warning Signs}
+
+\begin{trapbox}{The Financial Reporting Quality Spectrum \& Forensic Warning Signs}
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Reporting Quality Spectrum Hierarchy:}
+    \begin{enumerate}[leftmargin=1.2em, itemsep=2pt]
+        \item \textbf{Tier 1:} Compliant with GAAP/IFRS, High Earnings Quality (sustainable cash flows).
+        \item \textbf{Tier 2:} Compliant, but Low Earnings Quality (earnings management / non-sustainable).
+        \item \textbf{Tier 3:} Non-Compliant (accounting standard departures; misstated reports).
+        \item \textbf{Tier 4:} Outright Fraud (deliberate fictitious transactions and concealment).
+    \end{enumerate}
+    \item \textbf{Key Forensic Warning Signs of Aggressive Accounting:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Divergence between Net Income and CFO:} Net income growing rapidly while Operating Cash Flow stagnates or turns negative (surging uncollected accruals).
+        \item \textbf{Surging Days Sales Outstanding (DSO):} Faster growth in Accounts Receivable than Revenues, signaling aggressive revenue recognition (channel stuffing).
+        \item \textbf{Surging Days of Inventory on Hand (DOH):} Slower inventory turnover signaling obsolete inventory or premature cost capitalization.
+        \item \textbf{Frequent "Non-Recurring" Restructuring Charges:} Pushing ordinary recurring operational operating costs into non-operating below-the-line charges.
+        \item \textbf{Beneish M-Score Variables:} High Days' Sales in Receivables Index (DSRI), Gross Margin Index (GMI), Asset Quality Index (AQI), and Total Accruals to Total Assets (TATA) indicate elevated probability of earnings manipulation.
+    \end{itemize}
+\end{enumerate}
+\end{trapbox}
+
+\newpage
+
+
+
+\chapter{Corporate Issuers: Corporate Finance \& Governance}
+
+\section{Corporate Governance \& Stakeholder Mechanisms}
+
+Corporate governance encompasses the system of internal controls, policies, and market mechanisms by which corporations are directed and monitored. It resolves conflicts of interest inherent in the separation of corporate ownership and operational control.
+
+\subsection{Agency Theory \& Conflicting Interests}
+
+\begin{theorybox}{The Taxonomy of Corporate Agency Conflicts}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Shareholder vs.\ Manager (Principal--Agent Problem):} Managers may prioritize personal utility (executive perquisites, job security, empire building via value-destroying M\&A) over shareholder wealth maximization.
+    \item \textbf{Controlling vs.\ Minority Shareholders (Principal--Principal Problem):} In firms with concentrated ownership or dual-class share structures, controlling blockholders may expropriate wealth from minority holders via "tunneling" (related-party transactions at non-market prices).
+    \item \textbf{Shareholders vs.\ Creditors:} Equity holders, possessing asymmetric payoff structures (unlimited upside, limited liability downside), have an incentive to engage in \textbf{asset substitution} (investing in excessively risky projects) or issue additional debt of equal seniority, diluting existing debt value.
+    \item \textbf{Broader Stakeholder Conflicts:} Tensions between shareholders and employees, customers, suppliers, and communities regarding long-term environmental sustainability and human capital safety.
+\end{enumerate}
+\end{theorybox}
+
+\subsection{Shareholder Voting Systems: Straight vs.\ Cumulative Voting}
+
+\begin{theorybox}{Mechanics of Minority Shareholder Board Representation}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Straight Voting:} Each share receives one vote per open board seat. A majority shareholder holding 51\% of shares can elect 100\% of the board of directors.
+    \item \textbf{Cumulative Voting:} Shareholders can allocate their total votes (Shares $\times$ Open Seats) in any combination across candidates. This empowers minority shareholders to pool votes and secure board representation.
+    \item \textbf{Formula for Shares Required to Elect $k$ Directors:}
+    To guarantee election of $k$ directors on a board with $D$ total open seats and $N_{\text{shares}}$ total voting shares:
+    \begin{equation}
+        \text{\textbf{Shares Required}} = \left\lfloor \frac{k \times N_{\text{shares}}}{D + 1} \right\rfloor + 1
+    \end{equation}
+\end{itemize}
+\end{theorybox}
+
+\subsection{Internal \& External Governance Mechanisms}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.5cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Governance Pillar} & \textbf{Structural Mechanism \& Fiduciary Responsibilities} \\
+\hline
+\textbf{Board of Directors} & Fiduciary duty of loyalty (acting in good faith for the firm) and care (exercising prudent judgment). Must maintain a balance of independent executive vs.\ non-executive directors. Staggered boards (classified boards) deter hostile takeovers but insulate entrenched management. \\
+\hline
+\textbf{Audit Committee} & Composed entirely of independent, financially literate directors. Selects, compensates, and monitors external independent auditors; oversees internal accounting controls and financial reporting integrity. \\
+\hline
+\textbf{Compensation Committee} & Independent directors who design executive remuneration schemes aligning management with long-term shareholder value (equity-linked incentives, clawback provisions, multi-year vesting schedules). \\
+\hline
+\textbf{Nominations \& Governance} & Oversees board succession, director recruitment, board self-evaluations, and adherence to governance charters. \\
+\hline
+\textbf{External Takeover Market} & Threat of hostile takeover (proxy contest, tender offer) disciplines underperforming management. Anti-takeover defenses include poison pills (shareholder rights plans) and golden parachutes. \\
+\hline
+\textbf{Creditor Oversight} & Bond indentures and credit agreements incorporate affirmative covenants (maintaining minimum current ratio, insurance coverage) and negative covenants (restrictions on dividend payouts, leverage caps, asset sales). \\
+\hline
+\end{tabularx}
+
+\section{Capital Allocation: Principles, Project Types \& Decision Rules}
+
+Capital allocation is the process of allocating corporate financial resources to long-term investment projects.
+
+\subsection{Project Categorization \& Analytical Hurdles}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Replacement Projects to Maintain Business:} Minimal analysis required; routine decisions to maintain existing operations.
+    \item \textbf{Replacement Projects for Cost Reduction:} Detailed analysis required to estimate cost savings against obsolescence.
+    \item \textbf{Expansion Projects:} Involve high forecasting uncertainty regarding market demand and competitive entry.
+    \item \textbf{New Products and Services:} Highest uncertainty, requiring extensive cross-departmental financial projections.
+    \item \textbf{Mandatory Environmental / Regulatory Projects:} Non-revenue generating; evaluated to determine the lowest-cost compliance pathway.
+\end{itemize}
+
+\subsection{Fundamental Axioms of Capital Budgeting}
+
+\begin{matrixbox}{Five Inviolable Principles of Capital Allocation}
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Cash Flow Basis (Not Net Income):} Decisions are based strictly on after-tax cash flows. Non-cash accounting charges (e.g., depreciation) matter solely for their tax shield value ($t \cdot \text{Depr}$).
+    \item \textbf{Incremental Principle:} Evaluate only the difference in total corporate cash flows with the project versus without the project:
+    \begin{equation*}
+        \Delta CF_t = CF_{t,\text{with}} - CF_{t,\text{without}}
+    \end{equation*}
+    \item \textbf{Opportunity Costs Included:} Foregone cash flows from the next-best alternative must be charged as an outlay.
+    \item \textbf{Sunk Costs Excluded:} Unrecoverable past expenditures (e.g., pre-project feasibility studies) are economically irrelevant to future capital commitments.
+    \item \textbf{Financing Costs Excluded from Cash Flows:} Interest expense and debt repayments are explicitly excluded from operational cash flows; financing costs are captured entirely in the discount rate (WACC).
+\end{enumerate}
+\end{matrixbox}
+
+\subsection{Capital Budgeting Criteria Formulation}
+
+\begin{theorybox}{Core Capital Budgeting Evaluation Metrics}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Net Present Value (NPV):}
+    \begin{equation}
+        \text{NPV} = \sum_{t=0}^n \frac{CF_t}{(1 + r)^t} = -CF_0 + \sum_{t=1}^n \frac{CF_t}{(1 + r)^t}
+    \end{equation}
+    \textit{Criterion:} Accept if $\text{NPV} > 0$. NPV directly quantifies the nominal increase in total shareholder wealth.
+
+    \item \textbf{Internal Rate of Return (IRR):}
+    The discount rate that equates the present value of future cash inflows to initial outlay ($\text{NPV} = 0$):
+    \begin{equation}
+        \sum_{t=0}^n \frac{CF_t}{(1 + \text{IRR})^t} = 0
+    \end{equation}
+    \textit{Criterion:} Accept if $\text{IRR} > r$ (where $r$ is the required hurdle rate / WACC).
+
+    \item \textbf{Profitability Index (PI):}
+    \begin{equation}
+        \text{PI} = \frac{\text{PV of Future Cash Flows}}{\text{Initial Outlay}} = 1 + \frac{\text{NPV}}{CF_0}
+    \end{equation}
+    \textit{Criterion:} Accept if $\text{PI} > 1.0$. PI measures value created per dollar invested (crucial under capital rationing).
+\end{enumerate}
+\end{theorybox}
+
+\subsection{The NPV vs.\ IRR Conflict: Crossover Rates \& Reinvestment Assumptions}
+
+\begin{trapbox}{The Root Cause of Conflicting Project Rankings}
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Implicit Reinvestment Rate Assumption:}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{NPV Method:} Assumes intermediate cash flows are reinvested at the \textbf{cost of capital ($r$)}.
+        \item \textbf{IRR Method:} Assumes intermediate cash flows are reinvested at the \textbf{internal rate of return ($\text{IRR}$)}.
+    \end{itemize}
+    \item \textbf{Theoretical Rule of Primacy:} \textbf{NPV always takes absolute precedence} over IRR because NPV directly measures the expected change in total firm equity value.
+\end{itemize}
+\end{trapbox}
+
+\begin{proofbox}{Derivation of the Crossover Rate}
+The crossover rate is the discount rate $r^*$ at which two mutually exclusive projects ($A$ and $B$) produce identical NPVs:
+\begin{align*}
+    \text{NPV}_A(r^*) &= \text{NPV}_B(r^*) \implies \sum_{t=0}^n \frac{CF_{t,A} - CF_{t,B}}{(1 + r^*)^t} = 0
+\end{align*}
+The crossover rate is mathematically identical to the \textbf{IRR of the incremental cash flow series} $\Delta CF_t = CF_{t,A} - CF_{t,B}$.
+\end{proofbox}
+
+\subsection{Analytical Treatment of Flotation Costs}
+
+When a firm issues new equity or debt to finance a project, investment bankers charge flotation fees (typically 2\% to 7\%):
+\begin{trapbox}{Correct vs.\ Incorrect Treatment of Flotation Costs}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Correct Treatment:} Treat flotation costs as an \textbf{initial cash outflow ($CF_0$)} at time $t=0$:
+    \begin{equation}
+        \text{Initial Outlay} = \text{Project Capex} + \text{Flotation Cost (\$) }
+    \end{equation}
+    \item \textbf{Incorrect Method (Flotation in WACC):} Adjusting the cost of equity upwardly to embed flotation fees in WACC is incorrect because it permanently penalizes cash flows in distant years ($t = 10, 20$), compounding an artificial penalty across time.
+\end{itemize}
+\end{trapbox}
+
+\section{Cost of Capital: WACC Architecture \& Estimation}
+
+\begin{theorybox}{The WACC Master Formulation}
+\begin{equation}
+    \text{WACC} = w_d \cdot r_d (1 - t) + w_p \cdot r_p + w_e \cdot r_e
+\end{equation}
+Target weights must reflect \textbf{market values} of debt, preferred equity, and common stock ($w_d + w_p + w_e = 1.0$).
+\end{theorybox}
+
+\subsection{Project Risk \& The Pure-Play Method (Hamada Equation)}
+
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item Unlever comparable firm equity beta ($\beta_L$) to obtain asset beta ($\beta_U$):
+    \begin{equation}
+        \beta_{U} = \beta_{L,\text{comp}} \left[ \frac{1}{1 + (1 - t_{\text{comp}}) \frac{D_{\text{comp}}}{E_{\text{comp}}}} \right]
+    \end{equation}
+    \item Relever the asset beta ($\beta_U$) to reflect project/target capital structure:
+    \begin{equation}
+        \beta_{L,\text{project}} = \beta_{U} \left[ 1 + (1 - t_{\text{project}}) \frac{D_{\text{project}}}{E_{\text{project}}} \right]
+    \end{equation}
+\end{enumerate}
+
+\section{Working Capital Management \& Inventory Models}
+
+\subsection{Cash Conversion Cycle (CCC) \& Drags vs.\ Pulls}
+
+\begin{align}
+    \text{\textbf{Cash Conversion Cycle (CCC)}} &= \text{Days Inventory (DOH)} + \text{Days Receivables (DSO)} - \text{Days Payables (DPO)}
+\end{align}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Drags on Liquidity:} Delayed receipts (high DSO, slow-moving obsolete inventory).
+    \item \textbf{Pulls on Liquidity:} Accelerated outflows (early payments, cancelled credit lines).
+\end{itemize}
+
+\subsection{Inventory Optimization: Economic Order Quantity (EOQ)}
+
+\begin{theorybox}{The Economic Order Quantity (EOQ) Model}
+Balancing inventory order costs ($S$) and holding/carrying costs ($H$):
+\begin{equation}
+    \text{\textbf{Total Cost}} = \left( \frac{D}{Q} \right) S + \left( \frac{Q}{2} \right) H
+\end{equation}
+Setting the first derivative with respect to order size $Q$ to zero yields the optimal order quantity:
+\begin{equation}
+    \mathbf{Q^* = \sqrt{\frac{2 \cdot D \cdot S}{H}}}
+\end{equation}
+Where $D$ is annual demand (units), $S$ is fixed cost per order, and $H$ is annual holding cost per unit.
+\end{theorybox}
+
+\section{Dividend Policy, Share Repurchases \& Capital Structure}
+
+\subsection{Chronological Dividend Timeline}
+
+\begin{center}
+\begin{tabularx}{0.95\linewidth}{|>{\bfseries}p{3.2cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Dividend Milestone} & \textbf{Operational \& Legal Definition} \\
+\hline
+\textbf{Declaration Date} & Board of Directors formally approves and announces the dividend amount and payment dates. Creates an accounting liability. \\
+\hline
+\textbf{Ex-Dividend Date} & First trading date on which the buyer of the stock is \textbf{not entitled} to receive the declared dividend (typically one business day prior to holder-of-record date). Stock price drops by approximately the after-tax dividend amount at market open. \\
+\hline
+\textbf{Holder-of-Record Date} & Date on which an investor must be listed in company records as an official owner to receive the dividend. \\
+\hline
+\textbf{Payment Date} & Date on which dividend cash or shares are disbursed to registered shareholders. \\
+\hline
+\end{tabularx}
+\end{center}
+
+\subsection{Share Repurchase Financial Statement Mechanics}
+
+\begin{matrixbox}{Impact of Share Repurchases on EPS and Book Value Per Share}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Impact on EPS (Debt-Financed Repurchase):}
+    \begin{equation*}
+        \text{EPS will \textbf{INCREASE} after repurchase if: } \quad \frac{\text{Earnings}}{\text{Price}} > r_d(1 - t) \iff \text{P/E} < \frac{1}{r_d(1 - t)}
+    \end{equation*}
+    If the firm's earnings yield ($E/P$) exceeds the after-tax borrowing cost, repurchasing shares boosts EPS.
+    \item \textbf{Impact on Book Value Per Share (BVPS):}
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item If Repurchase Market Price $>$ Pre-Buyback BVPS $\implies$ \textbf{BVPS Decreases}.
+        \item If Repurchase Market Price $<$ Pre-Buyback BVPS $\implies$ \textbf{BVPS Increases}.
+    \end{itemize}
+\end{itemize}
+\end{matrixbox}
+
+\subsection{Modigliani--Miller Theorems \& Capital Structure}
+
+\begin{theorybox}{MM Proposition Suite Matrix}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{MM Proposition I (No Taxes):} $V_L = V_U$. Capital structure is irrelevant to firm value.
+    \item \textbf{MM Proposition II (No Taxes):} $r_e = r_0 + (r_0 - r_d)\frac{D}{E}$. WACC remains constant.
+    \item \textbf{MM Proposition I (With Corporate Taxes):} $V_L = V_U + t \cdot D$. Tax shield creates value.
+    \item \textbf{MM Proposition II (With Corporate Taxes):} $r_e = r_0 + (r_0 - r_d)(1 - t)\frac{D}{E}$. WACC declines continuously.
+    \item \textbf{Static Trade-Off Theory:} $V_L = V_U + t \cdot D - \text{PV}(\text{Distress Costs})$. Optimal leverage balances tax benefits against bankruptcy costs.
+    \item \textbf{Pecking Order Theory:} Hierarchy: Internal Cash $\to$ Debt $\to$ Equity as last resort.
+\end{enumerate}
+\end{theorybox}
+
+\newpage
+
+
+
+\chapter{Equity Investments: Market Architecture, Analysis \& Valuation}
+
+\section{Market Organization, Order Execution \& Margin Mechanics}
+
+Financial systems perform three primary economic functions: allocating capital to its most productive uses, enabling market participants to manage risk through hedging and insurance, and providing price discovery through information aggregation.
+
+\subsection{Market Structure Taxonomy}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Market Structure} & \textbf{Operational Mechanics \& Price Formation Mechanism} \\
+\hline
+\textbf{Quote-Driven (Dealer / OTC)} & Traders transact directly with dealers who post bid (buy) and ask (sell) prices from proprietary inventory. The dealer absorbs inventory risk and earns the \textbf{bid-ask spread}. Examples: Currencies, bonds, over-the-counter derivatives. \\
+\hline
+\textbf{Order-Driven} & Buy and sell orders from all participants are matched according to programmatic trading rules without mandatory dealer intervention.
+\begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+    \item \textbf{Price Priority:} Highest buy bid and lowest sell ask are matched first.
+    \item \textbf{Time Priority:} Orders submitted earliest at a given price level execute first.
+\end{itemize}
+Mechanisms include continuous electronic order books and periodic call auctions. \\
+\hline
+\textbf{Brokered Markets} & Brokers act as agents to locate counterparty liquidity for unique, heterogeneous, or illiquid assets where public quoting is impractical (e.g., real estate, private block equity placements, corporate acquisitions). \\
+\hline
+\textbf{Alternative Trading Systems (ATS) \& Dark Pools} & Electronic trading venues that do not publicly display pre-trade bid/ask quotes. Allow institutional asset managers to execute massive block orders without revealing information to high-frequency algorithmic front-runners. \\
+\hline
+\end{tabularx}
+
+\subsection{Order Types \& Execution Constraints}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Market Order:} Directs execution immediately at the best available prevailing market price. Guarantees immediate execution but provides no price certainty.
+    \item \textbf{Limit Order:} Directs execution only at the specified limit price or better (buy at or below limit price; sell at or above limit price). Provides price control but risks non-execution.
+    \item \textbf{Stop Orders:} Conditional orders that become active market or limit orders once a trigger price is hit:
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Stop-Loss (Stop-Sell):} Placed below current market price to protect long positions against catastrophic drawdowns.
+        \item \textbf{Stop-Buy:} Placed above current market price to protect short positions or capture upside momentum breakouts.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Margin Transactions \& Margin Call Price Derivation}
+
+In a margin purchase, the investor borrows a fraction of the asset price from the broker to magnify returns.
+
+\begin{proofbox}{Derivation of the Margin Call Trigger Price}
+Let $P_0$ be the initial purchase price per share, $IM$ be the Initial Margin requirement, and $MM$ be the Maintenance Margin requirement.
+The loan amount per share borrowed from the broker remains constant at:
+\begin{equation*}
+    \text{Loan per share} = P_0 (1 - IM)
+\end{equation*}
+At any prevailing market price $P$, the investor's equity per share is $P - \text{Loan}$. The margin call is triggered when actual equity as a percentage of market price falls to the maintenance margin $MM$:
+\begin{align*}
+    \frac{\text{Equity}}{\text{Market Value}} &\le MM \implies \frac{P - P_0 (1 - IM)}{P} = MM \\[3pt]
+    P(1 - MM) &= P_0 (1 - IM) \implies \mathbf{P_{\text{margin call}} = P_0 \left[ \frac{1 - IM}{1 - MM} \right]}
+\end{align*}
+\end{proofbox}
+
+\begin{matrixbox}{Short Sale Mechanics \& Cash Flows}
+A short sale entails borrowing an equity security from a lender and selling it in the open market, intending to repurchase it later at a lower price.
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Lender Protection:} The short seller must deposit the sale proceeds plus additional margin collateral (initial margin) with the broker.
+    \item \textbf{Dividend Reimbursement:} The short seller is contractually obligated to pay any dividends declared on the borrowed stock to the stock lender.
+    \item \textbf{Short Squeeze:} If stock prices rally sharply, margin calls force short sellers to buy shares simultaneously to cover their positions, driving the price parabolically higher.
+\end{itemize}
+\end{matrixbox}
+
+\section{Security Market Indices: Methodologies \& Biases}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|Y|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Weighting Method} & \textbf{Mathematical Weight Formulation} & \textbf{Split Adjustment} & \textbf{Structural Profile \& Inherent Biases} \\
+\hline
+\textbf{Price-Weighted} &
+$w_i = \frac{P_i}{\sum_{j=1}^N P_j}, \quad I = \frac{\sum P_i}{D}$ &
+Divisor $D$ must be adjusted downwards &
+Biased toward high-priced stocks regardless of true firm economic size (e.g., DJIA, Nikkei 225). \\
+\hline
+\textbf{Market-Cap Weighted} &
+$w_i = \frac{P_i Q_i}{\sum_{j=1}^N P_j Q_j}$ &
+Self-adjusting for stock splits &
+Reflects aggregate market wealth (e.g., S\&P 500). Momentum bias: overweights overvalued stocks. \\
+\hline
+\textbf{Equal-Weighted} &
+$w_i = \frac{1}{N}$ &
+Requires continuous portfolio rebalancing &
+Small-cap tilt; incurs elevated transaction turnover costs; rebalancing sells winners and buys losers. \\
+\hline
+\textbf{Fundamental Weighted} &
+$w_i = \frac{F_i}{\sum_{j=1}^N F_j}$ ($F$ is cash flow, book value, or revenue) &
+Periodic annual rebalancing &
+Value tilt; avoids momentum bias of cap-weighting by breaking the link between index weight and market price. \\
+\hline
+\end{tabularx}
+
+\section{Market Efficiency \& Behavioral Anomalies}
+
+\begin{theorybox}{Fama's EMH Information Hierarchy}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Weak-Form Efficiency:}
+    All historical market trading data (past prices, trading volumes) are reflected. Past price patterns cannot predict future returns. \textbf{Technical analysis cannot generate persistent abnormal returns}.
+    \item \textbf{Semi-Strong-Form Efficiency:}
+    All publicly available information is reflected. \textbf{Neither technical analysis nor fundamental equity analysis can generate abnormal returns}.
+    \item \textbf{Strong-Form Efficiency:}
+    All information, both public and private (insider information), is reflected. No investor can earn abnormal returns. (Empirically rejected in real markets).
+\end{enumerate}
+\end{theorybox}
+
+\section{Industry Analysis \& Competitive Strategy}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.2cm}|Y|C|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Stage} & \textbf{Sales Growth \& Demand Profile} & \textbf{Pricing Power} & \textbf{Capex Needs} & \textbf{Barriers to Entry \& Rivalry} \\
+\hline
+\textbf{Embryonic} & Slow sales growth; customer unfamiliarity; high product experimentation. & High cost, low pricing power. & High R\&D and startup capex. & High initial hurdles; limited competition. \\
+\hline
+\textbf{Growth} & Rapidly accelerating market penetration; new customer adoption. & Stable to rising; economies of scale. & High capex for capacity expansion. & Moderate barriers; entry surges; low price rivalry. \\
+\hline
+\textbf{Shakeout} & Decelerating growth; market approaches saturation; capacity overshoots. & Sharp price cuts; intense margin pressure. & Capex curtailed; focus on cost reduction. & Low-cost survival; failed firms exit or consolidate. \\
+\hline
+\textbf{Mature} & Replacement demand only; growth tracks GDP; high brand loyalty. & High discipline; stable pricing oligopolies. & Maintenance capex only; high dividend payouts. & High barriers; stable market shares; non-price rivalry. \\
+\hline
+\textbf{Decline} & Negative sales growth; product obsolescence; substitute displacement. & Severe price deflation as exit is delayed. & Zero new capex; cash harvesting. & Low barriers to exit; overcapacity drives ruinous price wars. \\
+\hline
+\end{tabularx}
+
+\subsection{Porter's Five Forces Framework}
+
+\begin{center}
+\resizebox{0.85\linewidth}{!}{
+\begin{tikzpicture}[
+    box/.style={rectangle, draw=NavyBlue, fill=LightBlueBg, thick, minimum width=3.0cm, minimum height=1.1cm, align=center, font=\footnotesize\bfseries, rounded corners=3pt},
+    centerbox/.style={rectangle, draw=DarkCrimson, fill=LightRedBg, very thick, minimum width=3.4cm, minimum height=1.3cm, align=center, font=\small\bfseries, rounded corners=3pt},
+    arrow/.style={->, thick, SlateGrey}
+]
+    \node[centerbox] (rivalry) {Industry Rivalry\\Among Competitors};
+    \node[box, above=1.3cm of rivalry] (entrants) {Threat of New Entrants\\(Barriers to Entry)};
+    \node[box, below=1.3cm of rivalry] (substitutes) {Threat of Substitutes\\(Cross-Price Elasticity)};
+    \node[box, left=1.5cm of rivalry] (suppliers) {Bargaining Power\\of Suppliers};
+    \node[box, right=1.5cm of rivalry] (buyers) {Bargaining Power\\of Buyers};
+
+    \draw[arrow] (entrants) -- (rivalry);
+    \draw[arrow] (substitutes) -- (rivalry);
+    \draw[arrow] (suppliers) -- (rivalry);
+    \draw[arrow] (buyers) -- (rivalry);
+\end{tikzpicture}
+}
+\end{center}
+
+\section{Equity Valuation Models: DDM, Justified Multipliers \& SOTP}
+
+\subsection{Dividend Discount Models (DDM)}
+
+\begin{theorybox}{Gordon Growth Model (GGM) Formulation}
+\begin{equation}
+    V_0 = \sum_{t=1}^\infty \frac{D_0 (1 + g)^t}{(1 + r)^t} = \frac{D_1}{r - g} = \frac{D_0(1 + g)}{r - g}
+\end{equation}
+\textbf{The Sustainable Growth Rate Formulation:}
+\begin{equation}
+    g = b \times \text{ROE} = (1 - \text{Dividend Payout Ratio}) \times \text{ROE}
+\end{equation}
+\textbf{Multi-Stage DDM \& The Two-Stage Terminal Value Formula:}
+\begin{equation}
+    V_0 = \sum_{t=1}^n \frac{D_t}{(1 + r)^t} + \frac{P_n}{(1 + r)^n}, \quad \text{where} \quad P_n = \frac{D_{n+1}}{r - g_L}
+\end{equation}
+\textbf{The H-Model for Linearly Transitioning Growth:}
+\begin{equation}
+    V_0 = \frac{D_0(1 + g_L)}{r - g_L} + \frac{D_0 \cdot H \cdot (g_S - g_L)}{r - g_L}
+\end{equation}
+Where $H = \text{Half-Life of High Growth Phase} = t/2$.
+\end{theorybox}
+
+\subsection{Comprehensive Suite of Justified Multiplier Formulations}
+
+Dividing both sides of the Gordon Growth Model equation by fundamental accounting metrics establishes justified price multiples:
+
+\begin{proofbox}{Derivations of Justified Fundamentals Multipliers}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Justified Leading P/E:}
+    \begin{equation}
+        \frac{P_0}{E_1} = \frac{D_1 / E_1}{r - g} = \mathbf{\frac{1 - b}{r - g}}
+    \end{equation}
+    \item \textbf{Justified Trailing P/E:}
+    \begin{equation}
+        \frac{P_0}{E_0} = \frac{D_0(1 + g) / E_0}{r - g} = \mathbf{\frac{(1 - b)(1 + g)}{r - g}}
+    \end{equation}
+    \item \textbf{Justified Price-to-Book (P/B):}
+    Since $E_1 = B_0 \times \text{ROE}$, and $g = b \times \text{ROE}$:
+    \begin{equation}
+        P_0 = \frac{E_1(1 - b)}{r - g} = \frac{B_0 \cdot \text{ROE} \cdot (1 - b)}{r - g} = \frac{B_0 (\text{ROE} - g)}{r - g} \implies \mathbf{\frac{P_0}{B_0} = \frac{\text{ROE} - g}{r - g}}
+    \end{equation}
+    \textit{Insight:} If $\text{ROE} = r$, then $P_0 / B_0 = 1.0$. The firm trades at a premium to book value strictly if $\text{ROE} > r$.
+    \item \textbf{Justified Price-to-Sales (P/S):}
+    Let $E_0 = S_0 \times \text{Net Profit Margin (PM)}$:
+    \begin{equation}
+        \mathbf{\frac{P_0}{S_0} = \frac{\text{PM} \times (1 - b)(1 + g)}{r - g}}
+    \end{equation}
+\end{enumerate}
+\end{proofbox}
+
+\subsection{Enterprise Value (EV) Multipliers \& Sum-of-the-Parts (SOTP)}
+
+\begin{theorybox}{Enterprise Value Multipliers \& SOTP Valuation}
+\begin{align}
+    \text{\textbf{Enterprise Value (EV)}} &= \text{Market Value of Equity} + \text{Preferred Stock} + \text{Market Value of Debt} \nonumber \\
+    &\quad - \text{Cash and Short-Term Investments}
+\end{align}
+\textbf{Sum-of-the-Parts (SOTP) Valuation / Segment Multiple Method:}
+For diversified corporate conglomerates operating across distinct industry segments:
+\begin{equation}
+    \text{Conglomerate Equity Value} = \sum_{k=1}^m (\text{Segment Metric}_k \times \text{Peer Multiplier}_k) - \text{Corporate Debt}
+\end{equation}
+Conglomerates frequently trade at a \textbf{conglomerate discount} (typically 10\% to 15\%) due to capital allocation inefficiencies and organizational friction across divisions.
+\end{theorybox}
+
+\newpage
+
+
+
+\chapter{Fixed Income: Debt Architecture, Valuation, Risk \& Credit}
+
+\section{Fixed-Income Instrument Architecture \& Seniority Hierarchy}
+
+A bond is a contractual debt obligation between the issuer (borrower) and the bondholder (lender), defined by the bond indenture (legal trust agreement).
+
+\subsection{Core Instrument Attributes \& Bond Covenants}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Structural Feature} & \textbf{Contractual Definition \& Financial Mechanics} \\
+\hline
+\textbf{Cash Flow Structure} & Fixed coupon, floating-rate notes (FRN pegged to SOFR or Euribor plus quoted margin), zero-coupon bonds (issued at deep discount, amortizing par value over life), step-up notes, and deferred coupon / payment-in-kind (PIK) notes. \\
+\hline
+\textbf{Affirmative Covenants} & Legally binds issuer to perform specified actions: maintain collateral in good repair, preserve financial reporting integrity, carry asset insurance, and maintain minimum coverage ratios (e.g., EBITDA / Interest $\ge 3.0$). \\
+\hline
+\textbf{Negative Covenants} & Strict prohibitions protecting bondholders from shareholder expropriation: limits on total debt issuance, restrictions on dividend payouts or share repurchases, caps on capex, prohibitions against pledging assets to junior lenders (negative pledge clause), and limitations on mergers or asset sales. \\
+\hline
+\textbf{Contingent Claims / Embedded Options} &
+\begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+    \item \textbf{Callable Bond:} Grants the issuer the right to redeem the bond prior to maturity at specified call prices. Protects the issuer against declining interest rates. Caps upside price appreciation and introduces \textbf{negative convexity}.
+    \item \textbf{Putable Bond:} Grants the bondholder the right to sell the bond back to the issuer at par. Protects the investor against rising rates or credit downgrades. Establishes a price floor.
+    \item \textbf{Convertible Bond:} Grants the bondholder the right to exchange the bond for a specified number of common shares: $\text{Conversion Value} = \text{Conversion Ratio} \times \text{Current Stock Price}$.
+\end{itemize} \\
+\hline
+\end{tabularx}
+
+\subsection{Priority of Claims \& Seniority Spectrum}
+
+In corporate liquidation or bankruptcy restructuring, claims are settled strictly according to the \textbf{Absolute Priority Rule}:
+\begin{align*}
+    \text{First Lien Secured} &\succ \text{Second Lien Secured} \succ \text{Senior Unsecured} \\
+    &\succ \text{Senior Subordinated} \succ \text{Subordinated} \succ \text{Preferred Equity} \succ \text{Common Equity}
+\end{align*}
+Lower-ranked debtholders absorb credit losses first, protecting senior tranches and resulting in lower recovery rates for subordinated debt.
+
+\section{The Schweser Secret Sauce Benchmark Credit / Maturity Spectrum}
+
+The global fixed-income universe is structured across two primary risk dimensions: \textbf{maturity horizon} (interest rate duration risk) and \textbf{credit quality} (default and recovery risk). The following two curriculum matrices map this institutional ecosystem.
+
+\subsection{Figure 1: Issuer Credit / Maturity Spectrum (Secret Sauce p.~121)}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|C|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Credit Quality $\backslash$ Maturity} & \textbf{Short-Term ($< 1$ Year)} & \textbf{Intermediate-Term ($1$--$10$ Years)} & \textbf{Long-Term ($> 10$ Years)} \\
+\hline
+\textbf{"Default Risk Free"} & \textbf{Treasury bills (T-bills)} & \textbf{Treasury notes (T-notes)} & \textbf{Treasury bonds (T-bonds)} \\
+\hline
+\textbf{Investment Grade} & \textbf{Repurchase Agreements (Repo)}\par \textbf{Commercial Paper (CP)}\par \textbf{Asset-Backed CP (ABCP)} & \textbf{Unsecured Corporate Bonds}\par \textbf{Asset-Backed Securities (ABS)} & \textbf{Unsecured Corporate Bonds}\par \textbf{Mortgage-Backed Securities (MBS)} \\
+\hline
+\textbf{High Yield} & \textit{(Limited / Illiquid short debt)} & \textbf{Secured Corporate Bonds}\par \textbf{Leveraged Loans} & \textit{(High-yield subordinated bonds)} \\
+\hline
+\end{tabularx}
+\end{center}
+
+\subsection{Figure 2: Investor Positioning in Credit / Maturity Spectrum (Secret Sauce p.~122)}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|C|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Credit Quality $\backslash$ Maturity} & \textbf{Short-Term ($< 1$ Year)} & \textbf{Intermediate-Term ($1$--$10$ Years)} & \textbf{Long-Term ($> 10$ Years)} \\
+\hline
+\textbf{"Default Risk Free"} & $\longleftrightarrow$ \textbf{Financial Intermediaries} $\longleftrightarrow$\par $\longleftrightarrow$ \textbf{Central Banks} $\longleftrightarrow$\par \textbf{Money Market Funds} & $\longleftrightarrow$ \textbf{Financial Intermediaries} $\longleftrightarrow$\par $\longleftrightarrow$ \textbf{Central Banks} $\longleftrightarrow$ & $\uparrow$\par \textbf{Pension Funds}\par \textbf{Insurance Companies} \\
+\hline
+\textbf{Investment Grade} & \textbf{Corporate Issuers} (CP Issuance)\par \textbf{Money Market Funds} & \textbf{Bond Funds and ETFs}\par \textbf{Asset Managers} & \textbf{Pension Funds}\par \textbf{Insurance Companies}\par $\downarrow$ \\
+\hline
+\textbf{High Yield} & \textit{(Ultra-short credit funds)} & \textbf{Asset Managers}\par \textbf{Hedge Funds}\par \textbf{Distressed Debt Funds} & \textit{(Private credit / Mezzanine funds)} \\
+\hline
+\end{tabularx}
+\end{center}
+
+\begin{theorybox}{Economic Rationale of Institutional Investor Positioning}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Central Banks \& Financial Intermediaries:} Confine their holdings primarily to sovereign default-risk-free paper (T-bills and short/intermediate notes) to facilitate monetary policy operations and manage bank regulatory liquidity reserves under Basel III High-Quality Liquid Assets (HQLA) rules.
+    \item \textbf{Pension Funds \& Life Insurance Companies:} Target long-term investment-grade bonds and long sovereign debt to execute \textbf{Liability-Driven Investment (LDI)}. Their liabilities consist of multi-decade future pension and annuity payouts; duration-matching requires long-duration fixed-income assets to immunize against discount rate fluctuations.
+    \item \textbf{Money Market Funds \& Corporate Treasuries:} Confined by prospectus and regulation to high-quality short-term instruments (CP, Repo, T-bills) with negligible interest rate duration and negligible default probability.
+    \item \textbf{Hedge Funds \& Distressed Debt Funds:} Specialize in intermediate high-yield, leveraged loans, and distressed debt to capture elevated credit spreads, illiquidity premia, and reorganization upside.
+\end{itemize}
+\end{theorybox}
+
+\section{Spot Rates, Forward Rates \& The Bootstrapping Algorithm}
+
+A spot rate $z_t$ is the yield-to-maturity on a zero-coupon bond maturing at period $t$. Forward rates $f_{j,k}$ represent interest rates agreed upon today for a loan to be initiated at future period $j$ and maturing at period $j+k$.
+
+\begin{proofbox}{Forward Rate Parity \& Spot Rate Linkage}
+Under the no-arbitrage condition, investing for 2 periods at spot rate $z_2$ must equal investing for 1 period at spot rate $z_1$ and rolling over at forward rate $f_{1,1}$:
+\begin{equation}
+    (1 + z_2)^2 = (1 + z_1)(1 + f_{1,1}) \implies f_{1,1} = \frac{(1 + z_2)^2}{1 + z_1} - 1
+\end{equation}
+\textbf{General Forward Rate Formula:}
+\begin{equation}
+    (1 + z_{j+k})^{j+k} = (1 + z_j)^j (1 + f_{j,k})^k \implies \mathbf{f_{j,k} = \left[ \frac{(1 + z_{j+k})^{j+k}}{(1 + z_j)^j} \right]^{\frac{1}{k}} - 1}
+\end{equation}
+\end{proofbox}
+
+\subsection{The Bootstrapping Algorithm for Deriving Spot Curves}
+
+Because zero-coupon sovereign bonds do not exist at all maturities, analysts derive the zero-coupon spot rate curve by \textbf{bootstrapping} from par coupon bonds:
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Step 1:} Set the 1-year spot rate equal to the 1-year par bond yield ($z_1 = y_1$).
+    \item \textbf{Step 2:} Using the 2-year par bond trading at 100 with coupon $PMT_2$:
+    \begin{align*}
+        100 &= \frac{PMT_2}{1 + z_1} + \frac{100 + PMT_2}{(1 + z_2)^2}
+    \end{align*}
+    Substitute known $z_1$ and solve algebraically for $z_2$:
+    \begin{equation}
+        z_2 = \sqrt{\frac{100 + PMT_2}{100 - \frac{PMT_2}{1 + z_1}}} - 1
+    \end{equation}
+    \item \textbf{Step 3:} Sequentially solve for $z_3, z_4, \dots, z_n$ in recursive cascade.
+\end{enumerate}
+
+\section{Theories of the Term Structure of Interest Rates}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Term Structure Theory} & \textbf{Economic Premise \& Yield Curve Shape Implications} \\
+\hline
+\textbf{Pure Expectations Theory} & Forward rates are unbiased predictors of future spot rates: $f_{j,k} = E(z_{j,k})$. An upward-sloping yield curve implies the market expects short-term rates to rise; an inverted curve implies rates will fall. \\
+\hline
+\textbf{Liquidity Preference Theory} & Investors demand a risk premium for holding longer-term bonds due to greater interest rate duration risk. Because the liquidity premium increases monotonically with maturity, yield curves typically slope upward even if rates are expected to stay flat. \\
+\hline
+\textbf{Segmented Markets Theory} & Supply and demand in each maturity bucket are determined by institutional constraints (e.g., banks demand short debt; pensions demand long debt). Yields in each segment are determined independently without cross-maturity substitution. \\
+\hline
+\textbf{Preferred Habitat Theory} & Institutional investors have preferred maturity habitats (ALM matching), but can be induced to shift maturities if offered a sufficient yield premium. \\
+\hline
+\end{tabularx}
+
+\section{Bond Valuation Mathematics: Pricing, Yields \& Accrued Interest}
+
+\subsection{The Fundamental Bond Pricing Equation}
+
+\begin{equation}
+    P = \sum_{t=1}^n \frac{PMT}{(1 + y)^t} + \frac{FV}{(1 + y)^n}
+\end{equation}
+Where $PMT = \text{Coupon Rate} \times FV / m$, $n = \text{Maturity Years} \times m$, and $y$ is the market discount rate per period.
+
+\subsection{Clean Price vs.\ Dirty Price (Accrued Interest)}
+
+\begin{align}
+    \text{\textbf{Full Price (Dirty Price)}} &= \text{\textbf{Flat Price (Clean Price)}} + \text{\textbf{Accrued Interest (AI)}} \\[4pt]
+    \text{Accrued Interest} &= PMT \times \left( \frac{t}{T} \right)
+\end{align}
+Where $t$ is the number of days elapsed since the last coupon payment, and $T$ is the total number of days in the coupon period. Actual/Actual for sovereigns; 30/360 for corporates.
+
+\section{Credit Spreads \& Spread Decomposition}
+
+\begin{theorybox}{Taxonomy of Fixed-Income Spreads}
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{G-Spread:} Yield spread over matching benchmark sovereign bond ($y_{\text{corp}} - y_{\text{govt}}$).
+    \item \textbf{I-Spread:} Yield spread over interpolated standard benchmark swap rate (SOFR or Euribor).
+    \item \textbf{Z-Spread (Zero-Volatility Spread):} The constant spread added to \textbf{every spot rate on the zero curve} to match bond full price:
+    \begin{equation}
+        P_{\text{full}} = \sum_{t=1}^n \frac{PMT_t}{(1 + z_t + Z)^t} + \frac{FV}{(1 + z_n + Z)^n}
+    \end{equation}
+    \item \textbf{Option-Adjusted Spread (OAS):} Strips out embedded option value via binomial tree:
+    \begin{align}
+        \text{\textbf{Callable Bond:}} \quad \text{OAS} &= \text{Z-spread} - \text{Option Value (bps)} \quad (\mathbf{\text{OAS} \le \text{Z-spread}}) \\[3pt]
+        \text{\textbf{Putable Bond:}} \quad \text{OAS} &= \text{Z-spread} + \text{Option Value (bps)} \quad (\mathbf{\text{OAS} \ge \text{Z-spread}})
+    \end{align}
+\end{itemize}
+\end{theorybox}
+
+\section{Asset-Backed Securities (ABS) \& Prepayment Risk}
+
+\begin{trapbox}{The Two Dimensions of Prepayment Risk}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Contraction Risk (Rates Fall):} Refinancing surges $\implies$ prepayments accelerate $\implies$ principal returned early $\implies$ forced reinvestment at lower rates. Security exhibits \textbf{shortened duration} and \textbf{negative convexity}.
+    \item \textbf{Extension Risk (Rates Rise):} Refinancing halts $\implies$ prepayments plunge $\implies$ principal delayed $\implies$ locked into below-market yields. Security exhibits \textbf{lengthened duration} and amplified price drop.
+\end{enumerate}
+\end{trapbox}
+
+\section{Duration, Convexity \& The Complete Interest Rate Risk Suite}
+
+\begin{theorybox}{Duration Suite Formulations}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Macaulay Duration ($\text{MacDur}$):} Cash-flow-weighted average receipt time:
+    \begin{equation}
+        \text{MacDur} = \frac{\sum_{t=1}^n \frac{t \cdot CF_t}{(1 + y)^t}}{P}
+    \end{equation}
+    \item \textbf{Modified Duration ($\text{ModDur}$):} Percentage price change per 100 bps shift:
+    \begin{equation}
+        \text{ModDur} = \frac{\text{MacDur}}{1 + y} \implies \frac{\Delta P}{P} \approx -\text{ModDur} \times \Delta y
+    \end{equation}
+    \item \textbf{Effective Duration ($\text{EffDur}$):} For bonds with embedded options:
+    \begin{equation}
+        \text{EffDur} = \frac{P_- - P_+}{2 \times P_0 \times \Delta y}
+    \end{equation}
+    \item \textbf{Money Duration \& PVBP:}
+    \begin{equation}
+        \text{MoneyDur} = \text{ModDur} \times P_{\text{full}}, \quad \text{PVBP} = \frac{P_- - P_+}{2} \approx \text{MoneyDur} \times 0.0001
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\begin{proofbox}{Full Taylor Series Price Approximation with Convexity}
+\begin{equation}
+    \frac{\Delta P}{P} \approx \left[ -\text{ModDur} \times \Delta y \right] + \left[ \frac{1}{2} \times \text{Convexity} \times (\Delta y)^2 \right]
+\end{equation}
+\textbf{Approximate Convexity Formula:}
+\begin{equation}
+    \text{ApproxConv} = \frac{P_- + P_+ - 2P_0}{(\Delta y)^2 \times P_0}
+\end{equation}
+\end{proofbox}
+
+\begin{center}
+\resizebox{0.86\linewidth}{!}{
+\begin{tikzpicture}
+    % Axes
+    \draw[->, thick, SlateGrey] (0,0) -- (6.8,0) node[right, font=\small] {Yield to Maturity ($y$)};
+    \draw[->, thick, SlateGrey] (0,0) -- (0,4.5) node[above, font=\small] {Bond Price ($P$)};
+
+    % Price-Yield Convex Curve
+    \draw[very thick, RoyalBlue] (0.5, 4.2) to[out=-60, in=170] (3.0, 2.0) to[out=-10, in=175] (6.0, 1.0) node[right, font=\footnotesize\bfseries] {Actual Bond Price (Convex)};
+
+    % Tangent line at y_0
+    \draw[thick, dashed, DarkCrimson] (1.0, 3.4) -- (5.0, 0.6) node[right, font=\footnotesize\bfseries] {Duration Tangent};
+
+    % Base Point
+    \filldraw[ForestGreen] (3.0, 2.0) circle (2.2pt) node[above right, font=\footnotesize\bfseries] {$(y_0, P_0)$};
+    \draw[dotted, SlateGrey, thick] (3.0, 0) -- (3.0, 2.0);
+
+    % Error Annotations
+    \draw[<->, thick, AmberGold] (1.5, 2.95) -- (1.5, 3.35) node[midway, left, font=\tiny\bfseries] {Convexity Error (+)};
+    \draw[<->, thick, AmberGold] (4.5, 1.35) -- (4.5, 0.95) node[midway, right, font=\tiny\bfseries] {Convexity Error (+)};
+\end{tikzpicture}
+}
+\end{center}
+
+\subsection{Duration Gap Analysis \& Balance Sheet Immunization}
+
+\begin{matrixbox}{The Duration Gap Framework}
+\begin{equation}
+    \text{\textbf{Duration Gap}} = \text{\textbf{Macaulay Duration (MacDur)}} - \text{\textbf{Investment Horizon}}
+\end{equation}
+\begin{center}
+\begin{tabularx}{0.95\linewidth}{|C|C|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Duration Gap Condition} & \textbf{Dominant Risk Factor} & \textbf{Net Portfolio Impact of Rising Interest Rates} \\
+\hline
+$\text{MacDur} > \text{Horizon}$ (\textbf{Positive Gap}) & \textbf{Market Price Risk} & Capital loss outweighs reinvestment gain $\implies$ \textbf{Total portfolio value falls}. \\
+\hline
+$\text{MacDur} < \text{Horizon}$ (\textbf{Negative Gap}) & \textbf{Reinvestment Risk} & Reinvestment compounding outweighs capital loss $\implies$ \textbf{Total portfolio value rises}. \\
+\hline
+$\text{MacDur} = \text{Horizon}$ (\textbf{Zero Gap}) & \textbf{Immunized} & Price risk and reinvestment risk \textbf{offset} $\implies$ Portfolio realizes locked-in target yield. \\
+\hline
+\end{tabularx}
+\end{center}
+\end{matrixbox}
+
+\section{Credit Analysis Architecture: The 4 Cs of Credit}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Credit Pillar} & \textbf{Analytical Focus \& Financial Ratios} \\
+\hline
+\textbf{Capacity} & Operational ability of the borrower to service debt on time.
+\begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+    \item \textbf{Leverage Ratios:} Debt / Capital, Debt / EBITDA.
+    \item \textbf{Coverage Ratios:} EBITDA / Interest Expense, EBIT / Interest Expense.
+    \item \textbf{Cash Flow Ratios:} Free Operating Cash Flow / Debt, FFO / Debt.
+\end{itemize} \\
+\hline
+\textbf{Collateral} & Quality, marketability, and asset backing available to satisfy claims upon liquidation (depreciation rate, intellectual property vs.\ tangible plant/property). \\
+\hline
+\textbf{Covenants} & Legal protections in the bond indenture restricting borrower activities (affirmative and negative covenants). \\
+\hline
+\textbf{Character} & Integrity and competence of corporate management, track record of honoring financial commitments, aggressive vs.\ conservative accounting policies. \\
+\hline
+\end{tabularx}
+
+\newpage
+
+
+
+\chapter{Derivatives: Commitments, Contingent Claims \& Valuation}
+
+\section{Derivative Markets, Instrument Taxonomy \& Settlement}
+
+A derivative is a financial instrument whose economic value is derived from the performance of an underlying asset, index, interest rate, or commodity.
+
+\subsection{Forward Commitments vs.\ Contingent Claims}
+
+\begin{theorybox}{The Fundamental Bifurcation of Derivative Contracts}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Forward Commitments:} Bilateral agreements legally binding both parties to transact at a specified future date at an agreed price. Symmetric payoff profile (unbounded upside and downside).
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Forward Contracts:} Bespoke, OTC contracts settled at maturity.
+        \item \textbf{Futures Contracts:} Standardized, exchange-traded contracts subject to daily mark-to-market margin settlement.
+        \item \textbf{Swaps:} Series of forward commitments to exchange cash flow streams over multiple periods.
+    \end{itemize}
+    \item \textbf{Contingent Claims:} Unilateral contracts granting the holder the right, but not the obligation, to buy or sell the underlying asset. Asymmetric payoff profile (capped downside for buyer, unlimited or substantial upside).
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Call Options:} Right to buy the underlying asset at strike price $X$.
+        \item \textbf{Put Options:} Right to sell the underlying asset at strike price $X$.
+        \item \textbf{Credit Default Swaps (CDS):} Bilateral contingent contracts providing payoff upon credit event.
+    \end{itemize}
+\end{enumerate}
+\end{theorybox}
+
+\subsection{Exchange-Traded vs.\ Over-the-Counter (OTC) Derivatives}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Structural Dimension} & \textbf{Exchange-Traded Futures \& Options} & \textbf{Over-the-Counter (OTC) Derivatives} \\
+\hline
+\textbf{Contract Terms} & Standardized expiration dates, contract sizes, and delivery grades set by exchange. & Fully customized to user specifications (bespoke notions, flexible maturities). \\
+\hline
+\textbf{Counterparty Risk} & \textbf{Virtually Zero.} Central Clearinghouse (CCP) interposes via \textbf{novation} as buyer to every seller and seller to every buyer. & \textbf{Bilateral Risk.} Direct exposure to counterparty default (mitigated via ISDA Master Agreements and CSAs). \\
+\hline
+\textbf{Settlement Mechanism} & \textbf{Daily mark-to-market.} Variation margin collected/paid daily; maintenance margin enforced. & Settled periodically or at terminal maturity; bilateral collateral calls. \\
+\hline
+\textbf{Liquidity \& Exit} & Highly liquid; positions closed via equal and offsetting trades in open market. & Illiquid; requires bilateral termination, assignment, or entering an offsetting OTC contract. \\
+\hline
+\end{tabularx}
+
+\section{Forward Rate Agreements (FRAs) \& Interest Rate Swaps}
+
+\subsection{Forward Rate Agreements (FRAs)}
+
+An FRA is an OTC forward contract on a benchmark interest rate (e.g., SOFR or Euribor).
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Notation ($m \times n$):} An FRA that expires in $m$ months based on an underlying rate for $(n - m)$ months (e.g., a $3 \times 9$ FRA expires in 3 months on a 6-month loan).
+    \item \textbf{Settlement Payoff (Paid at Expiration $t = m$):}
+    Because interest is conventionally paid in arrears at the end of the loan ($t = n$), the settlement payment must be \textbf{discounted back to the settlement date}:
+    \begin{equation}
+        \text{\textbf{FRA Payoff (Long)}} = \text{Notional} \times \left[ \frac{(r_{\text{floating}} - r_{\text{FRA}}) \times \frac{\text{Days}}{360}}{1 + \left( r_{\text{floating}} \times \frac{\text{Days}}{360} \right)} \right]
+    \end{equation}
+\end{itemize}
+
+\subsection{Interest Rate Swaps: Pricing \& Replication}
+
+A plain vanilla interest rate swap exchanges fixed-rate interest payments for floating-rate payments on a specified notional principal.
+
+\begin{theorybox}{Swap Fixed Rate Pricing Formula}
+At inception, the swap value is zero. The equilibrium swap fixed rate ($r_{\text{swap}}$) that equates the present value of the fixed leg to the floating leg is:
+\begin{equation}
+    \mathbf{r_{\text{swap}} = \frac{1 - Z_n}{\sum_{i=1}^n Z_i}}
+\end{equation}
+Where $Z_i = \frac{1}{(1 + z_i)^i}$ is the zero-coupon bond discount factor for period $i$.
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Synthetic Replication:} A receiver swap (receive fixed, pay floating) is economically equivalent to:
+    \begin{equation*}
+        \text{Long Fixed-Rate Bond} + \text{Short Floating-Rate Note (FRN)}
+    \end{equation*}
+    On every coupon reset date, the FRN trades exactly at par value!
+\end{itemize}
+\end{theorybox}
+
+\section{Forward Pricing vs.\ Forward Valuation}
+
+\begin{theorybox}{Forward Contract Master Mathematics}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Forward Price at Inception ($t = 0$):}
+    \begin{equation}
+        F_0(T) = (S_0 - \text{PVD} + \text{PVC}) (1 + r)^T
+    \end{equation}
+    \item \textbf{Value of Forward Contract During Life ($t > 0$):}
+    \begin{equation}
+        V_t(T)_{\text{long}} = S_t - \text{PV}_{t,T}(\text{PVD}) + \text{PV}_{t,T}(\text{PVC}) - \frac{F_0(T)}{(1 + r)^{T - t}}
+    \end{equation}
+    \item \textbf{Value at Expiration ($t = T$):}
+    \begin{equation}
+        V_T(T)_{\text{long}} = S_T - F_0(T), \quad V_T(T)_{\text{short}} = F_0(T) - S_T
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\section{Option Payoff Topography \& Moneyness}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.6cm}|Y|Y|C|C|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Option Position} & \textbf{Terminal Payoff ($\Pi_T$)} & \textbf{Net Profit ($NP_T$)} & \textbf{Max Gain} & \textbf{Max Loss} \\
+\hline
+\textbf{Long Call} & $\max(0, S_T - X)$ & $\max(0, S_T - X) - c_0$ & $\infty$ & $c_0$ \\
+\hline
+\textbf{Short Call} & $-\max(0, S_T - X)$ & $c_0 - \max(0, S_T - X)$ & $c_0$ & $-\infty$ \\
+\hline
+\textbf{Long Put} & $\max(0, X - S_T)$ & $\max(0, X - S_T) - p_0$ & $X - p_0$ & $p_0$ \\
+\hline
+\textbf{Short Put} & $-\max(0, X - S_T)$ & $p_0 - \max(0, X - S_T)$ & $p_0$ & $-(X - p_0)$ \\
+\hline
+\end{tabularx}
+
+\section{Put--Call Parity \& Synthetic Replication}
+
+\begin{proofbox}{Rigorous Derivation of Put--Call Parity}
+By the Law of One Price, a Fiduciary Call (Long Call $+$ Zero-Coupon Bond $\frac{X}{(1+r)^T}$) and a Protective Put (Long Stock $S_0$ $+$ Long Put $p_0$) have identical terminal payoffs $\max(S_T, X)$ in all states of the world:
+\begin{equation}
+    \mathbf{c_0 + \frac{X}{(1 + r)^T} = S_0 + p_0}
+\end{equation}
+\textbf{Put--Call--Forward Parity Formulation:}
+\begin{equation}
+    c_0 - p_0 = \frac{F_0(T) - X}{(1 + r)^T}
+\end{equation}
+\end{proofbox}
+
+\section{The Binomial Option Valuation Framework}
+
+\begin{proofbox}{Binomial Option Pricing Model}
+Let $u$ be the up-factor and $d$ be the down-factor ($u > 1 + r > d > 0$):
+\begin{align}
+    \text{\textbf{Option Value:}} \quad \mathbf{c_0} &= \mathbf{\frac{\pi c_u + (1 - \pi) c_d}{1 + r}} \\[4pt]
+    \text{\textbf{Risk-Neutral Probability:}} \quad \mathbf{\pi} &= \mathbf{\frac{(1 + r) - d}{u - d}} \\[4pt]
+    \text{\textbf{Hedge Ratio (Delta):}} \quad \mathbf{h = \Delta} &= \mathbf{\frac{c_u - c_d}{S_0(u - d)}}
+\end{align}
+\end{proofbox}
+
+\section{The Option Greeks Master Suite}
+
+The Greeks measure the sensitivity of option prices to underlying market parameters:
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{1.8cm}|M{2.2cm}|Y|M{2.4cm}|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Greek} & \textbf{Mathematical Derivative} & \textbf{Economic Sensitivity} & \textbf{Sign: Call / Put} \\
+\hline
+\textbf{Delta ($\Delta$)} & $\frac{\partial c}{\partial S}, \; \frac{\partial p}{\partial S}$ & Change in option price per \$1 change in underlying stock price. & Call: $\ge 0$ ($0$ to $1$)\par Put: $\le 0$ ($-1$ to $0$) \\
+\hline
+\textbf{Gamma ($\Gamma$)} & $\frac{\partial^2 c}{\partial S^2} = \frac{\partial \Delta}{\partial S}$ & Rate of change of Delta per \$1 move in stock price (curvature). Peaks for ATM options near expiration. & Call: $\mathbf{> 0}$\par Put: $\mathbf{> 0}$ \\
+\hline
+\textbf{Vega ($\nu$)} & $\frac{\partial c}{\partial \sigma}$ & Sensitivity of option price to a 1\% shift in implied volatility. Highest for ATM options. & Call: $\mathbf{> 0}$\par Put: $\mathbf{> 0}$ \\
+\hline
+\textbf{Theta ($\Theta$)} & $\frac{\partial c}{\partial t}$ & Daily loss of option value due to passage of time (\textbf{time decay}). Accelerates as expiration nears. & Call: $\mathbf{< 0}$\par Put: $\mathbf{< 0}$ \\
+\hline
+\textbf{Rho ($\rho$)} & $\frac{\partial c}{\partial r}$ & Sensitivity of option price to a 1\% increase in the risk-free rate. & Call: $\mathbf{> 0}$\par Put: $\mathbf{< 0}$ \\
+\hline
+\end{tabularx}
+\end{center}
+
+\subsection{Delta-Neutral Dynamic Hedging}
+
+To eliminate directional equity exposure on a portfolio of short call options, a trader establishes a delta-hedged position:
+\begin{equation}
+    N_{\text{shares to buy}} = -N_{\text{calls}} \times \Delta_{\text{call}}
+\end{equation}
+Because Gamma causes Delta to shift dynamically as stock prices fluctuate, the trader must continuously rebalance the hedge (\textbf{dynamic delta hedging}).
+
+\newpage
+
+
+
+\chapter{Alternative Investments: Structures, Valuation \& Waterfalls}
+
+\section{The Alternative Asset Ecosystem \& Distinguishing Attributes}
+
+Alternative investments encompass asset classes outside traditional long-only public equities and fixed-income securities.
+
+\subsection{Distinguishing Structural Features}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Structural Feature} & \textbf{Economic Phenomenon \& Investor Implication} \\
+\hline
+\textbf{Liquidity \& Lockups} & Illiquid secondary markets; long multi-year capital commitment lockup periods (often 7--12 years in PE and Real Estate). Investors demand an \textbf{illiquidity premium}. \\
+\hline
+\textbf{Fee Complexity} & Performance-contingent fee architecture: typically "2 and 20" (2\% management fee plus 20\% carried interest/incentive fee above a hurdle rate). \\
+\hline
+\textbf{Valuation Infrequency \& Appraisal Smoothing} & Unlike daily mark-to-market public securities, alternatives rely on periodic appraisal valuations. This creates \textbf{appraisal smoothing bias}, which artificially suppresses measured return volatility and inflates historical Sharpe ratios. \\
+\hline
+\textbf{Return Distribution Asymmetry} & Returns depart sharply from Gaussian normal distributions, exhibiting pronounced \textbf{leptokurtosis (fat tails)} and \textbf{negative skewness} (crash risk). \\
+\hline
+\textbf{Information Asymmetry} & Limited regulatory disclosure; proprietary deal sourcing; manager performance dispersion is substantially wider than in public equities. \\
+\hline
+\end{tabularx}
+
+\section{Private Equity: LBO, Venture Capital \& Exit Strategies}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.0cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Dimension} & \textbf{Leveraged Buyouts (LBO)} & \textbf{Venture Capital (VC)} \\
+\hline
+\textbf{Target Company Profile} & Mature, stable businesses with predictable, robust operating cash flows and strong asset collateral. & Early-stage, innovative startups with high growth potential, unproven models, and negative operating cash flows. \\
+\hline
+\textbf{Capital Structure} & Heavy debt financing: 60\% to 80\% debt (senior bank debt, high-yield bonds, mezzanine). & 100\% equity financing (convertible preferred stock) across successive funding rounds. \\
+\hline
+\textbf{Primary Value Creation Driver} & Operational cost optimization, debt paydown (deleveraging), and EBITDA expansion. & Exponential revenue scaling, breakthrough intellectual property, and market network effects. \\
+\hline
+\textbf{Return Profile} & Predictable, moderate internal rates of return (target IRR $\approx 15\text{--}25\%$). & Power-law return distribution: 70\%+ failure rate offset by rare 50x--100x "home runs". \\
+\hline
+\end{tabularx}
+
+\subsection{The Venture Capital Financing Lifecycle}
+
+\begin{center}
+\resizebox{0.92\linewidth}{!}{
+\begin{tikzpicture}[
+    stage/.style={rectangle, draw=RoyalBlue, fill=LightBlueBg, thick, minimum width=2.4cm, minimum height=1.1cm, align=center, font=\scriptsize\bfseries, rounded corners=3pt},
+    arrow/.style={->, thick, SlateGrey}
+]
+    \node[stage] (seed) {Seed Stage\\(Idea / Prototype)};
+    \node[stage, right=0.8cm of seed] (early) {Early Stage\\(Series A/B: Product)};
+    \node[stage, right=0.8cm of early] (growth) {Later / Growth\\(Series C+: Scaling)};
+    \node[stage, right=0.8cm of growth] (mezz) {Mezzanine\\(Pre-IPO Bridge)};
+    \node[stage, draw=DarkCrimson, fill=LightRedBg, right=0.8cm of mezz] (exit) {Exit\\(IPO / M\&A)};
+
+    \draw[arrow] (seed) -- (early);
+    \draw[arrow] (early) -- (growth);
+    \draw[arrow] (growth) -- (mezz);
+    \draw[arrow] (mezz) -- (exit);
+\end{tikzpicture}
+}
+\end{center}
+
+\section{Real Estate Investments: Valuation, FFO \& AFFO}
+
+\subsection{Direct Capitalization Method \& Cap Rates}
+
+\begin{theorybox}{Direct Capitalization Method}
+\begin{equation}
+    \text{\textbf{Property Value}} = \frac{\text{\textbf{Net Operating Income (NOI)}}_1}{\text{\textbf{Cap Rate}}}
+\end{equation}
+Where $\text{NOI} = \text{Effective Gross Income} - \text{Operating Expenses} - \text{Property Taxes}$. (Depreciation, financing costs, and income taxes are strictly excluded).
+\end{theorybox}
+
+\subsection{Public Real Estate: NAV, FFO \& AFFO Metrics}
+
+\begin{theorybox}{REIT Operational Performance Measures}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt]
+    \item \textbf{Net Asset Value (NAV) Approach:}
+    \begin{align}
+        \text{NAV} &= \frac{\text{Pro-Forma Forward NOI}}{\text{Market Cap Rate}} + \text{Other Assets} - \text{Total Liabilities} \\[3pt]
+        \text{NAV per Share} &= \frac{\text{NAV}}{\text{Shares Outstanding}}
+    \end{align}
+    If REIT share price $<$ NAV per share, the REIT trades at an asset discount.
+
+    \item \textbf{Funds From Operations (FFO):}
+    GAAP net income fails to reflect real estate cash flow because depreciation is a non-cash charge, even though well-maintained properties generally appreciate:
+    \begin{equation}
+        \mathbf{\text{FFO} = \text{Net Income} + \text{Depreciation \& Amortization} - \text{Gains on Property Sales} + \text{Losses on Sales}}
+    \end{equation}
+
+    \item \textbf{Adjusted Funds From Operations (AFFO):}
+    Measures economic cash flow available for distribution to shareholders:
+    \begin{equation}
+        \mathbf{\text{AFFO} = \text{FFO} - \text{Non-Cash Rent Adjustments} - \text{Maintenance Capex \& Leasing Costs}}
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\section{Hedge Fund Strategies Taxonomy}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.8cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Strategy Category} & \textbf{Core Investment Mechanics} & \textbf{Risk Profile \& Leverage} \\
+\hline
+\textbf{Long/Short Equity} & Long undervalued stocks and short overvalued stocks within the same sector. Varies net market exposure (e.g., 40\% net long). & Moderate volatility; captures alpha while dampening beta. \\
+\hline
+\textbf{Equity Market Neutral} & Exploits mispricings while strictly matching long and short dollar and factor exposures ($\beta_{\text{market}} = 0$, industry neutral). & Low market risk; highly dependent on statistical models and high leverage to amplify returns. \\
+\hline
+\textbf{Merger Arbitrage (Event-Driven)} & Long target shares and short acquirer shares in stock-for-stock M\&A deals to capture the deal spread ($P_{\text{offer}} - P_{\text{target}}$). & Asymmetric downside: steady small profits on closed deals, sharp catastrophic losses if deals collapse. \\
+\hline
+\textbf{Distressed Debt (Event-Driven)} & Purchases heavily discounted bonds or loans of financially troubled firms undergoing Chapter 11 reorganization or liquidation. & High illiquidity; legal and restructuring risk; loan-to-own private equity outcomes. \\
+\hline
+\textbf{Convertible Arbitrage (Relative Value)} & Long undervalued convertible bonds and short underlying common equity, hedging out equity risk to capture underpriced volatility. & Complex fixed-income and delta hedging; vulnerable to severe liquidity shocks. \\
+\hline
+\textbf{Global Macro} & Takes directional and thematic positions across global currencies, sovereign bond yields, equity indices, and commodities based on macroeconomic shifts. & Variable leverage; unconstrained mandate; performance uncorrelated with equity markets. \\
+\hline
+\end{tabularx}
+
+\section{Commodity Markets \& Futures Curve Dynamics}
+
+\begin{theorybox}{The Three Drivers of Commodity Futures Returns}
+\begin{equation}
+    \text{\textbf{Total Return}} = \text{\textbf{Spot Return}} + \text{\textbf{Roll Yield}} + \text{\textbf{Collateral Yield}}
+\end{equation}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Contango ($F > S$):} Storage and financing costs exceed convenience yield. Rolling long positions involves selling cheap near contracts and buying expensive distant contracts $\implies$ \textbf{Negative Roll Yield}.
+    \item \textbf{Backwardation ($F < S$):} High convenience yield due to physical inventory shortage. Rolling long positions involves selling expensive near contracts and buying cheaper distant contracts $\implies$ \textbf{Positive Roll Yield}.
+\end{itemize}
+\end{theorybox}
+
+\section{Alternative Investment Fee Structures \& Waterfalls}
+
+\subsection{Fee Mechanics: Management Fee vs.\ Incentive Fee}
+
+\begin{theorybox}{Fee Computational Architecture}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Management Fee:} Typically 1.5\% to 2.0\% per annum. Calculated on \textbf{committed capital} during investment phase; on \textbf{invested capital} thereafter.
+    \item \textbf{Incentive Fee (Carried Interest):} Typically 20\% of profits above a \textbf{hurdle rate} (e.g., 8\%).
+    \begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+        \item \textbf{Hard Hurdle:} Carried interest collected \textbf{only on profits in excess} of hurdle rate.
+        \item \textbf{Soft Hurdle:} Once hurdle rate is achieved, carried interest collected on \textbf{all profits} from dollar zero.
+        \item \textbf{High-Water Mark (HWM):} Carried interest collected only after all past cumulative net losses are recovered.
+    \end{itemize}
+\end{itemize}
+\end{theorybox}
+
+\subsection{Distribution Waterfalls: American vs.\ European}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Feature} & \textbf{American Waterfall (Deal-by-Deal)} & \textbf{European Waterfall (Whole-of-Fund)} \\
+\hline
+\textbf{Distribution Timing} & Carried interest is calculated and distributed on a transaction-by-transaction basis as each individual portfolio company is exited. & No carried interest is distributed until the LP has received 100\% of all contributed capital plus preferred return across the entire fund. \\
+\hline
+\textbf{GP vs.\ LP Favorability} & \textbf{GP-Friendly.} General Partner receives incentive profits early in the fund lifecycle. & \textbf{LP-Friendly.} Protects Limited Partners against early profits followed by later catastrophic losses. \\
+\hline
+\textbf{Clawback Mechanism} & \textbf{Mandatory.} Requires GP to return excess carried interest received on early deals if later deals generate cumulative net fund losses. & Typically unnecessary because the LP's aggregate principal is fully repaid prior to any carry distribution. \\
+\hline
+\end{tabularx}
+
+\section{Comprehensive Due Diligence Framework for Alternatives}
+
+\begin{matrixbox}{The Due Diligence Pillars}
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Investment Due Diligence:} Analyzes historical track record authenticity, factor and leverage attribution, benchmark appropriateness, style drift risk, and key-person risk.
+    \item \textbf{Operational Due Diligence (ODD):} Evaluates internal compliance infrastructure, independent pricing/valuation committees, tier-one external auditors and prime brokers, cash wire controls, and cyber-security resilience.
+\end{itemize}
+\end{matrixbox}
+
+\newpage
+
+
+
+\chapter{Portfolio Construction: Modern Portfolio Theory, Risk \& IPS}
+
+\section{The Portfolio Perspective \& Institutional Investor Archetypes}
+
+Modern portfolio theory asserts that an asset's risk and return should not be evaluated in isolation, but by how it contributes to the overall risk and return of an investor's entire wealth portfolio.
+
+\subsection{The Diversification Ratio}
+
+\begin{equation}
+    \text{\textbf{Diversification Ratio}} = \frac{\sigma_{\text{portfolio}}}{\sum_{i=1}^N w_i \sigma_i} \le 1.0
+\end{equation}
+Because cross-asset correlations are generally less than $+1.0$, the standard deviation of an unweighted or weighted portfolio is strictly less than the weighted average standard deviation of its constituent securities. A lower ratio denotes superior diversification efficiency.
+
+\subsection{Figure 11: Characteristics of Institutional Investors (Secret Sauce p.~192)}
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{2.2cm}|p{2.1cm}|p{2.3cm}|p{1.9cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Investor Type} & \textbf{Risk Tolerance} & \textbf{Investment Horizon} & \textbf{Liquidity Needs} & \textbf{Income Needs \& Key Constraints} \\
+\hline
+\textbf{Individuals} & Highly variable (life-cycle driven) & Highly variable (multi-stage) & Highly variable (cash reserves) & Tax optimization crucial (taxable accounts); personal milestones (retirement, bequest). \\
+\hline
+\textbf{Banks} & \textbf{Low} & \textbf{Short} & \textbf{High} & Must service demand deposits; strict Basel III capital/liquidity ratios (LCR, NSFR); short-term debt focus. \\
+\hline
+\textbf{Endowments} & \textbf{High} & \textbf{Long (Perpetual)} & \textbf{Low} & Support ongoing university operational budget; standard 4--5\% annual spending rule; illiquidity premium capture. \\
+\hline
+\textbf{Foundations} & \textbf{Medium to High} & \textbf{Long (Perpetual)} & \textbf{Moderate} & Mandated annual payout (e.g., US 5\% rule to preserve tax-exempt status); philanthropic grants. \\
+\hline
+\textbf{Insurance (Life)} & \textbf{Low} & \textbf{Long} & \textbf{Low to Moderate} & Fund predictable actuarial life mortality claims; Solvency II reserves; asset-liability duration matching. \\
+\hline
+\textbf{Insurance (P\&C)} & \textbf{Low} & \textbf{Short} & \textbf{High} & Highly unpredictable underwriting claims (natural disasters, property loss); liquid, short-duration debt. \\
+\hline
+\textbf{Mutual Funds} & Defined by fund mandate & Defined by fund mandate & \textbf{High} & Must satisfy daily retail investor redemptions without fire sales; pass-through tax entities. \\
+\hline
+\textbf{DB Pensions} & \textbf{High} (young plan)\par \textbf{Low} (mature plan) & \textbf{Long} (active plan)\par \textbf{Short} (mature plan) & \textbf{Low} (young plan)\par \textbf{High} (mature plan) & Contractual obligation to pay retiree lifetime pensions; ERISA / LDI liability matching; funded status critical. \\
+\hline
+\textbf{Sovereign Wealth} & \textbf{High} & \textbf{Long} & \textbf{Low} & Intergenerational wealth transfer, commodity revenue sterilization, or fiscal stabilization. \\
+\hline
+\end{tabularx}
+\end{center}
+
+\section{The Investment Policy Statement (IPS) Architecture}
+
+The Investment Policy Statement (IPS) serves as the foundational governance document governing all portfolio management decisions.
+
+\subsection{Risk Objectives: Ability vs.\ Willingness}
+
+\begin{trapbox}{Resolving the Ability vs.\ Willingness Conflict}
+An investor's overall risk tolerance is synthesized from two distinct dimensions:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Ability to Take Risk (Objective):} Dictated by financial status, investment horizon, net worth relative to liabilities, and stability of human capital income. Long horizons and high liquid reserves confer high ability.
+    \item \textbf{Willingness to Take Risk (Subjective):} Dictated by psychological comfort with market volatility and loss aversion.
+    \item \textbf{The Inviolable Resolution Rule:} If Ability is \textbf{LOW} but Willingness is \textbf{HIGH}, \textbf{ABILITY ALWAYS CONSTRAINS THE PORTFOLIO}. An advisor must never expose a client to risk they lack the financial capacity to absorb.
+    \item If Ability is \textbf{HIGH} but Willingness is \textbf{LOW}, the advisor should educate the client, but must not violate their psychological risk tolerance without consent.
+\end{itemize}
+\end{trapbox}
+
+\subsection{The RRTTLLU Constraints Framework}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.0cm}|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Constraint Element} & \textbf{Operational Definition \& Portfolio Application} \\
+\hline
+\textbf{Return Objective} & Specific nominal or real return target (e.g., inflation $+ 4\%$) required to fund future consumption or satisfy institutional spending rules. \\
+\hline
+\textbf{Risk Objective} & Quantified risk limits: maximum standard deviation ($\sigma$), target downside Tracking Error, or Value-at-Risk (VaR) thresholds. \\
+\hline
+\textbf{Time Horizon} & Length of time over which assets will be invested. Multi-stage horizons dictate changing asset allocations over life. \\
+\hline
+\textbf{Tax Considerations} & Differential tax treatments across capital gains, qualified dividends, and interest income. Location of assets between taxable and tax-exempt accounts. \\
+\hline
+\textbf{Liquidity Needs} & Anticipated cash outflows over the planning horizon (e.g., tuition, real estate down payment, emergency reserves). \\
+\hline
+\textbf{Legal \& Regulatory} & Statutory restrictions, such as ERISA fiduciary standards, UCITS concentration caps, and trust law governing prudent investor rules. \\
+\hline
+\textbf{Unique Circumstances} & Client-specific preferences: ESG mandates, religious restrictions, or concentrated illiquid holdings (e.g., founder equity). \\
+\hline
+\end{tabularx}
+
+\section{Modern Portfolio Theory \& Capital Allocation}
+
+\subsection{Two-Asset Portfolio Expected Return \& Variance}
+
+\begin{proofbox}{Mathematics of Two-Asset Diversification}
+\begin{align}
+    E(R_p) &= w_1 E(R_1) + w_2 E(R_2) \\[4pt]
+    \sigma_p^2 &= w_1^2 \sigma_1^2 + w_2^2 \sigma_2^2 + 2 w_1 w_2 \rho_{12} \sigma_1 \sigma_2
+\end{align}
+\textbf{Correlation Regimes:}
+\begin{itemize}[leftmargin=1.2em, itemsep=1pt]
+    \item \textbf{Perfect Positive ($\rho_{12} = +1$):} $\sigma_p = w_1 \sigma_1 + w_2 \sigma_2$. Pure linear combination; zero diversification benefit.
+    \item \textbf{Zero Correlation ($\rho_{12} = 0$):} $\sigma_p = \sqrt{w_1^2 \sigma_1^2 + w_2^2 \sigma_2^2} < w_1 \sigma_1 + w_2 \sigma_2$. Significant risk reduction.
+    \item \textbf{Perfect Negative ($\rho_{12} = -1$):} Complete risk elimination ($\sigma_p = 0$) achieved at weight $w_1 = \frac{\sigma_2}{\sigma_1 + \sigma_2}$.
+\end{itemize}
+\end{proofbox}
+
+\subsection{The Efficient Frontier, CAL \& Separation Theorem}
+
+\begin{theorybox}{Tobin's Two-Fund Separation Theorem}
+The portfolio choice problem cleanly separates into two completely independent decision steps:
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{The Investment Decision (Objective):} Determine the optimal risky tangent portfolio ($M$) on the Efficient Frontier. This step is identical for all rational investors regardless of personal risk preferences.
+    \item \textbf{The Financing Decision (Subjective):} Allocate total wealth between the risk-free asset ($R_f$) and the market portfolio ($M$) along the \textbf{Capital Allocation Line (CAL)}, dictated purely by the individual investor's risk-aversion coefficient ($A$).
+\end{enumerate}
+\end{theorybox}
+
+\begin{center}
+\resizebox{0.90\linewidth}{!}{
+\begin{tikzpicture}
+    % Grid 1: Efficient Frontier & CML
+    \begin{scope}[shift={(0,0)}]
+        \draw[->, thick, SlateGrey] (0,0) -- (5.0,0) node[right, font=\scriptsize] {Total Risk ($\sigma$)};
+        \draw[->, thick, SlateGrey] (0,0) -- (0,3.6) node[above, font=\scriptsize] {Expected Return $E(R)$};
+
+        % Markowitz Bullet
+        \draw[very thick, RoyalBlue] (1.2, 1.4) to[out=60, in=190] (4.2, 3.2) node[right, font=\tiny\bfseries] {Efficient Frontier};
+        \draw[thick, dashed, SlateGrey] (1.2, 1.4) to[out=-40, in=170] (4.2, 0.4);
+
+        % CML Line
+        \draw[thick, ForestGreen] (0, 0.8) -- (4.5, 3.4) node[right, font=\tiny\bfseries] {CML (Slope = Sharpe)};
+        \filldraw[ForestGreen] (0, 0.8) circle (1.5pt) node[left, font=\tiny] {$R_f$};
+        \filldraw[RoyalBlue] (2.2, 2.05) circle (1.8pt) node[above left, font=\tiny\bfseries] {Market $M$};
+
+        \node[above, font=\footnotesize\bfseries] at (2.2, 3.4) {Capital Market Line ($\sigma$)};
+    \end{scope}
+
+    % Grid 2: Security Market Line
+    \begin{scope}[shift={(6.2,0)}]
+        \draw[->, thick, SlateGrey] (0,0) -- (5.0,0) node[right, font=\scriptsize] {Systematic Risk ($\beta$)};
+        \draw[->, thick, SlateGrey] (0,0) -- (0,3.6) node[above, font=\scriptsize] {Expected Return $E(R)$};
+
+        % SML Line
+        \draw[very thick, DarkCrimson] (0, 0.8) -- (4.5, 3.2) node[right, font=\tiny\bfseries] {SML (Slope = ERP)};
+        \filldraw[DarkCrimson] (0, 0.8) circle (1.5pt) node[left, font=\tiny] {$R_f$};
+        \filldraw[DarkCrimson] (2.2, 2.0) circle (1.8pt) node[below right, font=\tiny\bfseries] {Market ($\beta=1$)};
+        \draw[dotted, SlateGrey] (2.2, 0) -- (2.2, 2.0);
+
+        % Alpha Mispricing
+        \filldraw[ForestGreen] (1.5, 2.2) circle (1.5pt) node[above, font=\tiny\bfseries] {Undervalued ($\alpha > 0$)};
+        \filldraw[DarkCrimson] (3.2, 1.8) circle (1.5pt) node[below, font=\tiny\bfseries] {Overvalued ($\alpha < 0$)};
+
+        \node[above, font=\footnotesize\bfseries] at (2.2, 3.4) {Security Market Line ($\beta$)};
+    \end{scope}
+\end{tikzpicture}
+}
+\end{center}
+
+\section{Asset Allocation Architecture \& Rebalancing Corridors}
+
+\subsection{Strategic (SAA) vs.\ Tactical (TAA) Asset Allocation}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Allocation Dimension} & \textbf{Strategic Asset Allocation (SAA)} & \textbf{Tactical Asset Allocation (TAA)} \\
+\hline
+\textbf{Time Horizon} & Long-term (5--20 years). Re-evaluated periodically. & Short-to-intermediate term (months to quarters). \\
+\hline
+\textbf{Analytical Driver} & Long-term Capital Market Expectations (CMEs) and investor risk/return objectives. & Transitory market mispricings and short-term economic momentum anomalies. \\
+\hline
+\textbf{Active Risk (Tracking)} & Forms the zero active-risk policy benchmark portfolio. & Deliberate active tilt away from SAA to capture tactical alpha. \\
+\hline
+\end{tabularx}
+
+\subsection{Portfolio Rebalancing Corridors: Economic Determinants}
+
+\begin{theorybox}{Optimal Rebalancing Corridor Widths}
+Rebalancing involves restoring portfolio weights back to target SAA when market movements trigger drift:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+    \item \textbf{Transaction Costs:} Higher transaction costs / illiquidity $\implies$ \textbf{Wider Corridors} (avoid costly frequent turnover).
+    \item \textbf{Asset Volatility:} Higher asset class volatility $\implies$ \textbf{Narrower Corridors} (prevents rapid accumulation of unmanaged risk).
+    \item \textbf{Correlation with Other Holdings:} Higher correlation $\implies$ \textbf{Wider Corridors} (drifting together preserves relative balance).
+    \item \textbf{Client Risk Aversion:} Higher risk aversion $\implies$ \textbf{Narrower Corridors} (tight risk control).
+    \item \textbf{Tax Considerations:} Taxable accounts $\implies$ \textbf{Wider Corridors} (defers capital gains realization).
+\end{itemize}
+\end{theorybox}
+
+\section{Downside Risk Metrics: VaR \& Expected Shortfall}
+
+Traditional standard deviation treats upside and downside volatility symmetrically. Institutional risk management focuses on \textbf{downside asymmetric risk}:
+
+\begin{theorybox}{Downside Risk Measurement Suite}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Target Downside Deviation (Semi-Deviation):}
+    Considers returns falling strictly below target benchmark $B$:
+    \begin{equation}
+        s_{\text{target}} = \sqrt{\frac{\sum_{t=1}^n \min(0, R_t - B)^2}{n - 1}}
+    \end{equation}
+
+    \item \textbf{Value-at-Risk (VaR):}
+    The minimum expected loss over a specific time horizon $T$ at a given confidence level ($1 - \alpha$).
+    Under the Parametric (Delta-Normal) Method:
+    \begin{equation}
+        \text{\textbf{VaR}} = -[\mu_p - z_\alpha \cdot \sigma_p] \times \text{Portfolio Value}
+    \end{equation}
+    Where $z_{0.05} = 1.645$ and $z_{0.01} = 2.326$ (one-tailed critical values).
+
+    \item \textbf{Conditional VaR (CVaR / Expected Shortfall):}
+    The expected value of the loss \textbf{conditional on the loss exceeding the VaR threshold}:
+    \begin{equation}
+        \text{CVaR} = E[L \mid L > \text{VaR}]
+    \end{equation}
+    CVaR is a coherent risk measure that captures catastrophic tail risk beyond VaR.
+\end{enumerate}
+\end{theorybox}
+
+\section{The Capital Asset Pricing Model (CAPM) \& Security Market Line (SML)}
+
+\begin{proofbox}{Derivation of Systematic Risk Beta ($\beta$) \& SML}
+\begin{equation}
+    \mathbf{\beta_i = \frac{\text{Cov}(R_i, R_m)}{\sigma_m^2} = \rho_{i,m} \frac{\sigma_i}{\sigma_m}}
+\end{equation}
+\textbf{The Security Market Line (CAPM Equation):}
+\begin{equation}
+    E(R_i) = R_f + \beta_i \left[ E(R_m) - R_f \right]
+\end{equation}
+\textbf{Jensen's Alpha Evaluation:}
+\begin{equation}
+    \text{Alpha } \alpha_i = R_{i,\text{forecast}} - \left[ R_f + \beta_i (R_m - R_f) \right]
+\end{equation}
+If $\alpha > 0 \implies$ \textbf{Undervalued} (Plots above SML $\implies$ Buy). If $\alpha < 0 \implies$ \textbf{Overvalued} (Plots below SML $\implies$ Sell).
+\end{proofbox}
+
+\section{Portfolio Performance Evaluation: Risk-Adjusted Ratios}
+
+\begin{theorybox}{Portfolio Performance Metrics}
+\begin{enumerate}[leftmargin=1.5em, itemsep=4pt]
+    \item \textbf{Sharpe Ratio (Total Risk):}
+    \begin{equation}
+        \text{SR}_p = \frac{R_p - R_f}{\sigma_p}
+    \end{equation}
+    \item \textbf{Treynor Ratio (Systematic Risk):}
+    \begin{equation}
+        \text{TR}_p = \frac{R_p - R_f}{\beta_p}
+    \end{equation}
+    \item \textbf{$M^2$ (Modigliani--Modigliani Measure):}
+    \begin{equation}
+        M^2 = (R_p - R_f) \frac{\sigma_m}{\sigma_p} - (R_m - R_f) = \text{SR}_p \cdot \sigma_m - (R_m - R_f)
+    \end{equation}
+    \item \textbf{Information Ratio (IR):}
+    \begin{equation}
+        \text{IR} = \frac{R_p - R_B}{\sigma_{(R_p - R_B)}} = \frac{\text{Active Return}}{\text{Tracking Error}}
+    \end{equation}
+\end{enumerate}
+\end{theorybox}
+
+\section{Behavioral Finance: Cognitive Errors vs.\ Emotional Biases}
+
+\begin{tabularx}{\linewidth}{|>{\bfseries}p{3.2cm}|Y|Y|}
+\hline
+\rowcolor{HeaderBg}
+\textbf{Behavioral Dimension} & \textbf{Cognitive Errors (Information Processing / Beliefs)} & \textbf{Emotional Biases (Psychological / Impulsive)} \\
+\hline
+\textbf{Underlying Mechanism} & Stem from faulty reasoning, heuristic shortcuts, or informational processing limitations. & Stem from emotional impulses, feelings, or subconscious psychological defense mechanisms. \\
+\hline
+\textbf{Corrective Approach} & \textbf{Can be mitigated} through education, training, and objective decision-making frameworks. & \textbf{Must be accommodated} in portfolio construction; extremely difficult to train away. \\
+\hline
+\textbf{Key Biases} &
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item \textbf{Conservatism:} Underreacting to new information.
+    \item \textbf{Confirmation:} Seeking only supporting evidence.
+    \item \textbf{Representativeness:} Classifying based on past stereotypes.
+    \item \textbf{Anchoring:} Over-relying on initial figures.
+    \item \textbf{Mental Accounting:} Treating money differently based on source or use.
+\end{itemize} &
+\begin{itemize}[leftmargin=1.1em, itemsep=1pt]
+    \item \textbf{Loss Aversion:} Disutility of loss is $\approx 2\times$ utility of equal gain.
+    \item \textbf{Overconfidence:} Overestimating knowledge and underestimating risk.
+    \item \textbf{Endowment:} Valuing owned assets higher than unowned ones.
+    \item \textbf{Status Quo:} Inertia; failing to rebalance.
+    \item \textbf{Regret Aversion:} Avoiding decisions to avoid feeling regret.
+\end{itemize} \\
+\hline
+\end{tabularx}
+
+\newpage
+
+
+\end{document}

@@ -1,0 +1,2005 @@
+[
+  {
+    "id": "MOCK9-S1-Q001",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard I(A) Knowledge of the Law",
+    "difficulty": "Medium",
+    "questionText": "An investment analyst in Market Alpha (stricter securities laws regarding selective disclosure) conducts research on an issuer in Market Beta (less restrictive disclosure rules). Under CFA Institute Standard I(A) [Set 9], the analyst must adhere to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "the less restrictive law of Market Beta to encourage capital formation.",
+      "B": "the stricter law of Market Alpha or the Code and Standards, whichever is stricter.",
+      "C": "local Market Beta rules at the analyst's sole discretion."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard I(A) Knowledge of the Law dictates that when applicable laws and regulations conflict with the Code and Standards, members must adhere to the stricter law, rule, or regulation.\nA. Incorrect because members cannot default to a less strict standard.\nC. Incorrect because members have no discretion to choose lower standards.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q001"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q002",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard I(B) Independence and Objectivity",
+    "difficulty": "Medium",
+    "questionText": "A sell-side equity research analyst covers a major infrastructure contractor. The corporate finance arm of the analyst's broker is bidding for a lead underwriting mandate. The investment bankers request that the analyst review and adjust revenue forecasts prior to report release [Set 9]. To comply with Standard I(B), the analyst should:",
+    "questionType": "standard",
+    "choices": {
+      "A": "permit bankers to review factual details only, strictly withholding valuation estimates and recommendations.",
+      "B": "share the full report with bankers provided compliance is copied on all emails.",
+      "C": "refuse to share any draft reports, earnings projections, or recommendations with investment banking personnel."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nC. Correct because maintaining independence and objectivity under Standard I(B) requires a strict firewall between equity research and investment banking.\nA. Incorrect because sharing drafts with bankers bidding on a mandate creates an unacceptable conflict.\nB. Incorrect because copying compliance does not cure the compromise of independence.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q002"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q003",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard I(C) Misrepresentation",
+    "difficulty": "Medium",
+    "questionText": "A portfolio manager presents simulated backtested performance of an algorithmic quantitative momentum model, titling the presentation 'Historical Portfolio Returns 2019-2024' without disclosing that the results were backtested rather than live traded [Set 9]. Has the manager violated Standard I(C)?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No, because the algorithm logic is mathematically sound.",
+      "B": "Yes, because presenting simulated paper results as actual historical portfolio performance misrepresents operational reality.",
+      "C": "No, provided the manager discloses trading fees in an appendix footnote."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard I(C) Misrepresentation prohibits members from misrepresenting performance. Failing to clearly label backtested results as simulated paper models misleads prospective clients.\nA. Incorrect because mathematical validity does not cure the misrepresentation.\nC. Incorrect because footnotes cannot cure a fundamentally misleading presentation.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q003"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q004",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard I(D) Misconduct",
+    "difficulty": "Medium",
+    "questionText": "A portfolio analyst is convicted of misdemeanor trespassing following a nonviolent environmental protest at an offshore energy terminal [Set 9]. Does this conviction constitute a violation of Standard I(D) Misconduct?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Yes, because any criminal conviction tarnishes the CFA charter.",
+      "B": "No, because nonviolent civil disobedience that does not involve dishonesty, fraud, deceit, or professional competence does not violate Standard I(D).",
+      "C": "Yes, unless the analyst reports the conviction to the Professional Conduct Program within 24 hours."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard I(D) Misconduct addresses professional conduct involving dishonesty, fraud, deceit, or acts reflecting adversely on professional reputation and competence. Nonviolent civil disobedience does not inherently violate Standard I(D).\nA. Incorrect because minor misdemeanors without dishonesty do not violate Standard I(D).\nC. Incorrect because reporting timing does not alter the underlying classification.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q004"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q005",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard II(A) Material Nonpublic Information",
+    "difficulty": "Medium",
+    "questionText": "An equity research analyst collects nonmaterial logistics data, warehouse utilization rates, and freight bills from independent transport carriers, concluding that a prominent retailer will miss quarterly revenue estimates by 15% [Set 9]. The analyst downgrades the stock. Has the analyst violated Standard II(A)?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Yes, because the investment conclusion had a material downward effect on share price.",
+      "B": "No, because the analyst reached the conclusion using the mosaic theory.",
+      "C": "Yes, unless the analyst requested written verification from the retailer's investor relations team."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because under the mosaic theory, analysts are free to act on investment conclusions reached through the collection and analysis of nonmaterial nonpublic information combined with public data.\nA. Incorrect because the mosaic theory protects diligent synthesis of nonmaterial data.\nC. Incorrect because issuer verification is neither required nor standard.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q005"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q006",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard II(B) Market Manipulation",
+    "difficulty": "Medium",
+    "questionText": "A proprietary trader enters aggressive small-sized buy orders in an illiquid security in the final five minutes of trading specifically to drive the closing price higher and avoid a margin call [Set 9]. This practice is classified as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "information-based market manipulation.",
+      "B": "transaction-based market manipulation.",
+      "C": "legitimate liquidity provision."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard II(B) prohibits transaction-based manipulation, including 'marking the close' to artificially distort market prices.\nA. Incorrect because information-based manipulation involves spreading false rumors.\nC. Incorrect because trading solely to manipulate price is abusive.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q006"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q007",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard III(A) Loyalty, Prudence, and Care",
+    "difficulty": "Medium",
+    "questionText": "A pension fund manager is directed by the corporate plan sponsor's CFO to direct client brokerage commissions to purchase administrative accounting software for corporate headquarters [Set 9]. To comply with Standard III(A), the manager must:",
+    "questionType": "standard",
+    "choices": {
+      "A": "decline the request, because client brokerage commissions (soft dollars) must directly benefit plan beneficiaries.",
+      "B": "comply with the request, because the CFO represents the hiring entity.",
+      "C": "comply only if the corporate accounting software helps maintain corporate sponsor solvency."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because under Standard III(A), the manager owes fiduciary duty to plan beneficiaries, not the sponsoring company. Soft dollars are the property of the plan and must provide direct investment decision-making benefit to beneficiaries.\nB. Incorrect because fiduciary duty runs to beneficiaries.\nC. Incorrect because indirect corporate benefit cannot justify diverting client commission assets.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q007"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q008",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard III(B) Fair Dealing",
+    "difficulty": "Medium",
+    "questionText": "An investment research director upgrades a stock from Hold to Buy. The firm emails the upgrade to premium hedge fund clients at 8:00 AM, posts it on the client web portal at 8:30 AM, and calls retail clients at 9:00 AM [Set 9]. This practice violates:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Standard III(B) Fair Dealing because all clients must be given a fair and concurrent opportunity to act on recommendations.",
+      "B": "Standard I(B) Independence only.",
+      "C": "neither standard, provided tiered service fees are disclosed in client agreements."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard III(B) Fair Dealing requires members to treat all clients fairly when disseminating recommendations, providing a concurrent opportunity to act.\nB. Incorrect because Fair Dealing is the primary violation.\nC. Incorrect because disclosure does not excuse giving select clients advance trading access.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q008"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q009",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard III(C) Suitability",
+    "difficulty": "Medium",
+    "questionText": "A conservative wealth client with an objective of capital preservation demands that 40% of their portfolio be allocated to a speculative, illiquid cryptocurrency hedge fund [Set 9]. Under Standard III(C), the adviser's most appropriate initial step is to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "execute the trade as requested because the client owns the capital.",
+      "B": "educate the client on how the trade contradicts their IPS, assess portfolio impact, and discuss amending the IPS or executing the trade in a separate unsolicited account.",
+      "C": "automatically amend the client's risk profile to aggressive without client consultation."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because under Standard III(C) Suitability, advisers must explain how an unsolicited trade contradicts the IPS and discuss portfolio impact before execution.\nA. Incorrect because advisers have a duty of suitability and cannot blindly execute unsuitable trades.\nC. Incorrect because advisers cannot unilaterally alter an IPS.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q009"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q010",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard III(D) Performance Presentation",
+    "difficulty": "Medium",
+    "questionText": "An investment management firm excludes terminated accounts from its 10-year composite performance record presented to institutional prospects [Set 9]. This practice violates Standard III(D) because it:",
+    "questionType": "standard",
+    "choices": {
+      "A": "introduces survivorship bias, presenting an artificially inflated and misleading historical performance record.",
+      "B": "violates copyright laws regarding past client data.",
+      "C": "is permissible if terminated accounts were unprofitable."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard III(D) Performance Presentation requires fair, accurate, and complete performance. Excluding terminated accounts introduces survivorship bias, inflating reported returns.\nB. Incorrect because copyright is not the issue.\nC. Incorrect because terminated accounts must be included for the historical periods managed.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q010"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q011",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard III(E) Preservation of Confidentiality",
+    "difficulty": "Medium",
+    "questionText": "A wealth manager receives a legally binding court subpoena commanding disclosure of account statements for a client undergoing a federal tax fraud prosecution [Set 9]. Under Standard III(E), the manager should:",
+    "questionType": "standard",
+    "choices": {
+      "A": "refuse to comply to maintain absolute client confidentiality.",
+      "B": "comply with the legal subpoena after consulting legal counsel.",
+      "C": "inform the client and destroy the account records."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard III(E) provides explicit exceptions to confidentiality when disclosure is required by law (such as a valid subpoena) or involves illegal activity.\nA. Incorrect because legal subpoenas override confidentiality.\nC. Incorrect because destroying records is illegal.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q011"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q012",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard IV(A) Loyalty to Employers",
+    "difficulty": "Medium",
+    "questionText": "While still employed at an advisory firm, an analyst registers an independent investment boutique, leases office space, and solicits firm colleagues during working hours to join the venture upon launch [Set 9]. The analyst has violated:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Standard IV(A) Loyalty by soliciting colleagues during working hours and competing while employed.",
+      "B": "Standard I(A) Knowledge of the Law only.",
+      "C": "neither standard, because employees have an absolute right to prepare for future employment."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard IV(A) Loyalty requires members to act for their employer's benefit. While making basic preparations is permissible, soliciting colleagues or clients during employment violates loyalty.\nB. Incorrect because Loyalty is the primary violation.\nC. Incorrect because soliciting colleagues during work hours harms the employer.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q012"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q013",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard IV(B) Additional Compensation Arrangements",
+    "difficulty": "Medium",
+    "questionText": "A client offers a portfolio manager a luxury yacht charter for two weeks if the portfolio exceeds its benchmark by 400 basis points this calendar year [Set 9]. Under Standard IV(B), the manager must:",
+    "questionType": "standard",
+    "choices": {
+      "A": "decline the offer under all circumstances.",
+      "B": "obtain prior written permission from their employer before accepting the contingent compensation arrangement.",
+      "C": "accept the offer and disclose it in the annual compliance questionnaire after the performance is realized."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard IV(B) Additional Compensation Arrangements requires members to obtain prior written consent from their employer before accepting gifts or compensation that creates a potential conflict of interest.\nA. Incorrect because additional compensation is permitted if disclosed and approved in writing in advance.\nC. Incorrect because prior approval is mandatory.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q013"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q014",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard IV(C) Responsibilities of Supervisors",
+    "difficulty": "Medium",
+    "questionText": "A chief compliance officer repeatedly warns executive management that the firm lacks automated trade surveillance to detect insider trading, but management denies budget approval [Set 9]. To comply with Standard IV(C), the supervisor should:",
+    "questionType": "standard",
+    "choices": {
+      "A": "continue relying on manual sample spot-checks.",
+      "B": "decline supervisory responsibility in writing until adequate compliance systems are implemented.",
+      "C": "file a public whistleblower complaint immediately."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard IV(C) Responsibilities of Supervisors states that if an adequate compliance system cannot be instituted, a member must decline supervisory responsibility in writing.\nA. Incorrect because ineffective manual spot-checks known to be insufficient fail supervisory obligations.\nC. Incorrect because declining supervisory responsibility is the appropriate professional remedy.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q014"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q015",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard V(A) Diligence and Reasonable Basis",
+    "difficulty": "Medium",
+    "questionText": "An equity analyst receives an unsolicited research report from a prestigious global investment bank recommending a 'Strong Buy' on an emerging cloud computing firm. The analyst copies the earnings model into their firm's research report and issues a Buy rating without independently reviewing assumptions or financial statements [Set 9]. Has the analyst violated Standard V(A)?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No, because relying on premier investment bank research is standard industry practice.",
+      "B": "Yes, because the analyst failed to exercise diligence and form an independent reasonable basis.",
+      "C": "No, provided the analyst cites the investment bank as the source."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard V(A) Diligence and Reasonable Basis requires members to exercise thoroughness and independence in analyzing investments. Copying third-party models without independent verification lacks a reasonable basis.\nA. Incorrect because relying blindly on external research without diligence is prohibited.\nC. Incorrect because attribution cures plagiarism, but does not satisfy diligence.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q015"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q016",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard V(B) Communication with Clients",
+    "difficulty": "Medium",
+    "questionText": "When communicating with clients regarding an equity strategy, an adviser states: 'Based on our macroeconomic forecasting model, the portfolio will deliver an 11% return next year with zero probability of negative return' [Set 9]. This statement violates Standard V(B) because it:",
+    "questionType": "standard",
+    "choices": {
+      "A": "fails to disclose the historical standard deviation of the benchmark.",
+      "B": "fails to distinguish between factual statements and forward-looking opinions, and misleadingly implies a guarantee on risky assets.",
+      "C": "omits the adviser's personal tax records."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard V(B) requires members to distinguish clearly between facts and opinions and communicate investment risks accurately without implying guaranteed returns.\nA. Incorrect because benchmark omission is not the primary violation.\nC. Incorrect because personal tax records are irrelevant.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q016"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q017",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard V(C) Record Retention",
+    "difficulty": "Medium",
+    "questionText": "In the absence of local regulatory guidance or specific corporate policy, the CFA Institute recommendation for the minimum retention period for records supporting investment analysis and recommendations is [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "three years.",
+      "B": "five years.",
+      "C": "seven years."
+    },
+    "correctAnswer": "C",
+    "explanation": "Solution\nC. Correct because Standard V(C) Record Retention recommends that members maintain records supporting investment recommendations and client communications for at least seven years in the absence of local regulatory mandates.\nA. Incorrect because three years is insufficient.\nB. Incorrect because five years is not the recommended standard.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q017"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q018",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard VI(A) Disclosure of Conflicts",
+    "difficulty": "Medium",
+    "questionText": "An analyst's spouse owns a material beneficial interest in convertible notes of an enterprise the analyst covers. The analyst publishes an initiation report with a Buy rating without disclosing the spouse's holding [Set 9]. Has the analyst violated Standard VI(A)?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No, because spouses maintain separate legal property rights.",
+      "B": "Yes, because beneficial ownership by family members represents a material conflict of interest that must be prominently disclosed.",
+      "C": "No, provided the analyst does not trade personal shares."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard VI(A) Disclosure of Conflicts requires full disclosure of all matters, including family and beneficial ownership, that could reasonably be perceived to impair independence and objectivity.\nA. Incorrect because family holdings represent material conflicts.\nC. Incorrect because disclosure is mandatory regardless of personal trading.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q018"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q019",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard VI(B) Priority of Transactions",
+    "difficulty": "Medium",
+    "questionText": "A portfolio manager manages discretionary accounts for clients and also manages an investment account for their non-dependent adult sibling who pays standard advisory fees [Set 9]. When allocating shares of an oversubscribed hot IPO, the manager should:",
+    "questionType": "standard",
+    "choices": {
+      "A": "exclude the sibling's account entirely to prevent appearances of impropriety.",
+      "B": "treat the sibling's account equally with all other regular client accounts on a pro-rata basis.",
+      "C": "subordinate the sibling's account, allocating shares only after all clients are filled."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because under Standard VI(B) Priority of Transactions, client accounts of family members who pay normal fees must be treated equally with all other client accounts.\nA. Incorrect because excluding a bona fide client is unfair.\nC. Incorrect because subordination applies only to personal or beneficial accounts of the manager.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q019"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q020",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard VI(C) Referral Fees",
+    "difficulty": "Medium",
+    "questionText": "An independent adviser agrees to pay a local estate planning attorney 15% of annual client management fees for every client referred by the attorney [Set 9]. Under Standard VI(C), the adviser must:",
+    "questionType": "standard",
+    "choices": {
+      "A": "disclose the referral fee arrangement and compensation terms in writing to prospective clients prior to agreement.",
+      "B": "decline all referral fees because third-party referral compensation is prohibited.",
+      "C": "disclose the referral arrangement only if requested by the client in writing."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because Standard VI(C) Referral Fees requires members to disclose to employers, clients, and prospective clients, prior to entering into any formal agreement, any consideration paid or received for referrals.\nA. Incorrect because disclosure must occur in advance.\nB. Incorrect because referral fees are permitted if fully disclosed.\nC. Incorrect because disclosure is mandatory.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q020"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q021",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Standard VII(A) Conduct in CFA Programs",
+    "difficulty": "Medium",
+    "questionText": "After sitting for the CFA Level I exam, a candidate writes on an online candidate forum: 'Make sure to study convexity adjustment approximations thoroughly; question 44 on our exam tested that exact formula' [Set 9]. Has the candidate violated Standard VII(A)?",
+    "questionType": "standard",
+    "choices": {
+      "A": "No, because the candidate was offering general curriculum study advice.",
+      "B": "Yes, because disclosing specific question topics and exam content violates candidate confidentiality agreements.",
+      "C": "No, provided the candidate did not post the numerical answer."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Standard VII(A) prohibits candidates from disclosing confidential exam material, specific questions, or topical question distribution experienced on the exam.\nA. Incorrect because study advice does not excuse breaching exam confidentiality.\nC. Incorrect because disclosing specific question content violates the standard even if answers are omitted.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q021"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q022",
+    "session": 1,
+    "topic": "Ethical and Professional Standards",
+    "subtopic": "Global Investment Performance Standards (GIPS)",
+    "difficulty": "Medium",
+    "questionText": "Under the Global Investment Performance Standards (GIPS), which of the following statements regarding compliance is most accurate [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "A firm may claim GIPS compliance for a specific high-performing composite even if the rest of the firm is non-compliant.",
+      "B": "GIPS compliance must be applied and claimed on a firm-wide basis; compliance cannot be claimed for a single composite.",
+      "C": "Independent third-party verification is legally mandatory for any firm claiming GIPS compliance."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because GIPS compliance is a firm-wide requirement. A firm cannot claim compliance for a single composite, strategy, or division; the entire defined firm must comply with GIPS.\nA. Incorrect because single-composite claims are strictly prohibited.\nC. Incorrect because verification is voluntary and strongly recommended, but not mandatory to claim compliance.",
+    "tags": [
+      "ethics",
+      "mock-9",
+      "q022"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q023",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Rates and Returns",
+    "difficulty": "Medium",
+    "questionText": "An investment account quotes a stated nominal interest rate of 7.2% per year with 12 compounding periods annually [Set 9]. The effective annual rate (EAR) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "7.20%",
+      "B": "7.44%",
+      "C": "7.79%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because EAR = (1 + r/m)^m - 1 = (1 + 0.07200000000000001/12)^12 - 1 = 7.44%.\nA. Incorrect because 7.20% is the nominal rate without compounding.\nC. Incorrect calculation error.",
+    "tags": [
+      "quant",
+      "ear",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q024",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Time Value of Money in Finance",
+    "difficulty": "Medium",
+    "questionText": "An investor seeks to purchase an ordinary annuity that will pay $25,000 at the end of each year for 5 years [Set 9]. If the appropriate discount rate is 8.0%, the present value of this annuity is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$89,836",
+      "B": "$99,818",
+      "C": "$125,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because PV = PMT * [(1 - (1 + r)^(-n)) / r] = $25,000 * [(1 - 1.080^(-5)) / 0.08] = $99,818.\nA. Incorrect calculation error.\nC. Incorrect because $125,000 represents undiscounted cash flows.",
+    "tags": [
+      "quant",
+      "tvm",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q025",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Time Value of Money in Finance",
+    "difficulty": "Medium",
+    "questionText": "A university endowment receives an initial cash grant of $60,000 one year from today, which is projected to grow at a constant perpetual rate of 3.5% annually [Set 9]. If the required rate of return is 8.5%, the present value of this growing perpetuity is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$705,882",
+      "B": "$1,200,000",
+      "C": "$1,500,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because PV = CF1 / (r - g) = $60,000 / (0.085 - 0.035) = $1,200,000.\nA. Incorrect because it ignores perpetual growth g.\nC. Incorrect calculation error.",
+    "tags": [
+      "quant",
+      "tvm",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q026",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "An analyst observes the following 5-year historical annual returns for an equity portfolio [Set 9]:\n\n[TABLE]\n\nThe geometric mean annual return of this portfolio is closest to:",
+    "questionType": "table",
+    "choices": {
+      "A": "3.84%",
+      "B": "5.34%",
+      "C": "5.60%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because R_G = [(1 + R1)...(1 + Rn)]^(1/n) - 1 = 5.34%.\nA. Incorrect calculation error.\nC. Incorrect because 5.60% is the arithmetic mean, which overstates multi-period compounding.",
+    "tableData": {
+      "headers": [
+        "Year",
+        "Portfolio Return"
+      ],
+      "rows": [
+        [
+          "Year 1",
+          "+8.0%"
+        ],
+        [
+          "Year 2",
+          "-4.0%"
+        ],
+        [
+          "Year 3",
+          "+14.0%"
+        ],
+        [
+          "Year 4",
+          "+12.0%"
+        ],
+        [
+          "Year 5",
+          "-2.0%"
+        ]
+      ],
+      "alignments": [
+        "left",
+        "right"
+      ]
+    },
+    "tags": [
+      "quant",
+      "geometric-mean",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q027",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "An investor purchases an equal dollar amount ($5,000) of shares at four successive quarterly intervals at the following prices [Set 9]:\n\n[TABLE]\n\nThe average purchase price per share (harmonic mean) is closest to:",
+    "questionType": "table",
+    "choices": {
+      "A": "$78.39",
+      "B": "$85.21",
+      "C": "$86.25"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because for periodic investments of equal dollar amounts, average cost per share is the harmonic mean: X_H = n / sum(1/X_i) = $85.21.\nA. Incorrect calculation error.\nC. Incorrect because arithmetic mean overstates average cost.",
+    "tableData": {
+      "headers": [
+        "Quarter",
+        "Purchase Price"
+      ],
+      "rows": [
+        [
+          "Quarter 1",
+          "$80.00"
+        ],
+        [
+          "Quarter 2",
+          "$100.00"
+        ],
+        [
+          "Quarter 3",
+          "$75.00"
+        ],
+        [
+          "Quarter 4",
+          "$90.00"
+        ]
+      ],
+      "alignments": [
+        "left",
+        "right"
+      ]
+    },
+    "tags": [
+      "quant",
+      "harmonic-mean",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q028",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "According to Chebyshev's inequality, for any distribution with finite variance, the minimum proportion of observations lying within k = 2.6 standard deviations of the mean is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "75.2%",
+      "B": "85.2%",
+      "C": "93.2%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Chebyshev's minimum proportion is 1 - 1/k^2 = 85.2%.\nA. Incorrect calculation error.\nC. Incorrect because it exceeds Chebyshev's lower bound.",
+    "tags": [
+      "quant",
+      "chebyshev's-inequality",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q029",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Probability Trees and Conditional Expectations",
+    "difficulty": "Medium",
+    "questionText": "An economic forecast assigns a 45% prior probability of a downturn. If a downturn occurs, the probability of earnings contraction is 75%. If an expansion occurs, the probability of contraction is 15%. If earnings contract, the posterior probability of a downturn using Bayes' formula is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "55.2%",
+      "B": "68.2%",
+      "C": "75.0%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because P(Downturn | Contraction) = [P(Contraction | Downturn) * P(Downturn)] / P(Contraction) = (0.75 * P_prior) / P_total = 68.2%.\nA. Incorrect calculation error.\nC. Incorrect because it equals the conditional probability.",
+    "tags": [
+      "quant",
+      "bayes-formula",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q030",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Portfolio Mathematics",
+    "difficulty": "Medium",
+    "questionText": "Asset A has standard deviation 14%, Asset B has standard deviation 20%, and their correlation coefficient is 0.45. The covariance between Asset A and Asset B is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.01%",
+      "B": "1.26%",
+      "C": "2.80%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Cov(A, B) = rho * sigma_A * sigma_B = 0.45 * 0.14 * 0.20 = 1.26%.\nA. Incorrect calculation error.\nC. Incorrect because it assumes correlation of 1.0.",
+    "tags": [
+      "quant",
+      "covariance-and-correlation",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q031",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Estimation and Inference",
+    "difficulty": "Medium",
+    "questionText": "A sample of n = 66 observations is drawn from an unknown distribution with population standard deviation 12%. According to the Central Limit Theorem, the standard error of the sample mean is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.92%",
+      "B": "1.48%",
+      "C": "12.00%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because by the Central Limit Theorem, standard error = sigma / sqrt(n) = 12 / sqrt(66) = 1.48%.\nA. Incorrect calculation error.\nC. Incorrect because 12% is the population standard deviation.",
+    "tags": [
+      "quant",
+      "central-limit-theorem",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q032",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Hypothesis Testing",
+    "difficulty": "Medium",
+    "questionText": "In statistical hypothesis testing [Set 9], a Type I error is best defined as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "failing to reject a false null hypothesis.",
+      "B": "rejects a true null hypothesis.",
+      "C": "rejecting a false alternative hypothesis."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a Type I error occurs when a researcher incorrectly rejects a true null hypothesis (probability alpha).\nA. Incorrect because failing to reject a false null hypothesis is a Type II error (probability beta).\nC. Incorrect terminology.",
+    "tags": [
+      "quant",
+      "type-i-and-type-ii-errors",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q033",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Hypothesis Testing",
+    "difficulty": "Medium",
+    "questionText": "An analyst tests whether portfolio mean returns exceed 10%. A sample of n = 25 months yields mean return 13.7% with sample standard deviation 4.0%. The calculated t-statistic is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "3.70",
+      "B": "4.62",
+      "C": "6.01"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because t = (X_bar - mu_0) / (s / sqrt(n)) = (13.7 - 10.0) / (4.0 / 5) = 4.62.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tags": [
+      "quant",
+      "t-statistic-calculation",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q034",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Parametric and Non-Parametric Tests",
+    "difficulty": "Medium",
+    "questionText": "To test whether the variances of two independent normally distributed equity funds are equal [Set 9], the most appropriate test statistic to employ is the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "t-statistic with n1 + n2 - 2 degrees of freedom.",
+      "B": "F-statistic calculated as the ratio of the two sample variances (s1^2 / s2^2).",
+      "C": "Chi-square statistic with 1 degree of freedom."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because an F-test is used to test the equality of two population variances, where F = s1^2 / s2^2 with numerator and denominator degrees of freedom.\nA. Incorrect because t-tests compare means.\nC. Incorrect because chi-square tests a single variance against a hypothesized value.",
+    "tags": [
+      "quant",
+      "f-test-for-variances",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q035",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Simple Linear Regression",
+    "difficulty": "Medium",
+    "questionText": "A simple linear regression of fund returns on market returns produces Total Sum of Squares (SST) = 650 and Regression Sum of Squares (SSR) = 455. The coefficient of determination (R-squared) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "60.0%",
+      "B": "70.0%",
+      "C": "80.0%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because R^2 = SSR / SST = 350 / 500 = 0.700 = 70.0%. It measures the proportion of dependent variable variation explained by the independent variable.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tags": [
+      "quant",
+      "anova-and-r-squared",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q036",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Simple Linear Regression",
+    "difficulty": "Medium",
+    "questionText": "In multiple linear regression analysis [Set 9], compared with the standard coefficient of determination (R-squared), the adjusted R-squared:",
+    "questionType": "standard",
+    "choices": {
+      "A": "always increases whenever a new independent variable is added to the model.",
+      "B": "imposes a degrees-of-freedom penalty for each additional independent variable, and will only increase if the new variable improves model fit beyond chance.",
+      "C": "is strictly used to measure the standard deviation of error terms."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because adjusted R-squared penalizes model complexity; it only rises if adding a new independent variable reduces residual variance enough to offset the loss of a degree of freedom.\nA. Incorrect because standard R-squared always increases or stays flat, while adjusted R-squared can decline.\nC. Incorrect because SEE measures error standard deviation.",
+    "tags": [
+      "quant",
+      "testing-slope-coefficient",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q037",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Introduction to Big Data Techniques",
+    "difficulty": "Medium",
+    "questionText": "Which of the following machine learning techniques is best classified as an unsupervised learning method [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Support vector machines for credit default classification.",
+      "B": "K-means clustering used to group corporate issuers by balance sheet similarity without predefined outcome labels.",
+      "C": "Penalized linear ridge regression for stock return forecasting."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because K-means clustering is an unsupervised learning technique that groups observations without predefined target labels.\nA. Incorrect because support vector machines with labeled default targets are supervised.\nC. Incorrect because ridge regression is supervised.",
+    "tags": [
+      "quant",
+      "supervised-vs-unsupervised-learning",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q038",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Introduction to Big Data Techniques",
+    "difficulty": "Medium",
+    "questionText": "In quantitative machine learning model validation [Set 9], overfitting is most reliably detected when the model exhibits:",
+    "questionType": "standard",
+    "choices": {
+      "A": "low training error but significantly higher out-of-sample test error.",
+      "B": "high training error and high test error simultaneously.",
+      "C": "zero variance across all training subsets."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because overfitting occurs when a model learns noise in the training set, resulting in low training error but poor generalization (high out-of-sample error).\nB. Incorrect because high training error indicates underfitting.\nC. Incorrect because zero variance indicates extreme underfitting.",
+    "tags": [
+      "quant",
+      "overfitting-and-generalization",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q039",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "A return distribution with a kurtosis of 4.2 and negative skewness is best described as [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "mesokurtic with symmetrical probability tails.",
+      "B": "leptokurtic (fat-tailed) with a longer left tail and greater probability of severe downside outliers.",
+      "C": "platykurtic with thinner tails and zero downside risk."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because kurtosis > 3 is leptokurtic (fat tails), and negative skewness means the left tail is longer/fatter, indicating heightened probability of extreme negative returns.\nA. Incorrect because mesokurtic has kurtosis of 3.\nC. Incorrect because platykurtic has kurtosis < 3.",
+    "tags": [
+      "quant",
+      "kurtosis-and-skewness",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q040",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Probability Trees and Conditional Expectations",
+    "difficulty": "Medium",
+    "questionText": "Events A and B are independent. The probability of A is 0.40 and the probability of B is 0.65. The joint probability of both events occurring P(A and B) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.05",
+      "B": "0.26",
+      "C": "0.39"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because for independent events, P(A and B) = P(A) * P(B) = 0.40 * 0.65 = 0.26.\nA. Incorrect because it adds probabilities.\nC. Incorrect calculation error.",
+    "tags": [
+      "quant",
+      "multiplication-rule",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q041",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Statistical Measures of Asset Returns",
+    "difficulty": "Medium",
+    "questionText": "To mitigate the distortionary impact of extreme outliers in a financial dataset without discarding observations, an analyst replaces the lowest 5% of values with the 5th percentile value and the highest 5% with the 95th percentile value. This method is called the [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "trimmed mean.",
+      "B": "winsorized mean.",
+      "C": "harmonic mean."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a winsorized mean replaces extreme outlier values with specified percentile cutoff values rather than deleting them.\nA. Incorrect because a trimmed mean discards the outliers entirely.\nC. Incorrect because harmonic mean is a reciprocal-based mean.",
+    "tags": [
+      "quant",
+      "trimmed-and-winsorized-mean",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q042",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Estimation and Inference",
+    "difficulty": "Medium",
+    "questionText": "When constructing a 95% confidence interval for the population mean from a sample of n = 29 observations drawn from a normal distribution with unknown population variance, the appropriate critical value is obtained from the:",
+    "questionType": "standard",
+    "choices": {
+      "A": "standard normal z-distribution with infinity degrees of freedom.",
+      "B": "Student's t-distribution with 28 degrees of freedom.",
+      "C": "Chi-square distribution with 29 degrees of freedom."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because when population variance is unknown and the population is normal, the Student's t-distribution with n - 1 = 28 degrees of freedom must be used.\nA. Incorrect because z is used when variance is known or sample is large.\nC. Incorrect because chi-square is used for variance inference.",
+    "tags": [
+      "quant",
+      "confidence-interval-degrees-of-freedom",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q043",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Hypothesis Testing",
+    "difficulty": "Medium",
+    "questionText": "The statistical power of a hypothesis test is defined as the probability of [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "rejecting the null hypothesis when the null is true.",
+      "B": "correctly rejecting the null hypothesis when the null is false (1 - beta).",
+      "C": "failing to reject the null hypothesis when the null is false."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because power of a test is the probability of correctly rejecting a false null hypothesis, equal to 1 - beta (where beta is Type II error probability).\nA. Incorrect because that is Type I error (alpha).\nC. Incorrect because that is Type II error (beta).",
+    "tags": [
+      "quant",
+      "power-of-a-test",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q044",
+    "session": 1,
+    "topic": "Quantitative Methods",
+    "subtopic": "Simple Linear Regression",
+    "difficulty": "Medium",
+    "questionText": "Which of the following is a fundamental assumption of the classical ordinary least squares (OLS) linear regression model [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "The error terms are correlated with each other across time (serial correlation).",
+      "B": "The variance of the error term is constant across all observations (homoskedasticity).",
+      "C": "The independent variable is perfectly collinear with the error term."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because homoskedasticity (constant variance of the error term across all values of X) is a core OLS assumption.\nA. Incorrect because OLS assumes error terms are uncorrelated (no serial correlation).\nC. Incorrect because OLS assumes X is uncorrelated with the error term.",
+    "tags": [
+      "quant",
+      "assumptions-of-ols",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q045",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Demand and Supply Analysis",
+    "difficulty": "Medium",
+    "questionText": "A pharmaceutical company observes that when the price of a generic antibiotic is increased by 10%, the quantity demanded falls by 15% [Set 9]. The price elasticity of demand is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "-0.67",
+      "B": "-1.50",
+      "C": "-2.50"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Price Elasticity of Demand = %Delta Q / %Delta P = -15% / +10% = -1.50 (elastic demand).\nA. Incorrect because it inverts the formula.\nC. Incorrect calculation error.",
+    "tags": [
+      "economics",
+      "price-elasticity-of-demand",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q046",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Demand and Supply Analysis",
+    "difficulty": "Medium",
+    "questionText": "If the cross-price elasticity of demand between Product X and Product Y is +1.80 [Set 9], the two products are best characterized as:",
+    "questionType": "standard",
+    "choices": {
+      "A": "complementary goods.",
+      "B": "substitute goods.",
+      "C": "unrelated independent goods."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a positive cross-price elasticity indicates that an increase in the price of Y increases demand for X, meaning they are substitute goods.\nA. Incorrect because complements have negative cross-price elasticity.\nC. Incorrect because independent goods have zero cross-price elasticity.",
+    "tags": [
+      "economics",
+      "cross-price-elasticity",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q047",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Firm and Market Structures",
+    "difficulty": "Medium",
+    "questionText": "A profit-maximizing firm operating in any market structure will expand production up to the quantity where [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "average total cost is minimized.",
+      "B": "marginal revenue equals marginal cost (MR = MC).",
+      "C": "total revenue equals total cost."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because all profit-maximizing firms produce up to the output level where marginal revenue equals marginal cost (MR = MC).\nA. Incorrect because minimizing ATC is productive efficiency, not profit maximization.\nC. Incorrect because that is the breakeven condition.",
+    "tags": [
+      "economics",
+      "profit-maximization-condition",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q048",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Firm and Market Structures",
+    "difficulty": "Medium",
+    "questionText": "In the short run, a perfectly competitive firm should shut down operations immediately if the market price falls below [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "average total cost (ATC).",
+      "B": "average variable cost (AVC).",
+      "C": "marginal cost (MC)."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because in the short run, if price < AVC, the firm cannot even cover its variable operating costs and minimizes losses by shutting down.\nA. Incorrect because if AVC < P < ATC, the firm continues operating in the short run to cover fixed costs.\nC. Incorrect because price equals MC at profit-maximizing output.",
+    "tags": [
+      "economics",
+      "shutdown-rule",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q049",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Firm and Market Structures",
+    "difficulty": "Medium",
+    "questionText": "An industry consists of four firms with market shares of 40%, 30%, 20%, and 10% [Set 9]. The Herfindahl-Hirschman Index (HHI) for this industry is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "2,400",
+      "B": "3,000",
+      "C": "3,600"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because HHI = 40^2 + 30^2 + 20^2 + 10^2 = 1600 + 900 + 400 + 100 = 3,000.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tags": [
+      "economics",
+      "herfindahl-hirschman-index",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q050",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Aggregate Output, Prices, and Economic Growth",
+    "difficulty": "Medium",
+    "questionText": "In a given year, an economy reports nominal GDP of $1500 billion and real GDP of $1240 billion [Set 9]. The GDP deflator is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "83.3",
+      "B": "121.0",
+      "C": "130.0"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because GDP Deflator = (Nominal GDP / Real GDP) * 100 = 121.0.\nA. Incorrect because it inverts the ratio.\nC. Incorrect calculation error.",
+    "tags": [
+      "economics",
+      "gdp-deflator",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q051",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Aggregate Output, Prices, and Economic Growth",
+    "difficulty": "Medium",
+    "questionText": "Along the IS curve, equilibrium in the goods market implies that an increase in the real interest rate will [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "increase planned business investment and aggregate income.",
+      "B": "decrease planned business investment and lower equilibrium aggregate output.",
+      "C": "leave aggregate demand unchanged because savings are inelastic."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because higher real interest rates increase borrowing costs, decreasing planned investment spending and reducing equilibrium aggregate income (downward-sloping IS curve).\nA. Incorrect because investment decreases.\nC. Incorrect because demand is interest-sensitive.",
+    "tags": [
+      "economics",
+      "is-lm-curve-equilibrium",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q052",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Understanding Business Cycles",
+    "difficulty": "Medium",
+    "questionText": "Which of the following macroeconomic indicators is most appropriately classified as a leading economic indicator [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Average duration of unemployment.",
+      "B": "Average weekly initial claims for unemployment insurance.",
+      "C": "Commercial and industrial loans outstanding."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because initial claims for unemployment insurance lead economic activity by rising before a downturn and falling before a recovery.\nA. Incorrect because average duration of unemployment is lagging.\nC. Incorrect because commercial loans are lagging.",
+    "tags": [
+      "economics",
+      "economic-indicators",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q053",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary and Fiscal Policy",
+    "difficulty": "Medium",
+    "questionText": "If the central bank sets a mandatory reserve requirement of 16.0% on commercial bank deposits [Set 9], the maximum potential money multiplier is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "16.0",
+      "B": "6.25",
+      "C": "9.38"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Money Multiplier = 1 / Reserve Ratio = 1 / 0.160 = 6.25.\nA. Incorrect because it quotes the percentage.\nC. Incorrect calculation error.",
+    "tags": [
+      "economics",
+      "money-multiplier",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q054",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary and Fiscal Policy",
+    "difficulty": "Medium",
+    "questionText": "If the marginal propensity to consume (MPC) is 0.80 and the marginal tax rate is 25% [Set 9], the fiscal government spending multiplier is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.85",
+      "B": "2.50",
+      "C": "5.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Fiscal Multiplier = 1 / [1 - MPC(1 - t)] = 1 / [1 - 0.80*(1 - 0.25)] = 1 / [1 - 0.60] = 1 / 0.40 = 2.50.\nA. Incorrect calculation error.\nC. Incorrect because it ignores taxes: 1 / (1 - 0.80) = 5.0.",
+    "tags": [
+      "economics",
+      "fiscal-multiplier",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q055",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Monetary and Fiscal Policy",
+    "difficulty": "Medium",
+    "questionText": "According to the Quantity Theory of Money (MV = PY), if velocity V and real output Y are constant in the long run [Set 9], a 6% increase in the money supply M will lead to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "a 6% increase in the real interest rate.",
+      "B": "a 6% increase in the general price level P (inflation).",
+      "C": "a 6% increase in real GDP."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because in the quantity theory MV = PY, with V and Y constant, the rate of growth in money supply directly equals the rate of growth in price level (money neutrality).\nA. Incorrect because nominal prices adjust.\nC. Incorrect because real output is assumed constant.",
+    "tags": [
+      "economics",
+      "quantity-theory-of-money",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q056",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "International Trade and Capital Flows",
+    "difficulty": "Medium",
+    "questionText": "Country A can produce 10 tons of grain or 5 cars per worker. Country B can produce 6 tons of grain or 2 cars per worker [Set 9]. Based on comparative advantage principles:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Country A should export grain and import cars.",
+      "B": "Country A has a comparative advantage in cars and should export cars to Country B.",
+      "C": "No trade should occur because Country A has an absolute advantage in both goods."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Country A's opportunity cost of 1 car is 10/5 = 2 grains. Country B's opportunity cost of 1 car is 6/2 = 3 grains. Country A has a lower opportunity cost in cars and holds comparative advantage in cars.\nA. Incorrect because Country B has comparative advantage in grain.\nC. Incorrect because comparative advantage, not absolute advantage, dictates gains from trade.",
+    "tags": [
+      "economics",
+      "comparative-advantage",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q057",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "International Trade and Capital Flows",
+    "difficulty": "Medium",
+    "questionText": "According to the macroeconomic balance of payments identity (S - I) = (G - T) + (X - M), a country with a persistent current account deficit (M > X) must have [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "domestic private savings exceeding domestic investment.",
+      "B": "domestic investment exceeding private savings and/or a fiscal budget deficit.",
+      "C": "a surplus in foreign direct aid."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because (X - M) = (S - I) + (T - G). A trade deficit (X - M < 0) implies that domestic investment exceeds domestic saving (I > S) or the government runs a budget deficit (G > T).\nA. Incorrect because S > I implies a trade surplus.\nC. Incorrect because it misunderstands national accounting.",
+    "tags": [
+      "economics",
+      "trade-balance-identity",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q058",
+    "session": 1,
+    "topic": "Economics",
+    "subtopic": "Foreign Exchange Rates",
+    "difficulty": "Medium",
+    "questionText": "The spot exchange rate is 1.2500 USD/EUR. The 1-year US risk-free interest rate is 5.0% and the Eurozone risk-free rate is 2.0% [Set 9]. Under covered interest rate parity, the 1-year forward exchange rate (USD/EUR) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.2143",
+      "B": "1.2868",
+      "C": "1.3125"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Forward = Spot * [(1 + r_price) / (1 + r_base)] where USD is price currency: F = 1.2500 * (1.05 / 1.02) = 1.2500 * 1.02941 = 1.2868 USD/EUR.\nA. Incorrect because it inverts interest rates.\nC. Incorrect calculation error.",
+    "tags": [
+      "economics",
+      "covered-interest-rate-parity",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q059",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Introduction to Financial Statement Analysis",
+    "difficulty": "Medium",
+    "questionText": "An independent external auditor finds that a company's financial statements contain pervasive material departures from IFRS that compromise the integrity of the statements as a whole [Set 9]. The auditor should issue an:",
+    "questionType": "standard",
+    "choices": {
+      "A": "unqualified audit opinion.",
+      "B": "adverse audit opinion.",
+      "C": "qualified audit opinion with explanatory notes."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because an adverse opinion is issued when financial statements are materially misstated and pervasive, meaning they do not present fairly in conformity with reporting standards.\nA. Incorrect because unqualified means clean.\nC. Incorrect because qualified is for material but non-pervasive exceptions.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "audit-opinions",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q060",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Understanding Income Statements",
+    "difficulty": "Medium",
+    "questionText": "Under the converged IFRS 15 / ASC 606 revenue recognition framework [Set 9], revenue is recognized when the entity:",
+    "questionType": "standard",
+    "choices": {
+      "A": "receives upfront cash consideration from the customer.",
+      "B": "satisfies a performance obligation by transferring promised control of goods or services to the customer.",
+      "C": "signs a formal executed sales contract with legal title transfer."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Step 5 of the revenue standard dictates that revenue is recognized when (or as) the entity satisfies a performance obligation by transferring control to the customer.\nA. Incorrect because cash receipt does not govern recognition under accrual accounting.\nC. Incorrect because contract signing is Step 1, not the recognition trigger.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "revenue-recognition-5-step-model",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q061",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Understanding Income Statements",
+    "difficulty": "Medium",
+    "questionText": "Company Z reports Net Income of $6500000, pays preferred dividends of $500,000, and has 2,000,000 weighted average common shares outstanding [Set 9]. Basic Earnings Per Share (EPS) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$3.25",
+      "B": "$3.00",
+      "C": "$2.40"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Basic EPS = (Net Income - Preferred Dividends) / Weighted Average Common Shares = ($6,500,000 - $500,000) / 2,000,000 = $3.00.\nA. Incorrect because preferred dividends must be subtracted.\nC. Incorrect calculation error.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "basic-vs-diluted-eps",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q062",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Understanding Balance Sheets",
+    "difficulty": "Medium",
+    "questionText": "Which of the following items is most appropriately classified as a current asset on a classified balance sheet [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Goodwill recognized from a prior acquisition.",
+      "B": "Trade accounts receivable expected to be collected within the normal operating cycle.",
+      "C": "Deferred tax asset realizable after 3 years."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because trade receivables expected to be realized within the operating cycle (or one year) are classified as current assets.\nA. Incorrect because goodwill is non-current.\nC. Incorrect because long-term deferred tax assets are non-current.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "current-vs-non-current",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q063",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Understanding Statements of Cash Flows I",
+    "difficulty": "Medium",
+    "questionText": "An analyst gathers the following cash flow information for Company Beta [Set 9]:\n\n[TABLE]\n\nCash Flow from Operations (CFO) under the indirect method is closest to:",
+    "questionType": "table",
+    "choices": {
+      "A": "$2900000",
+      "B": "$2,850,000",
+      "C": "$3,050,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because CFO = Net Income ($2,500,000) + Depreciation ($400,000) - Increase in Accounts Receivable ($150,000) - Increase in Inventory ($100,000) + Increase in Accounts Payable ($200,000) = $2,850,000.\nA. Incorrect because it ignores working capital changes.\nC. Incorrect signs on working capital.",
+    "tableData": {
+      "headers": [
+        "Financial Statement Item",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "Net Income",
+          "$2,500,000"
+        ],
+        [
+          "Depreciation Expense",
+          "$400,000"
+        ],
+        [
+          "Increase in Accounts Receivable",
+          "$150,000"
+        ],
+        [
+          "Increase in Inventory",
+          "$100,000"
+        ],
+        [
+          "Increase in Accounts Payable",
+          "$200,000"
+        ]
+      ],
+      "alignments": [
+        "left",
+        "right"
+      ]
+    },
+    "tags": [
+      "fsa",
+      "cfo-indirect-method-table",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q064",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Reporting Standards",
+    "difficulty": "Medium",
+    "questionText": "Under IFRS, interest paid by a commercial operating enterprise may be classified as [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "operating cash flow only.",
+      "B": "either operating cash flow or financing cash flow.",
+      "C": "investing cash flow only."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because IFRS permits interest paid to be classified as either operating cash flow or financing cash flow (US GAAP strictly requires operating).\nA. Incorrect because that is the US GAAP restriction.\nC. Incorrect because interest paid cannot be investing cash flow.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "ifrs-vs-us-gaap-cash-flows",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q065",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "A firm reports Net Profit Margin of 8.0%, Asset Turnover of 1.80, and Financial Leverage multiplier (Assets/Equity) of 2.0 [Set 9]. According to 3-stage DuPont analysis, the Return on Equity (ROE) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "14.40%",
+      "B": "28.80%",
+      "C": "34.56%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because ROE = Net Profit Margin * Asset Turnover * Leverage = 8.0% * 1.80 * 2.0 = 28.80%.\nA. Incorrect because it omits financial leverage (calculates ROA).\nC. Incorrect calculation error.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "dupont-3-stage-analysis",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q066",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "A company reports Cash = $100M, Marketable Securities = $50M, Accounts Receivable = $150M, Inventory = $200M, and Current Liabilities = $250M [Set 9]. The Quick Ratio is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "1.00",
+      "B": "1.20",
+      "C": "2.00"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Quick Ratio = (Cash + Marketable Securities + Receivables) / Current Liabilities = ($100M + $50M + $150M) / $250M = $300M / $250M = 1.20.\nA. Incorrect calculation error.\nC. Incorrect because Current Ratio = ($100 + $50 + $150 + $200) / $250 = 2.00.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "current-and-quick-ratio",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q067",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Inventories",
+    "difficulty": "Medium",
+    "questionText": "During a prolonged period of rising inventory purchase costs (inflation) and stable inventory quantities [Set 9], compared with FIFO, a firm using LIFO will report:",
+    "questionType": "standard",
+    "choices": {
+      "A": "higher ending inventory and higher net income.",
+      "B": "higher Cost of Goods Sold (COGS), lower gross margin, and lower income tax expense.",
+      "C": "lower operating cash flow due to higher tax payments."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because under inflation, LIFO allocates recent higher purchase costs to COGS, resulting in higher COGS, lower net income, and lower tax payments (the LIFO tax benefit).\nA. Incorrect because FIFO reports higher inventory and income.\nC. Incorrect because lower taxes increase operating cash flow.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "fifo-vs-lifo-in-inflation",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q068",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Inventories",
+    "difficulty": "Medium",
+    "questionText": "A company reports ending inventory of $1350 million under LIFO, with a disclosed LIFO reserve of $250 million [Set 9]. The inventory balance under FIFO is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$1100 million",
+      "B": "$1600 million",
+      "C": "$1687.5 million"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because FIFO Inventory = LIFO Inventory + LIFO Reserve = $1350M + $250M = $1600M.\nA. Incorrect because it subtracts reserve.\nC. Incorrect calculation error.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "lifo-reserve-conversion",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q069",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Inventories",
+    "difficulty": "Medium",
+    "questionText": "Under IFRS, inventories must be valued on the balance sheet at the lower of cost and [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "net realizable value (estimated selling price less costs of completion and sale).",
+      "B": "replacement cost.",
+      "C": "fair value less historical depreciation."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because IFRS requires inventory to be carried at the lower of cost and net realizable value (NRV).\nB. Incorrect because replacement cost is part of US GAAP lower of cost or market rules.\nC. Incorrect terminology.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "inventory-valuation-nrv-vs-market",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q070",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Long-Term Assets",
+    "difficulty": "Medium",
+    "questionText": "A telecommunications firm capitalizes $100 million of software development costs instead of immediately expensing them [Set 9]. In the current year, this accounting choice will:",
+    "questionType": "standard",
+    "choices": {
+      "A": "decrease current-period Net Income and decrease Cash Flow from Operations (CFO).",
+      "B": "increase current-period Net Income, increase CFO, and increase Cash Flow from Investing (CFI) outflow.",
+      "C": "have zero impact on financial statements until commercial launch."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because capitalizing delays expense recognition (increasing current Net Income), classifies the cash outflow as CFI rather than CFO (increasing CFO), and increases asset balances.\nA. Incorrect because net income increases.\nC. Incorrect because immediate balance sheet and cash flow impacts occur.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "capitalizing-vs-expensing",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q071",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Long-Term Assets",
+    "difficulty": "Medium",
+    "questionText": "Equipment purchased for $130000 has a 5-year useful life and salvage value of $10,000 [Set 9]. Straight-line depreciation expense in Year 1 is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$26,000",
+      "B": "$24,000",
+      "C": "$48,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Straight-Line Depreciation = (Cost - Salvage) / Useful Life = ($130,000 - $10,000) / 5 = $24,000.\nA. Incorrect because it ignores salvage value.\nC. Incorrect because that calculates double-declining balance.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "depreciation-methods",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q072",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Long-Term Assets",
+    "difficulty": "Medium",
+    "questionText": "Under IFRS, an impairment loss on property, plant, and equipment is recognized if the asset's carrying value exceeds its [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "undiscounted future cash flows.",
+      "B": "recoverable amount (the higher of fair value less costs to sell and value in use).",
+      "C": "original historical cost."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because under IFRS, an asset is impaired if carrying amount > recoverable amount, where recoverable amount is max(Fair value - Costs of disposal, Value in use).\nA. Incorrect because undiscounted cash flows is the US GAAP Step 1 test.\nC. Incorrect because historical cost is not the benchmark.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "impairment-recognition",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q073",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Income Taxes",
+    "difficulty": "Medium",
+    "questionText": "A firm reports accelerated tax depreciation of $800,000 on its tax return and straight-line depreciation of $500,000 on its income statement [Set 9]. If the corporate tax rate is 25%, this temporary difference will create a:",
+    "questionType": "standard",
+    "choices": {
+      "A": "Deferred Tax Asset of $75,000.",
+      "B": "Deferred Tax Liability of $75,000.",
+      "C": "Permanent tax difference with zero deferred tax balance."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because taxable income is lower than accounting profit by $300,000 in the current year, creating a Deferred Tax Liability (DTL) = $300,000 * 25% = $75,000 that will reverse in future years.\nA. Incorrect because future taxes will be higher (liability).\nC. Incorrect because timing differences in depreciation are temporary.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "deferred-tax-assets-and-liabilities",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q074",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Analysis of Income Taxes",
+    "difficulty": "Medium",
+    "questionText": "Under US GAAP, an enterprise must establish a valuation allowance against a Deferred Tax Asset (DTA) if [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "it is more likely than not (greater than 50% probability) that some or all of the DTA will not be realized through future taxable profits.",
+      "B": "the statutory corporate tax rate increases by more than 5%.",
+      "C": "operating losses continue for more than four quarters."
+    },
+    "correctAnswer": "A",
+    "explanation": "Solution\nA. Correct because under US GAAP, a valuation allowance reduces DTA if it is more likely than not (>50% probability) that the tax benefits will not be realized.\nB. Incorrect because tax rate changes adjust the DTA value directly.\nC. Incorrect because subjective assessment governs valuation allowances.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "valuation-allowance",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q075",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Non-Current Liabilities",
+    "difficulty": "Medium",
+    "questionText": "A firm issues a 5-year, $1,000,000 par value, 6.0% annual coupon bond at an effective yield-to-maturity of 8.0% for $920,146 (discount bond) [Set 9]. Interest expense recognized in the income statement for Year 1 is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$60,000",
+      "B": "$73,612",
+      "C": "$80,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Interest Expense = Beginning Carrying Value * Effective Yield = $920,146 * 8.0% = $73,612. Coupon paid is $60,000, so discount amortized is $13,612.\nA. Incorrect because $60,000 is the cash coupon paid.\nC. Incorrect because par value is not the carrying value.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "bonds-payable-effective-interest-method",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q076",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Non-Current Liabilities",
+    "difficulty": "Medium",
+    "questionText": "Under IFRS 16, a lessee accounts for virtually all long-term operating leases on the balance sheet by recognizing [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "an off-balance sheet footnote disclosure of rental commitments.",
+      "B": "a Right-of-Use (ROU) asset and a corresponding lease liability measured at the present value of lease payments.",
+      "C": "equity reserves equal to five years of operating rent."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because IFRS 16 eliminates operating lease off-balance sheet treatment for lessees, requiring a Right-of-Use (ROU) asset and lease liability on the balance sheet.\nA. Incorrect because off-balance sheet accounting was eliminated.\nC. Incorrect terminology.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "lease-accounting-ifrs-16",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q077",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Reporting Quality",
+    "difficulty": "Medium",
+    "questionText": "In assessing financial reporting quality using the Beneish M-Score [Set 9], an increasing Days Sales in Receivables Index (DSRI) is most likely a red flag indicating:",
+    "questionType": "standard",
+    "choices": {
+      "A": "conservative revenue recognition with large deferred revenue balances.",
+      "B": "potential acceleration of revenue recognition or aggressive unearned credit sales.",
+      "C": "improved customer cash collections and declining bad debts."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because a rising DSRI indicates accounts receivable are growing faster than sales, a classic sign of accelerated revenue recognition or channel stuffing.\nA. Incorrect because deferred revenue is not in DSRI.\nC. Incorrect because faster collections decrease DSRI.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "beneish-m-score-warning-signals",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q078",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "Given Net Income = $3900000, Non-Cash Depreciation = $600,000, Interest Expense = $400,000, Tax Rate = 25%, Fixed Capital Investment = $800,000, and Working Capital Investment = $200,000 [Set 9]. FCFF is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "$3,700,000",
+      "B": "$3,800,000",
+      "C": "$4,100,000"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because FCFF = NI + NCC + Int*(1 - t) - FCInv - WCInv = $3,900,000 + $600,000 + $300,000 - $800,000 - $200,000 = $3,800,000.\nA. Incorrect because it omits after-tax interest and WCInv.\nC. Incorrect because interest is not adjusted for tax.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "free-cash-flow-to-the-firm-(fcff)",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q079",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Reporting Quality",
+    "difficulty": "Medium",
+    "questionText": "Which of the following accounting choices is best categorized as aggressive financial reporting [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Using straight-line depreciation over an conservatively short useful life with zero salvage value.",
+      "B": "Capitalizing operating software development costs that have not met commercial viability criteria.",
+      "C": "Recognizing provisions for warranties based on historical maximum failure rates."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because capitalizing pre-commercial software costs delays expense recognition, artificially inflating current assets and profits (aggressive reporting).\nA. Incorrect because short asset lives are conservative.\nC. Incorrect because generous warranty reserves are conservative.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "conservative-vs-aggressive",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q080",
+    "session": 1,
+    "topic": "Financial Statement Analysis",
+    "subtopic": "Financial Analysis Techniques",
+    "difficulty": "Medium",
+    "questionText": "A corporation reports Operating Income (EBIT) of $1950000 and total annual interest expense of $300,000 [Set 9]. The interest coverage ratio is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "3.50",
+      "B": "6.50",
+      "C": "7.50"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Interest Coverage Ratio = EBIT / Interest Expense = $1,950,000 / $300,000 = 6.50x.\nA. Incorrect calculation error.\nC. Incorrect calculation error.",
+    "tableData": null,
+    "tags": [
+      "fsa",
+      "solvency-ratios",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q081",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "difficulty": "Medium",
+    "questionText": "Which of the following corporate board committees is strictly required by governance best practices to consist entirely of independent non-executive directors [Set 9]?",
+    "questionType": "standard",
+    "choices": {
+      "A": "Investment and Strategy Committee.",
+      "B": "Audit Committee.",
+      "C": "Executive Operating Committee."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because best corporate governance standards mandate that the Audit Committee consist entirely of independent non-executive directors with financial expertise.\nA. Incorrect because strategy committees may include executive management.\nC. Incorrect because executive committees include internal executives.",
+    "tags": [
+      "corporate-finance",
+      "board-of-directors-committees",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q082",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "difficulty": "Medium",
+    "questionText": "A corporate structure featuring dual-class share voting rights (where founders hold super-voting shares) most likely creates an agency conflict by [Set 9]:",
+    "questionType": "standard",
+    "choices": {
+      "A": "eliminating all debt financing incentives.",
+      "B": "separating cash flow rights from voting control, allowing insiders to control strategic decisions without bearing proportional economic risk.",
+      "C": "requiring mandatory supermajority shareholder approvals for routine capital investments."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because dual-class structures disconnect voting power from economic ownership (cash flow rights), reducing accountability and entrenching founders against shareholder discipline.\nA. Incorrect because debt financing is unaffected.\nC. Incorrect because dual-class shares concentrate, rather than dilute, power.",
+    "tags": [
+      "corporate-finance",
+      "dual-class-shares",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q083",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Working Capital Management",
+    "difficulty": "Medium",
+    "questionText": "A company reports Days of Sales Outstanding (DSO) = 45 days, Days of Inventory on Hand (DOH) = 75 days, and Number of Days of Payables (DPO) = 35 days [Set 9]. The Cash Conversion Cycle (CCC) is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "155 days",
+      "B": "85 days",
+      "C": "65 days"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Cash Conversion Cycle = DOH + DSO - DPO = 75 + 45 - 35 = 85 days.\nA. Incorrect because payables are subtracted.\nC. Incorrect signs on receivables and payables.",
+    "tags": [
+      "corporate-finance",
+      "cash-conversion-cycle",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q084",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Working Capital Management",
+    "difficulty": "Medium",
+    "questionText": "A vendor offers credit terms of '2/10, net 30' [Set 9]. Assuming a 365-day year, the annualized cost of trade credit for forgoing the discount is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "36.7%",
+      "B": "44.6%",
+      "C": "52.4%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Effective Cost = (1 + Discount / (1 - Discount))^(365 / Days) - 1 = (1 + 0.02 / 0.98)^(365 / 20) - 1 = (1.02041)^18.25 - 1 = 44.6%. (Nominal cost is (2/98) * (365/20) = 37.2%).\nA. Incorrect nominal calculation.\nC. Incorrect calculation error.",
+    "tags": [
+      "corporate-finance",
+      "cost-of-trade-credit",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q085",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Investments and Capital Allocation",
+    "difficulty": "Medium",
+    "questionText": "An independent capital project requires an upfront investment of $1300000 and has an Internal Rate of Return (IRR) of 14.0% [Set 9]. If the corporate hurdle rate (cost of capital) is 10.0%, the project should be:",
+    "questionType": "standard",
+    "choices": {
+      "A": "rejected because IRR exceeds WACC.",
+      "B": "accepted because IRR exceeds the cost of capital, generating a positive Net Present Value (NPV > 0).",
+      "C": "deferred until interest rates rise to 14.0%."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because for an independent project, accepting projects with IRR > WACC increases shareholder wealth and yields positive NPV.\nA. Incorrect decision rule.\nC. Incorrect economic logic.",
+    "tags": [
+      "corporate-finance",
+      "npv-and-irr-decision-rules",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q086",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Investments and Capital Allocation",
+    "difficulty": "Medium",
+    "questionText": "When comparing two mutually exclusive capital investment projects with differing scales and timing of cash flows [Set 9], an NPV profile crossover rate is the discount rate at which:",
+    "questionType": "standard",
+    "choices": {
+      "A": "both projects have an NPV equal to zero.",
+      "B": "the Net Present Values of both projects are exactly identical.",
+      "C": "both projects achieve their maximum Profitability Index."
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because the crossover rate is the discount rate where the NPV profiles of two mutually exclusive projects intersect, yielding identical NPVs.\nA. Incorrect because that is the IRR.\nC. Incorrect because PI varies with discount rates.",
+    "tags": [
+      "corporate-finance",
+      "npv-profile-crossover-rate",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q087",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "A corporation's capital structure consists of 40% debt and 60% equity [Set 9]. The pre-tax cost of debt is 7.0%, the corporate tax rate is 25%, and the cost of equity is 12.0%. The firm's WACC is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "8.80%",
+      "B": "9.30%",
+      "C": "10.00%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because WACC = w_d * r_d * (1 - t) + w_e * r_e = 0.40 * 7.0% * (1 - 0.25) + 0.60 * 12.0% = 0.40 * 5.25% + 7.20% = 2.10% + 7.20% = 9.30%.\nA. Incorrect calculation error.\nC. Incorrect because debt is not tax-adjusted.",
+    "tags": [
+      "corporate-finance",
+      "weighted-average-cost-of-capital-(wacc)",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q088",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "If the risk-free rate is 4.0%, the expected market risk premium [E(Rm) - Rf] is 6.0%, and a firm's equity beta is 1.50 [Set 9], the cost of equity using the CAPM is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "10.00%",
+      "B": "13.00%",
+      "C": "9.00%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because r_e = Rf + Beta * [E(Rm) - Rf] = 4.0% + 1.50 * 6.0% = 13.00%.\nA. Incorrect because beta is omitted.\nC. Incorrect because risk-free rate is omitted.",
+    "tags": [
+      "corporate-finance",
+      "cost-of-equity-capm",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q089",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "A pure-play peer company has an equity beta of 1.50, a debt-to-equity ratio of 0.50, and a marginal tax rate of 20% [Set 9]. The unlevered asset beta of the peer is closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "0.95",
+      "B": "1.07",
+      "C": "1.25"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Unlevered Beta = Levered Beta / [1 + (1 - t)*(D/E)] = 1.50 / [1 + (1 - 0.20)*0.50] = 1.50 / [1 + 0.40] = 1.50 / 1.40 = 1.071 = 1.07.\nA. Incorrect calculation error.\nC. Incorrect because it omits taxes.",
+    "tags": [
+      "corporate-finance",
+      "pure-play-beta-unlevering",
+      "mock-9"
+    ]
+  },
+  {
+    "id": "MOCK9-S1-Q090",
+    "session": 1,
+    "topic": "Corporate Finance",
+    "subtopic": "Capital Structure",
+    "difficulty": "Medium",
+    "questionText": "A company reports Degree of Operating Leverage (DOL) = 2.5 and Degree of Financial Leverage (DFL) = 1.6 [Set 9]. If sales increase by 10%, net income will increase by closest to:",
+    "questionType": "standard",
+    "choices": {
+      "A": "25.0%",
+      "B": "40.0%",
+      "C": "41.0%"
+    },
+    "correctAnswer": "B",
+    "explanation": "Solution\nB. Correct because Degree of Total Leverage (DTL) = DOL * DFL = 2.5 * 1.6 = 4.0. A 10% change in sales results in a 10% * 4.0 = 40.0% change in net income.\nA. Incorrect because that reflects only operating leverage (10% * 2.5).\nC. Incorrect calculation error.",
+    "tags": [
+      "corporate-finance",
+      "degree-of-operating-and-financial-leverage",
+      "mock-9"
+    ]
+  }
+]
